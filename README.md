@@ -166,8 +166,8 @@ Opening any `.p` input or `.out` proof/model in `evidence/` uses a uniform namin
 | `dp_d` | Data property `:d` |
 | `i_a`, `i_b` | Named individuals `:a`, `:b` |
 | `named(X)` | Named-individual predicate for OWL 2 `HasKey` semantics |
-| `dt_int`, `dt_str`, `dt_def_dt`, `lit_int_0`, `lit_int_1` | Datatypes (`xsd:integer`, `xsd:string`, `:dt`) and integer literals `0`, `1` |
-| `'fmb_$i_1'`, `'fmb_dat_1'`, … | Finite-model domain elements printed by Vampire (`-sa fmb`) |
+| `dt_integer`, `dt_int_le0`, `dt_int_ge1`, `dt_string`, `dt_def_dt`, `lit_int_0`, `lit_int_1` | Datatypes (`xsd:integer`, integers ≤ 0, integers ≥ 1, `xsd:string`, `:dt`) and integer literals `0`, `1` |
+| `'fmb_$i_1'`, `'fmb_obj_1'`, `'fmb_dat_1'`, … | Finite-model domain elements (FOF object, TFF object, and TFF data sorts) printed by Vampire (`-sa fmb`) |
 
 ### Re-Running the Translator, Model Evaluator, and Unit Tests
 
@@ -177,7 +177,7 @@ All Python tools use the standard library only (Python 3.11+):
 # Re-check all 39,898 printed finite models directly against OWL 2 Direct Semantics (~42 s)
 python3 src/evaluator/model_evaluator.py evaluate --export .
 
-# Translate any Functional-Style Syntax ontology to TPTP (FOF/TFF0)
+# Translate a Functional-Style Syntax ontology in the suite's fragment to TPTP (FOF/TFF0)
 python3 src/translator/owl_to_tptp.py path/to/ontology.ofn consistency
 
 # Run unit tests for the runner, translator, and model evaluator
@@ -189,7 +189,7 @@ python3 src/evaluator/test_model_evaluator.py -v
 sha256sum -c SHA256SUMS
 ```
 
-The Rust bounded enumerator and greedy feature-triple generator live in `src/enumerator/` (`cd src/enumerator && cargo run --release --locked --bin scope -- --scope 4,4,4 --count`).
+The Rust bounded enumerator and greedy feature-triple generator live in `src/enumerator/` (requires Rust 1.98+, pinned in `src/enumerator/rust-toolchain.toml`: `cd src/enumerator && cargo run --release --locked --bin scope -- --scope 4,4,4 --count`).
 
 ## Scope and Limits
 

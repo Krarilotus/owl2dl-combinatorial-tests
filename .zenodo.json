@@ -1,7 +1,7 @@
 {
   "title": "Combinatorial Conformance Tests for OWL 2 DL with Prover-Checked Answers (owl2dl-combinatorial-tests)",
   "upload_type": "dataset",
-  "description": "Small OWL 2 DL conformance tests whose expected answers depend on no DL reasoner: each scored answer is established by a first-order prover with a finite-model mode (Vampire) through the bundled translator, and all 39,898 printed finite models are re-checked directly against OWL 2 Direct Semantics. The 44,669 scored tests are released in the W3C conformance-test format with proofs, models, and a CLI runner.",
+  "description": "Small OWL 2 DL conformance tests whose expected answers depend on no DL reasoner: each scored answer is established by a first-order prover with a finite-model mode (Vampire) through the bundled translator, and all 39,898 printed finite models are re-checked directly against OWL 2 Direct Semantics. The 44,669 scored tests are released in the W3C conformance-test format with proofs, models, and a CLI runner. Data and evidence are licensed under CC BY 4.0; bundled source code under src/ is dual-licensed under MIT OR Apache-2.0.",
   "version": "1.0.0",
   "license": "CC-BY-4.0",
   "creators": [
