@@ -1,0 +1,4 @@
+% Question: a_in_B
+% Format: fof
+fof(ax_1, axiom, (![X1] : ~(c_A(X1) & $true))).
+fof(query, axiom, (~c_B(i_a))).

@@ -1,0 +1,6 @@
+% Question: T_sub_B
+% Format: fof
+fof(named_def, axiom, ![X] : (named(X) <=> ((X = i_a) | (X = i_b)))).
+fof(ax_1, axiom, (![X1, Y2, Z3] : ((named(X1) & named(Y2) & $true & $true & named(Z3) & $true & $true) => (X1 = Y2)))).
+fof(ax_2, axiom, c_A(i_b)).
+fof(query, axiom, (?[XQ] : ~c_B(XQ))).

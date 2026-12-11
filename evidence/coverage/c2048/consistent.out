@@ -1,0 +1,29 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+36. ! [X0 : obj] : (? [X1 : obj] : (p_s(X1,X0) & ((X1 = i_a) | (X1 = i_b))) => p_s(i_b,X0)) [input ax_1 "evidence/coverage/c2048/consistent.p"]
+37. ! [X0 : obj] : ($true <=> ! [X1 : obj] : ~ (p_s(X0,X1) & p_s(X1,X1))) [input ax_2 "evidence/coverage/c2048/consistent.p"]
+40. p_s(i_a,i_b) [input ax_5 "evidence/coverage/c2048/consistent.p"]
+41. ! [X0 : obj] : ! [X1 : obj] : ~ (p_s(X0,X1) & p_s(X1,X1)) [true_and_false_elimination 37]
+42. ! [X0 : obj, X1 : obj] : ~ (p_s(X0,X1) & p_s(X1,X1)) [flattening 41]
+50. ! [X0 : obj] : (p_s(i_b,X0) | ! [X1 : obj] : (~p_s(X1,X0) | ((i_a != X1) & (i_b != X1)))) [ennf_transformation 36]
+51. ! [X0 : obj, X1 : obj] : (~p_s(X0,X1) | ~p_s(X1,X1)) [ennf_transformation 42]
+92. p_s(i_b,X0) | ~p_s(X1,X0) | i_a != X1 [cnf_transformation 50]
+93. ~p_s(X1,X1) | ~p_s(X0,X1) [cnf_transformation 51]
+94. p_s(i_a,i_b) [cnf_transformation 40]
+95. ~p_s(i_a,X0) | p_s(i_b,X0) [equality_resolution 92]
+112. p_s(i_b,i_b) [resolution 95,94]
+113. ~p_s(X0,i_b) [resolution 112,93]
+115. $false [resolution 113,112]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.002 s
+% Peak memory usage: 11 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

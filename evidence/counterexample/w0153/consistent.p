@@ -1,0 +1,4 @@
+% Question: consistency
+% Format: fof
+fof(ax_1, axiom, (![X1] : (c_A(X1) <=> (p_s(X1, i_b) | $true)))).
+fof(ax_2, axiom, (![X2] : ~(p_s(X2, i_b) & $true))).

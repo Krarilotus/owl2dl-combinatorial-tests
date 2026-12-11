@@ -1,0 +1,3 @@
+% Question: consistency
+% Format: fof
+fof(ax_1, axiom, (?[Y1, Y2] : (p_s(i_b, Y1) & ((Y1 = i_b)) & p_s(i_b, Y2) & ((Y2 = i_b)) & (Y1 != Y2)))).

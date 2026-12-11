@@ -1,0 +1,26 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+37. ! [X0 : obj] : (((X0 = i_a) | (X0 = i_b)) => (? [X1 : obj] : (p_s(X0,X1) & dp_d(X1,lit_int_0)) & ! [X2 : obj, X3 : obj] : ((p_s(X0,X2) & dp_d(X2,lit_int_0) & p_s(X0,X3) & dp_d(X3,lit_int_0)) => (X2 = X3)))) [input ax_1 "evidence/coverage/c1310/consistent.p"]
+39. ! [X0 : obj, X1 : dat] : (dp_d(X0,X1) <=> $false) [input ax_3 "evidence/coverage/c1310/consistent.p"]
+41. ! [X0 : obj, X1 : dat] : ~ dp_d(X0,X1) [true_and_false_elimination 39]
+42. ! [X0 : obj, X1 : dat] : ~dp_d(X0,X1) [flattening 41]
+48. ! [X0 : obj] : ((? [X1 : obj] : (p_s(X0,X1) & dp_d(X1,lit_int_0)) & ! [X2 : obj, X3 : obj] : ((X2 = X3) | (~p_s(X0,X2) | ~dp_d(X2,lit_int_0) | ~p_s(X0,X3) | ~dp_d(X3,lit_int_0)))) | ((i_a != X0) & (i_b != X0))) [ennf_transformation 37]
+49. ! [X0 : obj] : ((? [X1 : obj] : (p_s(X0,X1) & dp_d(X1,lit_int_0)) & ! [X2 : obj, X3 : obj] : ((X2 = X3) | ~p_s(X0,X2) | ~dp_d(X2,lit_int_0) | ~p_s(X0,X3) | ~dp_d(X3,lit_int_0))) | ((i_a != X0) & (i_b != X0))) [flattening 48]
+52. ! [X0 : obj] : (((p_s(X0,sK0(X0)) & dp_d(sK0(X0),lit_int_0)) & ! [X2 : obj, X3 : obj] : ((X2 = X3) | ~p_s(X0,X2) | ~dp_d(X2,lit_int_0) | ~p_s(X0,X3) | ~dp_d(X3,lit_int_0))) | ((i_a != X0) & (i_b != X0))) [skolemize 49]
+94. dp_d(sK0(X0),lit_int_0) | i_b != X0 [cnf_transformation 52]
+99. ~dp_d(X0,X1) [cnf_transformation 42]
+103. dp_d(sK0(i_b),lit_int_0) [equality_resolution 94]
+106. $false [forward_subsumption_resolution 103,99]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.002 s
+% Peak memory usage: 10 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

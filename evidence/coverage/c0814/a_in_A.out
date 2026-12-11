@@ -1,0 +1,45 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 07_a_in_A
+% SZS output start Proof for 07_a_in_A
+36. ! [X0 : obj] : (c_A(X0) <=> (p_r(X0,X0) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(X1,X0) & p_s(i_b,X1) & p_r(X2,X0) & p_s(i_b,X2) & p_r(X3,X0) & p_s(i_b,X3)) => ((X1 = X2) | (X1 = X3) | (X2 = X3))))) [input ax_1 "evidence/coverage/c0814/a_in_A.p"]
+39. ! [X0 : obj, X1 : obj] : (p_s(X0,X1) => p_s(X1,X0)) [input ax_4 "evidence/coverage/c0814/a_in_A.p"]
+40. ! [X0 : obj, X1 : obj] : (p_s(X1,X0) => ~p_s(X0,X1)) [input ax_5 "evidence/coverage/c0814/a_in_A.p"]
+43. ~c_A(i_a) [input query "evidence/coverage/c0814/a_in_A.p"]
+49. ! [X0 : obj] : ((p_r(X0,X0) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(X1,X0) & p_s(i_b,X1) & p_r(X2,X0) & p_s(i_b,X2) & p_r(X3,X0) & p_s(i_b,X3)) => ((X1 = X2) | (X1 = X3) | (X2 = X3)))) => c_A(X0)) [unused_predicate_definition_removal 36]
+53. ! [X0 : obj] : (c_A(X0) | (~p_r(X0,X0) & ? [X1 : obj, X2 : obj, X3 : obj] : (((X1 != X2) & (X1 != X3) & (X2 != X3)) & (p_r(X1,X0) & p_s(i_b,X1) & p_r(X2,X0) & p_s(i_b,X2) & p_r(X3,X0) & p_s(i_b,X3))))) [ennf_transformation 49]
+54. ! [X0 : obj] : (c_A(X0) | (~p_r(X0,X0) & ? [X1 : obj, X2 : obj, X3 : obj] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X1,X0) & p_s(i_b,X1) & p_r(X2,X0) & p_s(i_b,X2) & p_r(X3,X0) & p_s(i_b,X3)))) [flattening 53]
+58. ! [X0 : obj, X1 : obj] : (p_s(X1,X0) | ~p_s(X0,X1)) [ennf_transformation 39]
+59. ! [X0 : obj, X1 : obj] : (~p_s(X0,X1) | ~p_s(X1,X0)) [ennf_transformation 40]
+60. ! [X0 : obj] : (? [X1 : obj, X2 : obj, X3 : obj] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X1,X0) & p_s(i_b,X1) & p_r(X2,X0) & p_s(i_b,X2) & p_r(X3,X0) & p_s(i_b,X3)) | ~ sP0(X0)) [predicate_definition_introduction]
+61. ! [X0 : obj] : (c_A(X0) | (~p_r(X0,X0) & sP0(X0))) [definition_folding 54,60]
+64. ! [X0 : obj] : (? [X1 : obj, X2 : obj, X3 : obj] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X1,X0) & p_s(i_b,X1) & p_r(X2,X0) & p_s(i_b,X2) & p_r(X3,X0) & p_s(i_b,X3)) | ~sP0(X0)) [nnf_transformation 60]
+65. ! [X0 : obj] : (((sK2(X0) != sK3(X0)) & (sK2(X0) != sK4(X0)) & (sK3(X0) != sK4(X0)) & p_r(sK2(X0),X0) & p_s(i_b,sK2(X0)) & p_r(sK3(X0),X0) & p_s(i_b,sK3(X0)) & p_r(sK4(X0),X0) & p_s(i_b,sK4(X0))) | ~sP0(X0)) [skolemize 64]
+107. p_s(i_b,sK4(X0)) | ~sP0(X0) [cnf_transformation 65]
+116. c_A(X0) | sP0(X0) [cnf_transformation 61]
+129. p_s(X1,X0) | ~p_s(X0,X1) [cnf_transformation 58]
+130. ~p_s(X0,X1) | ~p_s(X1,X0) [cnf_transformation 59]
+131. ~c_A(i_a) [cnf_transformation 43]
+132. ~p_s(X0,X1) [forward_subsumption_resolution 129,130]
+134. 1 <=> ! [X0 : obj, X1 : obj] : ~p_s(X1,X0) [avatar_definition]
+135. ~p_s(X1,X0) <- (1) [avatar_component_clause 134]
+140. 1 [avatar_split_clause 132,134]
+156. sP0(i_a) [resolution 116,131]
+157. ~sP0(X0) <- (1) [resolution 107,135]
+162. $false <- (1) [resolution 157,156]
+163. ~1 [avatar_contradiction_clause 162]
+s2. 1 [sat_conversion 140]
+s3. ~1 [sat_conversion 163]
+s4. # [rat s2,s3]
+164. $false [avatar_sat_refutation s4]
+% SZS output end Proof for 07_a_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 11 MB
+% Instructions burned: 41 (million)
+% ------------------------------
+% ------------------------------

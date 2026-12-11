@@ -1,0 +1,4 @@
+% Question: T_sub_B
+% Format: fof
+fof(ax_1, axiom, (![X1, Y2] : ($true => ((?[Y3] : (p_r(X1, Y3) & (?[Y4] : (p_r(Y3, Y4) & $true)))) & (![Y5, Y6] : ((p_r(X1, Y5) & (?[Y7] : (p_r(Y5, Y7) & $true)) & p_r(X1, Y6) & (?[Y8] : (p_r(Y6, Y8) & $true))) => ((Y5 = Y6)))))))).
+fof(query, axiom, (?[XQ] : ~c_B(XQ))).

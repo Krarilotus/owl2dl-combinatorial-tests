@@ -1,0 +1,46 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+36. ! [X0 : obj] : ((? [X1 : obj] : (p_s(X1,X0) & p_r(i_b,X1)) & ! [X2 : obj, X3 : obj] : ((p_s(X2,X0) & p_r(i_b,X2) & p_s(X3,X0) & p_r(i_b,X3)) => (X2 = X3))) <=> ((X0 = i_a) | (X0 = i_b))) [input ax_1 "evidence/coverage/c0525/consistent.p"]
+37. ! [X0 : obj, X1 : obj] : ($true => ! [X2 : obj] : ~ (p_s(X2,X1) & ! [X3 : obj, X4 : obj] : ((p_r(X3,X2) & (X3 = i_b) & p_r(X4,X2) & (X4 = i_b)) => (X3 = X4)))) [input ax_2 "evidence/coverage/c0525/consistent.p"]
+41. ! [X1 : obj] : ($true => ! [X2 : obj] : ~ (p_s(X2,X1) & ! [X3 : obj, X4 : obj] : ((p_r(X3,X2) & (X3 = i_b) & p_r(X4,X2) & (X4 = i_b)) => (X3 = X4)))) [rectify 37]
+42. ! [X1 : obj] : ! [X2 : obj] : ~ (p_s(X2,X1) & ! [X3 : obj, X4 : obj] : ((p_r(X3,X2) & (X3 = i_b) & p_r(X4,X2) & (X4 = i_b)) => (X3 = X4))) [true_and_false_elimination 41]
+43. ! [X1 : obj, X2 : obj] : ~ (p_s(X2,X1) & ! [X3 : obj, X4 : obj] : ((p_r(X3,X2) & (X3 = i_b) & p_r(X4,X2) & (X4 = i_b)) => (X3 = X4))) [flattening 42]
+49. ! [X0 : obj] : ((? [X1 : obj] : (p_s(X1,X0) & p_r(i_b,X1)) & ! [X2 : obj, X3 : obj] : ((X2 = X3) | (~p_s(X2,X0) | ~p_r(i_b,X2) | ~p_s(X3,X0) | ~p_r(i_b,X3)))) <=> ((X0 = i_a) | (X0 = i_b))) [ennf_transformation 36]
+50. ! [X0 : obj] : ((? [X1 : obj] : (p_s(X1,X0) & p_r(i_b,X1)) & ! [X2 : obj, X3 : obj] : ((X2 = X3) | ~p_s(X2,X0) | ~p_r(i_b,X2) | ~p_s(X3,X0) | ~p_r(i_b,X3))) <=> ((X0 = i_a) | (X0 = i_b))) [flattening 49]
+51. ! [X1 : obj, X2 : obj] : (~p_s(X2,X1) | ? [X3 : obj, X4 : obj] : ((X3 != X4) & (p_r(X3,X2) & (X3 = i_b) & p_r(X4,X2) & (X4 = i_b)))) [ennf_transformation 43]
+52. ! [X1 : obj, X2 : obj] : (~p_s(X2,X1) | ? [X3 : obj, X4 : obj] : ((X3 != X4) & p_r(X3,X2) & (X3 = i_b) & p_r(X4,X2) & (X4 = i_b))) [flattening 51]
+57. ! [X0 : obj] : (sP0(X0) <=> (? [X1 : obj] : (p_s(X1,X0) & p_r(i_b,X1)) & ! [X2 : obj, X3 : obj] : ((X2 = X3) | ~p_s(X2,X0) | ~p_r(i_b,X2) | ~p_s(X3,X0) | ~p_r(i_b,X3)))) [predicate_definition_introduction]
+58. ! [X0 : obj] : (sP0(X0) <=> ((X0 = i_a) | (X0 = i_b))) [definition_folding 50,57]
+62. ! [X0 : obj] : ((sP0(X0) | (! [X1 : obj] : (~p_s(X1,X0) | ~p_r(i_b,X1)) | ? [X2 : obj, X3 : obj] : ((X2 != X3) & p_s(X2,X0) & p_r(i_b,X2) & p_s(X3,X0) & p_r(i_b,X3)))) & ((? [X1 : obj] : (p_s(X1,X0) & p_r(i_b,X1)) & ! [X2 : obj, X3 : obj] : ((X2 = X3) | ~p_s(X2,X0) | ~p_r(i_b,X2) | ~p_s(X3,X0) | ~p_r(i_b,X3))) | ~sP0(X0))) [nnf_transformation 57]
+63. ! [X0 : obj] : ((sP0(X0) | ! [X1 : obj] : (~p_s(X1,X0) | ~p_r(i_b,X1)) | ? [X2 : obj, X3 : obj] : ((X2 != X3) & p_s(X2,X0) & p_r(i_b,X2) & p_s(X3,X0) & p_r(i_b,X3))) & ((? [X1 : obj] : (p_s(X1,X0) & p_r(i_b,X1)) & ! [X2 : obj, X3 : obj] : ((X2 = X3) | ~p_s(X2,X0) | ~p_r(i_b,X2) | ~p_s(X3,X0) | ~p_r(i_b,X3))) | ~sP0(X0))) [flattening 62]
+64. ! [X0 : obj] : ((sP0(X0) | ! [X1 : obj] : (~p_s(X1,X0) | ~p_r(i_b,X1)) | ? [X2 : obj, X3 : obj] : ((X2 != X3) & p_s(X2,X0) & p_r(i_b,X2) & p_s(X3,X0) & p_r(i_b,X3))) & ((? [X4 : obj] : (p_s(X4,X0) & p_r(i_b,X4)) & ! [X5 : obj, X6 : obj] : ((X5 = X6) | ~p_s(X5,X0) | ~p_r(i_b,X5) | ~p_s(X6,X0) | ~p_r(i_b,X6))) | ~sP0(X0))) [rectify 63]
+65. ! [X0 : obj] : ((sP0(X0) | ! [X1 : obj] : (~p_s(X1,X0) | ~p_r(i_b,X1)) | ((sK3(X0) != sK4(X0)) & p_s(sK3(X0),X0) & p_r(i_b,sK3(X0)) & p_s(sK4(X0),X0) & p_r(i_b,sK4(X0)))) & (((p_s(sK5(X0),X0) & p_r(i_b,sK5(X0))) & ! [X5 : obj, X6 : obj] : ((X5 = X6) | ~p_s(X5,X0) | ~p_r(i_b,X5) | ~p_s(X6,X0) | ~p_r(i_b,X6))) | ~sP0(X0))) [skolemize 64]
+66. ! [X0 : obj] : ((sP0(X0) | ((i_a != X0) & (i_b != X0))) & (((X0 = i_a) | (X0 = i_b)) | ~sP0(X0))) [nnf_transformation 58]
+67. ! [X0 : obj] : ((sP0(X0) | ((i_a != X0) & (i_b != X0))) & ((X0 = i_a) | (X0 = i_b) | ~sP0(X0))) [flattening 66]
+68. ! [X0 : obj, X1 : obj] : (~p_s(X1,X0) | ? [X2 : obj, X3 : obj] : ((X2 != X3) & p_r(X2,X1) & (i_b = X2) & p_r(X3,X1) & (i_b = X3))) [rectify 52]
+69. ! [X0 : obj, X1 : obj] : (~p_s(X1,X0) | ((sK6(X1) != sK7(X1)) & p_r(sK6(X1),X1) & (i_b = sK6(X1)) & p_r(sK7(X1),X1) & (i_b = sK7(X1)))) [skolemize 68]
+118. p_s(sK5(X0),X0) | ~sP0(X0) [cnf_transformation 65]
+126. sP0(X0) | i_a != X0 [cnf_transformation 67]
+127. ~p_s(X1,X0) | i_b = sK7(X1) [cnf_transformation 69]
+129. ~p_s(X1,X0) | i_b = sK6(X1) [cnf_transformation 69]
+131. sK6(X1) != sK7(X1) | ~p_s(X1,X0) [cnf_transformation 69]
+148. sP0(i_a) [equality_resolution 126]
+167. ~sP0(X0) | i_b = sK7(sK5(X0)) [resolution 127,118]
+175. i_b = sK7(sK5(i_a)) [resolution 167,148]
+179. i_b != sK6(sK5(i_a)) | ~p_s(sK5(i_a),X0) [superposition 131,175]
+180. ~p_s(sK5(i_a),X0) [forward_subsumption_resolution 179,129]
+181. ~sP0(i_a) [resolution 180,118]
+182. $false [forward_subsumption_resolution 181,148]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 11 MB
+% Instructions burned: 43 (million)
+% ------------------------------
+% ------------------------------

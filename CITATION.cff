@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this test suite, please cite it using the metadata in this file."
+type: dataset
+title: "OWL 2 DL Conformance Tests with Independent Evidence (owl2dl-combinatorial-tests)"
+version: "1.0.0"
+license: CC-BY-4.0
+authors:
+  - name: "OWNER-FILLS-NAME-AND-AFFILIATION"
+abstract: "Small OWL 2 DL tests whose expected answers are checked independently of any DL reasoner by a first-order prover with a finite-model mode (Vampire). The 44,669 scored tests are released in the W3C conformance-test format, each with its proof or model, with a runner that reports each failure with its evidence."
+keywords:
+  - "OWL 2 DL"
+  - "conformance testing"
+  - "description logics"
+  - "automated theorem proving"
+  - "finite model finding"
+  - "benchmark"

@@ -1,0 +1,29 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 07_a_in_A
+% SZS output start Proof for 07_a_in_A
+37. ! [X0 : obj] : (c_A(X0) <=> (p_s(X0,X0) | ! [X1 : obj, X2 : obj] : ((p_s(X1,X0) & (X1 = i_a) & p_s(X2,X0) & (X2 = i_a)) => (X1 = X2)))) [input ax_1 "evidence/coverage/c0413/a_in_A.p"]
+44. ~c_A(i_a) [input query "evidence/coverage/c0413/a_in_A.p"]
+54. ! [X0 : obj] : ((p_s(X0,X0) | ! [X1 : obj, X2 : obj] : ((p_s(X1,X0) & (X1 = i_a) & p_s(X2,X0) & (X2 = i_a)) => (X1 = X2))) => c_A(X0)) [unused_predicate_definition_removal 37]
+60. ! [X0 : obj] : (c_A(X0) | (~p_s(X0,X0) & ? [X1 : obj, X2 : obj] : ((X1 != X2) & (p_s(X1,X0) & (X1 = i_a) & p_s(X2,X0) & (X2 = i_a))))) [ennf_transformation 54]
+61. ! [X0 : obj] : (c_A(X0) | (~p_s(X0,X0) & ? [X1 : obj, X2 : obj] : ((X1 != X2) & p_s(X1,X0) & (X1 = i_a) & p_s(X2,X0) & (X2 = i_a)))) [flattening 60]
+71. ! [X0 : obj] : (c_A(X0) | (~p_s(X0,X0) & ((sK1(X0) != sK2(X0)) & p_s(sK1(X0),X0) & (i_a = sK1(X0)) & p_s(sK2(X0),X0) & (i_a = sK2(X0))))) [skolemize 61]
+119. c_A(X0) | i_a = sK2(X0) [cnf_transformation 71]
+120. p_s(sK2(X0),X0) | c_A(X0) [cnf_transformation 71]
+124. ~p_s(X0,X0) | c_A(X0) [cnf_transformation 71]
+148. ~c_A(i_a) [cnf_transformation 44]
+196. i_a = sK2(i_a) [resolution 119,148]
+202. p_s(i_a,i_a) | c_A(i_a) [superposition 120,196]
+203. c_A(i_a) [forward_subsumption_resolution 202,124]
+205. $false [forward_subsumption_resolution 203,148]
+% SZS output end Proof for 07_a_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 11 MB
+% Instructions burned: 42 (million)
+% ------------------------------
+% ------------------------------

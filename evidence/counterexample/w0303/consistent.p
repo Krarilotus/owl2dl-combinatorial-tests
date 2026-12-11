@@ -1,0 +1,3 @@
+% Question: consistency
+% Format: fof
+fof(ax_1, axiom, (?[Y1, Y2] : (p_s(i_a, Y1) & ((?[Y3, Y4] : (p_r(Y1, Y3) & ((Y3 = i_a)) & p_r(Y1, Y4) & ((Y4 = i_a)) & (Y3 != Y4))) & (![Y5, Y6, Y7] : ((p_r(Y1, Y5) & ((Y5 = i_a)) & p_r(Y1, Y6) & ((Y6 = i_a)) & p_r(Y1, Y7) & ((Y7 = i_a))) => ((Y5 = Y6) | (Y5 = Y7) | (Y6 = Y7))))) & p_s(i_a, Y2) & ((?[Y8, Y9] : (p_r(Y2, Y8) & ((Y8 = i_a)) & p_r(Y2, Y9) & ((Y9 = i_a)) & (Y8 != Y9))) & (![Y10, Y11, Y12] : ((p_r(Y2, Y10) & ((Y10 = i_a)) & p_r(Y2, Y11) & ((Y11 = i_a)) & p_r(Y2, Y12) & ((Y12 = i_a))) => ((Y10 = Y11) | (Y10 = Y12) | (Y11 = Y12))))) & (Y1 != Y2)))).

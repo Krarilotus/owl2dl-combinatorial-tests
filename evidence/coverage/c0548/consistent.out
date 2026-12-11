@@ -1,0 +1,27 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+37. ! [X0 : obj, X1 : obj] : ($true => ? [X2 : obj] : (p_r(X0,X2) & ! [X3 : obj] : ~ (p_r(X3,X2) & $true))) [input ax_2 "evidence/coverage/c0548/consistent.p"]
+39. ! [X0 : obj, X1 : obj] : (p_r(X0,X1) => (? [X2 : obj] : (p_r(X2,X1) & ? [X3 : obj, X4 : obj] : (p_s(X2,X3) & $false & p_s(X2,X4) & $false & (X3 != X4)) & ! [X5 : obj, X6 : obj, X7 : obj] : ((p_s(X2,X5) & $false & p_s(X2,X6) & $false & p_s(X2,X7) & $false) => ((X5 = X6) | (X5 = X7) | (X6 = X7)))) & ! [X8 : obj, X9 : obj] : ((p_r(X8,X1) & ? [X10 : obj, X11 : obj] : (p_s(X8,X10) & $false & p_s(X8,X11) & $false & (X10 != X11)) & ! [X12 : obj, X13 : obj, X14 : obj] : ((p_s(X8,X12) & $false & p_s(X8,X13) & $false & p_s(X8,X14) & $false) => ((X12 = X13) | (X12 = X14) | (X13 = X14))) & p_r(X9,X1) & ? [X15 : obj, X16 : obj] : (p_s(X9,X15) & $false & p_s(X9,X16) & $false & (X15 != X16)) & ! [X17 : obj, X18 : obj, X19 : obj] : ((p_s(X9,X17) & $false & p_s(X9,X18) & $false & p_s(X9,X19) & $false) => ((X17 = X18) | (X17 = X19) | (X18 = X19)))) => (X8 = X9)))) [input ax_4 "evidence/coverage/c0548/consistent.p"]
+44. ! [X0 : obj] : ($true => ? [X2 : obj] : (p_r(X0,X2) & ! [X3 : obj] : ~ (p_r(X3,X2) & $true))) [rectify 37]
+45. ! [X0 : obj] : ? [X2 : obj] : (p_r(X0,X2) & ! [X3 : obj] : ~ p_r(X3,X2)) [true_and_false_elimination 44]
+46. ! [X0 : obj] : ? [X2 : obj] : (p_r(X0,X2) & ! [X3 : obj] : ~p_r(X3,X2)) [flattening 45]
+49. ! [X0 : obj, X1 : obj] : ~ p_r(X0,X1) [true_and_false_elimination 39]
+50. ! [X0 : obj, X1 : obj] : ~p_r(X0,X1) [flattening 49]
+56. ! [X0 : obj] : ? [X1 : obj] : (p_r(X0,X1) & ! [X2 : obj] : ~p_r(X2,X1)) [rectify 46]
+57. ! [X0 : obj] : (p_r(X0,sK0(X0)) & ! [X2 : obj] : ~p_r(X2,sK0(X0))) [skolemize 56]
+99. p_r(X0,sK0(X0)) [cnf_transformation 57]
+100. ~p_r(X0,X1) [cnf_transformation 50]
+102. $false [forward_subsumption_resolution 99,100]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.002 s
+% Peak memory usage: 10 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

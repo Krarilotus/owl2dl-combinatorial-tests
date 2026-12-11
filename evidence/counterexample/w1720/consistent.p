@@ -1,0 +1,4 @@
+% Question: consistency
+% Format: fof
+fof(ax_1, axiom, (![X1, Y2] : ($true => (![Y3, Y4] : ((p_r(Y3, X1) & p_r(Y3, Y3) & p_r(Y4, X1) & p_r(Y4, Y4)) => ((Y3 = Y4))))))).
+fof(ax_2, axiom, (![X5] : p_r(X5, X5))).

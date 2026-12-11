@@ -1,0 +1,4 @@
+% Question: consistency
+% Format: fof
+fof(ax_1, axiom, (![X1] : (p_r(X1, X1) <=> p_s(X1, X1)))).
+fof(ax_2, axiom, (![X2] : p_r(X2, X2))).

@@ -1,0 +1,41 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 01_A_sat
+% SZS output start Proof for 01_A_sat
+37. ! [X0 : obj] : (c_A(X0) <=> (p_r(X0,X0) | ? [X1 : obj] : (p_s(X0,X1) & p_r(i_a,X1)))) [input ax_2 "evidence/coverage/c1975/A_sat.p"]
+40. ! [X0 : obj, X1 : obj] : (p_r(X0,X1) => ! [X2 : obj] : ($true => ! [X3 : obj] : (p_r(X3,X2) => $false))) [input ax_5 "evidence/coverage/c1975/A_sat.p"]
+43. ? [X0 : obj] : c_A(X0) [input query "evidence/coverage/c1975/A_sat.p"]
+45. ! [X0 : obj, X1 : obj] : (p_r(X0,X1) => ! [X2 : obj] : ! [X3 : obj] : ~ p_r(X3,X2)) [true_and_false_elimination 40]
+46. ! [X0 : obj, X1 : obj] : (p_r(X0,X1) => ! [X2 : obj, X3 : obj] : ~p_r(X3,X2)) [flattening 45]
+50. ! [X0 : obj] : (c_A(X0) => (p_r(X0,X0) | ? [X1 : obj] : (p_s(X0,X1) & p_r(i_a,X1)))) [unused_predicate_definition_removal 37]
+56. ! [X0 : obj] : ((p_r(X0,X0) | ? [X1 : obj] : (p_s(X0,X1) & p_r(i_a,X1))) | ~c_A(X0)) [ennf_transformation 50]
+57. ! [X0 : obj] : (p_r(X0,X0) | ? [X1 : obj] : (p_s(X0,X1) & p_r(i_a,X1)) | ~c_A(X0)) [flattening 56]
+59. ! [X0 : obj, X1 : obj] : (! [X2 : obj, X3 : obj] : ~p_r(X3,X2) | ~p_r(X0,X1)) [ennf_transformation 46]
+60. ! [X0 : obj] : (p_r(X0,X0) | (p_s(X0,sK0(X0)) & p_r(i_a,sK0(X0))) | ~c_A(X0)) [skolemize 57]
+61. c_A(sK1) [skolemize 43]
+102. p_r(i_a,sK0(X0)) | p_r(X0,X0) | ~c_A(X0) [cnf_transformation 60]
+105. ~p_r(X3,X2) | ~p_r(X0,X1) [cnf_transformation 59]
+107. c_A(sK1) [cnf_transformation 61]
+109. 1 <=> ! [X0 : obj, X1 : obj] : ~p_r(X0,X1) [avatar_definition]
+110. ~p_r(X0,X1) <- (1) [avatar_component_clause 109]
+111. 1 | 1 [avatar_split_clause 105,109,109]
+130. p_r(i_a,sK0(X0)) | ~c_A(X0) <- (1) [resolution 102,110]
+131. ~c_A(X0) <- (1) [forward_subsumption_resolution 130,110]
+135. $false <- (1) [resolution 131,107]
+136. ~1 [avatar_contradiction_clause 135]
+s1. 1 | 1 [sat_conversion 111]
+s2. 1 [rat s1]
+s3. ~1 [sat_conversion 136]
+s4. # [rat s2,s3]
+137. $false [avatar_sat_refutation s4]
+% SZS output end Proof for 01_A_sat
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 11 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

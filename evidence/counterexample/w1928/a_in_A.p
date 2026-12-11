@@ -1,0 +1,4 @@
+% Question: a_in_A
+% Format: fof
+fof(ax_1, axiom, (![X1, Y2] : ($true => ((?[Y3] : (p_r(X1, Y3) & ((?[Y4, Y5] : (p_r(Y3, Y4) & $true & p_r(Y3, Y5) & $true & (Y4 != Y5))) & (![Y6, Y7, Y8] : ((p_r(Y3, Y6) & $true & p_r(Y3, Y7) & $true & p_r(Y3, Y8) & $true) => ((Y6 = Y7) | (Y6 = Y8) | (Y7 = Y8))))))) & (![Y9, Y10] : ((p_r(X1, Y9) & ((?[Y11, Y12] : (p_r(Y9, Y11) & $true & p_r(Y9, Y12) & $true & (Y11 != Y12))) & (![Y13, Y14, Y15] : ((p_r(Y9, Y13) & $true & p_r(Y9, Y14) & $true & p_r(Y9, Y15) & $true) => ((Y13 = Y14) | (Y13 = Y15) | (Y14 = Y15))))) & p_r(X1, Y10) & ((?[Y16, Y17] : (p_r(Y10, Y16) & $true & p_r(Y10, Y17) & $true & (Y16 != Y17))) & (![Y18, Y19, Y20] : ((p_r(Y10, Y18) & $true & p_r(Y10, Y19) & $true & p_r(Y10, Y20) & $true) => ((Y18 = Y19) | (Y18 = Y20) | (Y19 = Y20)))))) => ((Y9 = Y10)))))))).
+fof(query, axiom, (~c_A(i_a))).

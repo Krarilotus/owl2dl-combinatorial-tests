@@ -1,0 +1,33 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 04_B_sub_A
+% SZS output start Proof for 04_B_sub_A
+36. ! [X0 : obj] : (c_B(X0) <=> (c_A(X0) | ? [X1 : obj, X2 : obj] : (p_s(X0,X1) & (X1 = i_b) & p_s(X0,X2) & (X2 = i_b) & (X1 != X2)))) [input ax_1 "evidence/coverage/c1871/B_sub_A.p"]
+42. ? [X0 : obj] : (c_B(X0) & ~c_A(X0)) [input query "evidence/coverage/c1871/B_sub_A.p"]
+45. ! [X0 : obj] : (c_B(X0) => (c_A(X0) | ? [X1 : obj, X2 : obj] : (p_s(X0,X1) & (X1 = i_b) & p_s(X0,X2) & (X2 = i_b) & (X1 != X2)))) [unused_predicate_definition_removal 36]
+51. ! [X0 : obj] : ((c_A(X0) | ? [X1 : obj, X2 : obj] : (p_s(X0,X1) & (X1 = i_b) & p_s(X0,X2) & (X2 = i_b) & (X1 != X2))) | ~c_B(X0)) [ennf_transformation 45]
+52. ! [X0 : obj] : (c_A(X0) | ? [X1 : obj, X2 : obj] : (p_s(X0,X1) & (X1 = i_b) & p_s(X0,X2) & (X2 = i_b) & (X1 != X2)) | ~c_B(X0)) [flattening 51]
+54. ! [X0 : obj] : (c_A(X0) | (p_s(X0,sK0(X0)) & (i_b = sK0(X0)) & p_s(X0,sK1(X0)) & (i_b = sK1(X0)) & (sK0(X0) != sK1(X0))) | ~c_B(X0)) [skolemize 52]
+55. c_B(sK2) & ~c_A(sK2) [skolemize 42]
+95. sK0(X0) != sK1(X0) | c_A(X0) | ~c_B(X0) [cnf_transformation 54]
+96. ~c_B(X0) | i_b = sK1(X0) | c_A(X0) [cnf_transformation 54]
+98. ~c_B(X0) | i_b = sK0(X0) | c_A(X0) [cnf_transformation 54]
+102. ~c_A(sK2) [cnf_transformation 55]
+103. c_B(sK2) [cnf_transformation 55]
+122. i_b = sK1(sK2) | c_A(sK2) [resolution 96,103]
+123. i_b = sK1(sK2) [forward_subsumption_resolution 122,102]
+126. i_b != sK0(sK2) | c_A(sK2) | ~c_B(sK2) [superposition 95,123]
+129. c_A(sK2) | ~c_B(sK2) [forward_subsumption_resolution 126,98]
+131. ~c_B(sK2) [forward_subsumption_resolution 129,102]
+132. $false [forward_subsumption_resolution 131,103]
+% SZS output end Proof for 04_B_sub_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 11 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

@@ -1,0 +1,224 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Detected minimum model sizes of [4]
+% Detected maximum model sizes of [17]
+% TRYING [4]
+% TRYING [5]
+% TRYING [6]
+% TRYING [7]
+% TRYING [8]
+% TRYING [9]
+% TRYING [10]
+% TRYING [11]
+% TRYING [12]
+% TRYING [13]
+% TRYING [14]
+% Finite Model Found!
+% SZS status Satisfiable for 03_A_sub_B
+% SZS output start FiniteModel for 03_A_sub_B
+tff('declare_$i1',type,'fmb_$i_1':$i).
+tff('finite_domain_$i',axiom,
+      ! [X:$i] : (
+         X = 'fmb_$i_1'
+      ) ).
+
+tff(declare_obj,type,obj:$tType).
+tff(declare_obj1,type,fmb_obj_1:obj).
+tff(finite_domain_obj,axiom,
+      ! [X:obj] : (
+         X = fmb_obj_1
+      ) ).
+
+tff(declare_dat,type,dat:$tType).
+tff(declare_dat1,type,fmb_dat_1:dat).
+tff(declare_dat2,type,fmb_dat_2:dat).
+tff(declare_dat3,type,fmb_dat_3:dat).
+tff(declare_dat4,type,fmb_dat_4:dat).
+tff(declare_dat5,type,fmb_dat_5:dat).
+tff(declare_dat6,type,fmb_dat_6:dat).
+tff(declare_dat7,type,fmb_dat_7:dat).
+tff(declare_dat8,type,fmb_dat_8:dat).
+tff(declare_dat9,type,fmb_dat_9:dat).
+tff(declare_dat10,type,fmb_dat_10:dat).
+tff(declare_dat11,type,fmb_dat_11:dat).
+tff(declare_dat12,type,fmb_dat_12:dat).
+tff(declare_dat13,type,fmb_dat_13:dat).
+tff(declare_dat14,type,fmb_dat_14:dat).
+tff(finite_domain_dat,axiom,
+      ! [X:dat] : (
+         X = fmb_dat_1 | X = fmb_dat_2 | X = fmb_dat_3 | X = fmb_dat_4 | X = fmb_dat_5 | 
+         X = fmb_dat_6 | X = fmb_dat_7 | X = fmb_dat_8 | X = fmb_dat_9 | X = fmb_dat_10 | 
+         X = fmb_dat_11 | X = fmb_dat_12 | X = fmb_dat_13 | X = fmb_dat_14
+      ) ).
+
+tff(distinct_domain_dat,axiom,
+         fmb_dat_1 != fmb_dat_2 & fmb_dat_1 != fmb_dat_3 & fmb_dat_1 != fmb_dat_4 & fmb_dat_1 != fmb_dat_5 & fmb_dat_1 != fmb_dat_6 & 
+         fmb_dat_1 != fmb_dat_7 & fmb_dat_1 != fmb_dat_8 & fmb_dat_1 != fmb_dat_9 & fmb_dat_1 != fmb_dat_10 & fmb_dat_1 != fmb_dat_11 & 
+         fmb_dat_1 != fmb_dat_12 & fmb_dat_1 != fmb_dat_13 & fmb_dat_1 != fmb_dat_14 & fmb_dat_2 != fmb_dat_3 & fmb_dat_2 != fmb_dat_4 & 
+         fmb_dat_2 != fmb_dat_5 & fmb_dat_2 != fmb_dat_6 & fmb_dat_2 != fmb_dat_7 & fmb_dat_2 != fmb_dat_8 & fmb_dat_2 != fmb_dat_9 & 
+         fmb_dat_2 != fmb_dat_10 & fmb_dat_2 != fmb_dat_11 & fmb_dat_2 != fmb_dat_12 & fmb_dat_2 != fmb_dat_13 & fmb_dat_2 != fmb_dat_14 & 
+         fmb_dat_3 != fmb_dat_4 & fmb_dat_3 != fmb_dat_5 & fmb_dat_3 != fmb_dat_6 & fmb_dat_3 != fmb_dat_7 & fmb_dat_3 != fmb_dat_8 & 
+         fmb_dat_3 != fmb_dat_9 & fmb_dat_3 != fmb_dat_10 & fmb_dat_3 != fmb_dat_11 & fmb_dat_3 != fmb_dat_12 & fmb_dat_3 != fmb_dat_13 & 
+         fmb_dat_3 != fmb_dat_14 & fmb_dat_4 != fmb_dat_5 & fmb_dat_4 != fmb_dat_6 & fmb_dat_4 != fmb_dat_7 & fmb_dat_4 != fmb_dat_8 & 
+         fmb_dat_4 != fmb_dat_9 & fmb_dat_4 != fmb_dat_10 & fmb_dat_4 != fmb_dat_11 & fmb_dat_4 != fmb_dat_12 & fmb_dat_4 != fmb_dat_13 & 
+         fmb_dat_4 != fmb_dat_14 & fmb_dat_5 != fmb_dat_6 & fmb_dat_5 != fmb_dat_7 & fmb_dat_5 != fmb_dat_8 & fmb_dat_5 != fmb_dat_9 & 
+         fmb_dat_5 != fmb_dat_10 & fmb_dat_5 != fmb_dat_11 & fmb_dat_5 != fmb_dat_12 & fmb_dat_5 != fmb_dat_13 & fmb_dat_5 != fmb_dat_14 & 
+         fmb_dat_6 != fmb_dat_7 & fmb_dat_6 != fmb_dat_8 & fmb_dat_6 != fmb_dat_9 & fmb_dat_6 != fmb_dat_10 & fmb_dat_6 != fmb_dat_11 & 
+         fmb_dat_6 != fmb_dat_12 & fmb_dat_6 != fmb_dat_13 & fmb_dat_6 != fmb_dat_14 & fmb_dat_7 != fmb_dat_8 & fmb_dat_7 != fmb_dat_9 & 
+         fmb_dat_7 != fmb_dat_10 & fmb_dat_7 != fmb_dat_11 & fmb_dat_7 != fmb_dat_12 & fmb_dat_7 != fmb_dat_13 & fmb_dat_7 != fmb_dat_14 & 
+         fmb_dat_8 != fmb_dat_9 & fmb_dat_8 != fmb_dat_10 & fmb_dat_8 != fmb_dat_11 & fmb_dat_8 != fmb_dat_12 & fmb_dat_8 != fmb_dat_13 & 
+         fmb_dat_8 != fmb_dat_14 & fmb_dat_9 != fmb_dat_10 & fmb_dat_9 != fmb_dat_11 & fmb_dat_9 != fmb_dat_12 & fmb_dat_9 != fmb_dat_13 & 
+         fmb_dat_9 != fmb_dat_14 & fmb_dat_10 != fmb_dat_11 & fmb_dat_10 != fmb_dat_12 & fmb_dat_10 != fmb_dat_13 & fmb_dat_10 != fmb_dat_14 & 
+         fmb_dat_11 != fmb_dat_12 & fmb_dat_11 != fmb_dat_13 & fmb_dat_11 != fmb_dat_14 & fmb_dat_12 != fmb_dat_13 & fmb_dat_12 != fmb_dat_14 & 
+         fmb_dat_13 != fmb_dat_14
+).
+
+tff(declare_i_a,type,i_a:obj).
+tff(i_a_definition,axiom,i_a = fmb_obj_1).
+tff(declare_i_b,type,i_b:obj).
+tff(i_b_definition,axiom,i_b = fmb_obj_1).
+tff(declare_lit_int_0,type,lit_int_0:dat).
+tff(lit_int_0_definition,axiom,lit_int_0 = fmb_dat_1).
+tff(declare_d_neg_1,type,d_neg_1:dat).
+tff(d_neg_1_definition,axiom,d_neg_1 = fmb_dat_2).
+tff(declare_d_neg_2,type,d_neg_2:dat).
+tff(d_neg_2_definition,axiom,d_neg_2 = fmb_dat_3).
+tff(declare_d_neg_3,type,d_neg_3:dat).
+tff(d_neg_3_definition,axiom,d_neg_3 = fmb_dat_4).
+tff(declare_lit_int_1,type,lit_int_1:dat).
+tff(lit_int_1_definition,axiom,lit_int_1 = fmb_dat_5).
+tff(declare_d_pos_2,type,d_pos_2:dat).
+tff(d_pos_2_definition,axiom,d_pos_2 = fmb_dat_6).
+tff(declare_d_pos_3,type,d_pos_3:dat).
+tff(d_pos_3_definition,axiom,d_pos_3 = fmb_dat_7).
+tff(declare_d_pos_4,type,d_pos_4:dat).
+tff(d_pos_4_definition,axiom,d_pos_4 = fmb_dat_8).
+tff(declare_d_str_1,type,d_str_1:dat).
+tff(d_str_1_definition,axiom,d_str_1 = fmb_dat_9).
+tff(declare_d_str_2,type,d_str_2:dat).
+tff(d_str_2_definition,axiom,d_str_2 = fmb_dat_10).
+tff(declare_d_str_3,type,d_str_3:dat).
+tff(d_str_3_definition,axiom,d_str_3 = fmb_dat_11).
+tff(declare_d_oth_1,type,d_oth_1:dat).
+tff(d_oth_1_definition,axiom,d_oth_1 = fmb_dat_12).
+tff(declare_d_oth_2,type,d_oth_2:dat).
+tff(d_oth_2_definition,axiom,d_oth_2 = fmb_dat_13).
+tff(declare_d_oth_3,type,d_oth_3:dat).
+tff(d_oth_3_definition,axiom,d_oth_3 = fmb_dat_14).
+tff(declare_c_A,type,c_A: (obj) > $o).
+tff(predicate_c_A,axiom,
+           c_A(fmb_obj_1)
+
+).
+
+tff(declare_c_B,type,c_B: (obj) > $o).
+tff(predicate_c_B,axiom,
+           ~c_B(fmb_obj_1)
+
+).
+
+tff(declare_dp_d,type,dp_d: (obj * dat) > $o).
+tff(predicate_dp_d,axiom,
+           dp_d(fmb_obj_1,fmb_dat_1)
+         & dp_d(fmb_obj_1,fmb_dat_2)
+         & dp_d(fmb_obj_1,fmb_dat_3)
+         & dp_d(fmb_obj_1,fmb_dat_4)
+         & dp_d(fmb_obj_1,fmb_dat_5)
+         & dp_d(fmb_obj_1,fmb_dat_6)
+         & dp_d(fmb_obj_1,fmb_dat_7)
+         & dp_d(fmb_obj_1,fmb_dat_8)
+         & dp_d(fmb_obj_1,fmb_dat_9)
+         & dp_d(fmb_obj_1,fmb_dat_10)
+         & dp_d(fmb_obj_1,fmb_dat_11)
+         & dp_d(fmb_obj_1,fmb_dat_12)
+         & dp_d(fmb_obj_1,fmb_dat_13)
+         & dp_d(fmb_obj_1,fmb_dat_14)
+
+).
+
+tff(declare_dt_integer,type,dt_integer: (dat) > $o).
+tff(predicate_dt_integer,axiom,
+           dt_integer(fmb_dat_1)
+         & dt_integer(fmb_dat_2)
+         & dt_integer(fmb_dat_3)
+         & dt_integer(fmb_dat_4)
+         & dt_integer(fmb_dat_5)
+         & dt_integer(fmb_dat_6)
+         & dt_integer(fmb_dat_7)
+         & dt_integer(fmb_dat_8)
+         & ~dt_integer(fmb_dat_9)
+         & ~dt_integer(fmb_dat_10)
+         & ~dt_integer(fmb_dat_11)
+         & ~dt_integer(fmb_dat_12)
+         & ~dt_integer(fmb_dat_13)
+         & ~dt_integer(fmb_dat_14)
+
+).
+
+tff(declare_dt_string,type,dt_string: (dat) > $o).
+tff(predicate_dt_string,axiom,
+           ~dt_string(fmb_dat_1)
+         & ~dt_string(fmb_dat_2)
+         & ~dt_string(fmb_dat_3)
+         & ~dt_string(fmb_dat_4)
+         & ~dt_string(fmb_dat_5)
+         & ~dt_string(fmb_dat_6)
+         & ~dt_string(fmb_dat_7)
+         & ~dt_string(fmb_dat_8)
+         & dt_string(fmb_dat_9)
+         & dt_string(fmb_dat_10)
+         & dt_string(fmb_dat_11)
+         & ~dt_string(fmb_dat_12)
+         & ~dt_string(fmb_dat_13)
+         & ~dt_string(fmb_dat_14)
+
+).
+
+tff(declare_dt_int_le0,type,dt_int_le0: (dat) > $o).
+tff(predicate_dt_int_le0,axiom,
+           dt_int_le0(fmb_dat_1)
+         & dt_int_le0(fmb_dat_2)
+         & dt_int_le0(fmb_dat_3)
+         & dt_int_le0(fmb_dat_4)
+         & ~dt_int_le0(fmb_dat_5)
+         & ~dt_int_le0(fmb_dat_6)
+         & ~dt_int_le0(fmb_dat_7)
+         & ~dt_int_le0(fmb_dat_8)
+         & ~dt_int_le0(fmb_dat_9)
+         & ~dt_int_le0(fmb_dat_10)
+         & ~dt_int_le0(fmb_dat_11)
+         & ~dt_int_le0(fmb_dat_12)
+         & ~dt_int_le0(fmb_dat_13)
+         & ~dt_int_le0(fmb_dat_14)
+
+).
+
+tff(declare_dt_int_ge1,type,dt_int_ge1: (dat) > $o).
+tff(predicate_dt_int_ge1,axiom,
+           ~dt_int_ge1(fmb_dat_1)
+         & ~dt_int_ge1(fmb_dat_2)
+         & ~dt_int_ge1(fmb_dat_3)
+         & ~dt_int_ge1(fmb_dat_4)
+         & dt_int_ge1(fmb_dat_5)
+         & dt_int_ge1(fmb_dat_6)
+         & dt_int_ge1(fmb_dat_7)
+         & dt_int_ge1(fmb_dat_8)
+         & ~dt_int_ge1(fmb_dat_9)
+         & ~dt_int_ge1(fmb_dat_10)
+         & ~dt_int_ge1(fmb_dat_11)
+         & ~dt_int_ge1(fmb_dat_12)
+         & ~dt_int_ge1(fmb_dat_13)
+         & ~dt_int_ge1(fmb_dat_14)
+
+).
+
+% SZS output end FiniteModel for 03_A_sub_B
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.007 s
+% Peak memory usage: 9 MB
+% Instructions burned: 41 (million)
+% ------------------------------
+% ------------------------------

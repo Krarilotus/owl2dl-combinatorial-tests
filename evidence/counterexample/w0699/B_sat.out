@@ -1,0 +1,24 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 02_B_sat
+% SZS output start Proof for 02_B_sat
+2. ! [X0] : ~ (c_B(X0) & ! [X1] : ($true => $true)) [input ax_2 "evidence/counterexample/w0699/B_sat.p"]
+3. ? [X0] : c_B(X0) [input query "evidence/counterexample/w0699/B_sat.p"]
+6. ! [X0] : ~ (c_B(X0) & ($true => $true)) [rectify 2]
+7. ! [X0] : ~ c_B(X0) [true_and_false_elimination 6]
+8. ! [X0] : ~c_B(X0) [flattening 7]
+10. c_B(sK0) [skolemize 3]
+11. ~c_B(X0) [cnf_transformation 8]
+12. c_B(sK0) [cnf_transformation 10]
+13. $false [resolution 12,11]
+% SZS output end Proof for 02_B_sat
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 10 MB
+% Instructions burned: 37 (million)
+% ------------------------------
+% ------------------------------

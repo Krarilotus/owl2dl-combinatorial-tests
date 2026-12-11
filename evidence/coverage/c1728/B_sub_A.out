@@ -1,0 +1,23 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 04_B_sub_A
+% SZS output start Proof for 04_B_sub_A
+38. ! [X0 : obj] : (c_A(X0) <=> ((? [X1 : obj] : (p_s(X0,X1) & $true) & ! [X2 : obj, X3 : obj] : ((p_s(X0,X2) & $true & p_s(X0,X3) & $true) => (X2 = X3))) | $true)) [input ax_2 "evidence/coverage/c1728/B_sub_A.p"]
+44. ? [X0 : obj] : (c_B(X0) & ~c_A(X0)) [input query "evidence/coverage/c1728/B_sub_A.p"]
+46. ! [X0 : obj] : c_A(X0) [true_and_false_elimination 38]
+60. ? [X0 : obj] : ~c_A(X0) [pure_predicate_removal 44]
+75. ~c_A(sK9) [skolemize 60]
+115. c_A(X0) [cnf_transformation 46]
+131. ~c_A(sK9) [cnf_transformation 75]
+199. $false [resolution 131,115]
+% SZS output end Proof for 04_B_sub_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.002 s
+% Peak memory usage: 11 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

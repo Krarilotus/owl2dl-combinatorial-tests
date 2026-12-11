@@ -1,0 +1,6 @@
+% Question: B_sat
+% Format: fof
+fof(ax_1, axiom, (![X1, Y2] : ($true <=> $true))).
+fof(ax_2, axiom, (![X3, Y4] : ($true => $true))).
+fof(ax_3, axiom, (i_a = i_b)).
+fof(query, axiom, (?[XQ] : c_B(XQ))).

@@ -1,0 +1,26 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 04_B_sub_A
+% SZS output start Proof for 04_B_sub_A
+36. ! [X0 : obj] : (c_A(X0) <=> (c_B(X0) | dp_d(X0,lit_int_1))) [input ax_1 "evidence/counterexample/w0513/B_sub_A.p"]
+39. ? [X0 : obj] : (c_B(X0) & ~c_A(X0)) [input query "evidence/counterexample/w0513/B_sub_A.p"]
+43. ! [X0 : obj] : ((c_B(X0) | dp_d(X0,lit_int_1)) => c_A(X0)) [unused_predicate_definition_removal 36]
+46. ! [X0 : obj] : (c_B(X0) => c_A(X0)) [pure_predicate_removal 43]
+50. ! [X0 : obj] : (c_A(X0) | ~c_B(X0)) [ennf_transformation 46]
+51. c_B(sK0) & ~c_A(sK0) [skolemize 39]
+91. ~c_B(X0) | c_A(X0) [cnf_transformation 50]
+92. ~c_A(sK0) [cnf_transformation 51]
+93. c_B(sK0) [cnf_transformation 51]
+109. c_A(sK0) [resolution 91,93]
+110. $false [forward_subsumption_resolution 109,92]
+% SZS output end Proof for 04_B_sub_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.005 s
+% Peak memory usage: 11 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

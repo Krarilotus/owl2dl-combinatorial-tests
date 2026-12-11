@@ -1,0 +1,29 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+36. ! [X0 : obj] : ($true <=> ? [X1 : obj] : (p_s(X0,X1) & p_s(X1,X1))) [input ax_1 "evidence/coverage/c1036/consistent.p"]
+40. ! [X0 : obj, X1 : obj] : (p_s(X0,X1) => ? [X2 : obj] : (p_s(X1,X2) & ? [X3 : obj] : (p_s(X3,X2) & p_r(X3,X3)))) [input ax_5 "evidence/coverage/c1036/consistent.p"]
+41. ! [X0 : obj, X1 : obj] : (p_r(X0,X1) => ~p_r(X1,X0)) [input ax_6 "evidence/coverage/c1036/consistent.p"]
+43. ! [X0 : obj] : ? [X1 : obj] : (p_s(X0,X1) & p_s(X1,X1)) [true_and_false_elimination 36]
+51. ! [X0 : obj, X1 : obj] : (? [X2 : obj] : (p_s(X1,X2) & ? [X3 : obj] : (p_s(X3,X2) & p_r(X3,X3))) | ~p_s(X0,X1)) [ennf_transformation 40]
+52. ! [X0 : obj, X1 : obj] : (~p_r(X1,X0) | ~p_r(X0,X1)) [ennf_transformation 41]
+53. ! [X0 : obj] : (p_s(X0,sK0(X0)) & p_s(sK0(X0),sK0(X0))) [skolemize 43]
+54. ! [X0 : obj, X1 : obj] : ((p_s(X1,sK1(X1)) & (p_s(sK2(X1),sK1(X1)) & p_r(sK2(X1),sK2(X1)))) | ~p_s(X0,X1)) [skolemize 51]
+94. p_s(sK0(X0),sK0(X0)) [cnf_transformation 53]
+97. ~p_s(X0,X1) | p_r(sK2(X1),sK2(X1)) [cnf_transformation 54]
+100. ~p_r(X1,X0) | ~p_r(X0,X1) [cnf_transformation 52]
+119. p_r(sK2(sK0(X0)),sK2(sK0(X0))) [resolution 97,94]
+126. ~p_r(sK2(sK0(X0)),sK2(sK0(X0))) [resolution 119,100]
+127. $false [forward_subsumption_resolution 126,119]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.015 s
+% Peak memory usage: 11 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

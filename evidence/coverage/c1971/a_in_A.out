@@ -1,0 +1,52 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 07_a_in_A
+% SZS output start Proof for 07_a_in_A
+36. ! [X0 : obj] : (named(X0) <=> ((X0 = i_a) | (X0 = i_b))) [input named_def "evidence/coverage/c1971/a_in_A.p"]
+37. ! [X0 : obj] : (c_A(X0) <=> ((X0 = i_b) | ? [X1 : obj] : (p_s(X0,X1) & c_B(X1)))) [input ax_1 "evidence/coverage/c1971/a_in_A.p"]
+43. ! [X0 : obj, X1 : obj, X2 : obj] : ((named(X0) & named(X1) & $true & $true & named(X2) & $true & $true) => (X0 = X1)) [input ax_7 "evidence/coverage/c1971/a_in_A.p"]
+44. ~c_A(i_a) [input query "evidence/coverage/c1971/a_in_A.p"]
+51. ! [X0 : obj, X1 : obj, X2 : obj] : ((named(X0) & named(X1) & named(X2)) => (X0 = X1)) [true_and_false_elimination 43]
+53. ! [X0 : obj] : (((X0 = i_b) | ? [X1 : obj] : (p_s(X0,X1) & c_B(X1))) => c_A(X0)) [unused_predicate_definition_removal 37]
+54. ! [X0 : obj] : (((X0 = i_a) | (X0 = i_b)) => named(X0)) [unused_predicate_definition_removal 36]
+56. ! [X0 : obj] : ((X0 = i_b) => c_A(X0)) [pure_predicate_removal 53]
+63. ! [X0 : obj] : (named(X0) | ((i_a != X0) & (i_b != X0))) [ennf_transformation 54]
+64. ! [X0 : obj] : (c_A(X0) | (i_b != X0)) [ennf_transformation 56]
+65. ! [X0 : obj, X1 : obj, X2 : obj] : ((X0 = X1) | (~named(X0) | ~named(X1) | ~named(X2))) [ennf_transformation 51]
+66. ! [X0 : obj, X1 : obj, X2 : obj] : ((X0 = X1) | ~named(X0) | ~named(X1) | ~named(X2)) [flattening 65]
+106. named(X0) | i_b != X0 [cnf_transformation 63]
+107. named(X0) | i_a != X0 [cnf_transformation 63]
+108. c_A(X0) | i_b != X0 [cnf_transformation 64]
+109. X0 = X1 | ~named(X0) | ~named(X1) | ~named(X2) [cnf_transformation 66]
+110. ~c_A(i_a) [cnf_transformation 44]
+111. named(i_a) [equality_resolution 107]
+112. named(i_b) [equality_resolution 106]
+113. c_A(i_b) [equality_resolution 108]
+115. 1 <=> ! [X2 : obj] : ~named(X2) [avatar_definition]
+116. ~named(X2) <- (1) [avatar_component_clause 115]
+118. 2 <=> ! [X0 : obj, X1 : obj] : ((X0 = X1) | ~named(X1) | ~named(X0)) [avatar_definition]
+119. ~named(X1) | X0 = X1 | ~named(X0) <- (2) [avatar_component_clause 118]
+120. 1 | 2 [avatar_split_clause 109,118,115]
+136. ~named(X0) | i_a = X0 <- (2) [resolution 119,111]
+139. i_a = i_b <- (2) [resolution 136,112]
+140. c_A(i_a) <- (2) [superposition 113,139]
+142. $false <- (2) [forward_subsumption_resolution 140,110]
+143. ~2 [avatar_contradiction_clause 142]
+144. $false <- (1) [resolution 116,111]
+147. ~1 [avatar_contradiction_clause 144]
+s1. 1 | 2 [sat_conversion 120]
+s2. ~2 [sat_conversion 143]
+s4. ~1 [sat_conversion 147]
+s5. # [rat s1,s2,s4]
+148. $false [avatar_sat_refutation s5]
+% SZS output end Proof for 07_a_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 12 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

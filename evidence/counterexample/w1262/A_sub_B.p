@@ -1,0 +1,6 @@
+% Question: A_sub_B
+% Format: fof
+fof(named_def, axiom, ![X] : (named(X) <=> ((X = i_a) | (X = i_b)))).
+fof(ax_1, axiom, (![X1] : p_r(X1, X1))).
+fof(ax_2, axiom, (![X2, Y3, Z8] : ((named(X2) & named(Y3) & (![Y4, Y5] : ((p_r(Y4, X2) & $false & p_r(Y5, X2) & $false) => ((Y4 = Y5)))) & (![Y6, Y7] : ((p_r(Y6, Y3) & $false & p_r(Y7, Y3) & $false) => ((Y6 = Y7)))) & named(Z8) & $true & $true) => (X2 = Y3)))).
+fof(query, axiom, (?[XQ] : (c_A(XQ) & ~c_B(XQ)))).

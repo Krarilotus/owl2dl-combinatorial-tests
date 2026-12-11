@@ -1,0 +1,6 @@
+% Question: b_in_B
+% Format: fof
+fof(ax_1, axiom, (![X1, Y2] : (p_s(Y2, X1) => p_r(Y2, X1)))).
+fof(ax_2, axiom, (![X3, Y4] : ~(p_r(X3, Y4) & p_s(X3, Y4)))).
+fof(ax_3, axiom, (![X5, Y6] : (p_r(Y6, X5) => p_r(X5, Y6)))).
+fof(query, axiom, (~c_B(i_b))).

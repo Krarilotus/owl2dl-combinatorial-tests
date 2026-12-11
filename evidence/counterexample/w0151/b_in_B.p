@@ -1,0 +1,5 @@
+% Question: b_in_B
+% Format: fof
+fof(ax_1, axiom, (![X1] : (c_A(X1) <=> (p_s(X1, i_a) | $true)))).
+fof(ax_2, axiom, (![X2] : ~(p_s(X2, i_a) & $true))).
+fof(query, axiom, (~c_B(i_b))).

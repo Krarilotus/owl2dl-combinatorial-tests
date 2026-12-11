@@ -1,0 +1,3 @@
+% Question: consistency
+% Format: fof
+fof(ax_1, axiom, (?[Y1] : (p_s(i_a, Y1) & ($true & (![Y2] : ~(p_r(Y1, Y2) & $false)))))).

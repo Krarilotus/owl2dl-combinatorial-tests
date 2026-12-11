@@ -1,0 +1,67 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+1. ! [X0] : (! [X1] : (p_s(X1,X0) => p_r(X1,i_b)) <=> p_r(i_b,X0)) [input ax_1 "evidence/coverage/c0736/consistent.p"]
+3. ! [X0, X1] : ($true => ! [X2] : ~ (p_r(X0,X2) & (X2 != i_a))) [input ax_3 "evidence/coverage/c0736/consistent.p"]
+4. ! [X0, X1] : ($true => ($true & ! [X2] : ~ (p_s(X2,X1) & ! [X3, X4, X5] : ((p_s(X2,X3) & p_r(X3,X3) & p_s(X2,X4) & p_r(X4,X4) & p_s(X2,X5) & p_r(X5,X5)) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))))) [input ax_4 "evidence/coverage/c0736/consistent.p"]
+5. i_a != i_b [input ax_5 "evidence/coverage/c0736/consistent.p"]
+6. ! [X0] : ($true => ! [X2] : ~ (p_r(X0,X2) & (X2 != i_a))) [rectify 3]
+7. ! [X0] : ! [X2] : ~ (p_r(X0,X2) & (X2 != i_a)) [true_and_false_elimination 6]
+8. ! [X0, X2] : ~ (p_r(X0,X2) & (X2 != i_a)) [flattening 7]
+9. ! [X1] : ($true => ($true & ! [X2] : ~ (p_s(X2,X1) & ! [X3, X4, X5] : ((p_s(X2,X3) & p_r(X3,X3) & p_s(X2,X4) & p_r(X4,X4) & p_s(X2,X5) & p_r(X5,X5)) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))))) [rectify 4]
+10. ! [X1] : ! [X2] : ~ (p_s(X2,X1) & ! [X3, X4, X5] : ((p_s(X2,X3) & p_r(X3,X3) & p_s(X2,X4) & p_r(X4,X4) & p_s(X2,X5) & p_r(X5,X5)) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))) [true_and_false_elimination 9]
+11. ! [X1, X2] : ~ (p_s(X2,X1) & ! [X3, X4, X5] : ((p_s(X2,X3) & p_r(X3,X3) & p_s(X2,X4) & p_r(X4,X4) & p_s(X2,X5) & p_r(X5,X5)) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))) [flattening 10]
+12. ! [X0] : (! [X1] : (p_r(X1,i_b) | ~p_s(X1,X0)) <=> p_r(i_b,X0)) [ennf_transformation 1]
+14. ! [X0, X2] : (~p_r(X0,X2) | (i_a = X2)) [ennf_transformation 8]
+15. ! [X1, X2] : (~p_s(X2,X1) | ? [X3, X4, X5] : (((X3 != X4) & (X3 != X5) & (X4 != X5)) & (p_s(X2,X3) & p_r(X3,X3) & p_s(X2,X4) & p_r(X4,X4) & p_s(X2,X5) & p_r(X5,X5)))) [ennf_transformation 11]
+16. ! [X1, X2] : (~p_s(X2,X1) | ? [X3, X4, X5] : ((X3 != X4) & (X3 != X5) & (X4 != X5) & p_s(X2,X3) & p_r(X3,X3) & p_s(X2,X4) & p_r(X4,X4) & p_s(X2,X5) & p_r(X5,X5))) [flattening 15]
+17. ! [X2] : (? [X3, X4, X5] : ((X3 != X4) & (X3 != X5) & (X4 != X5) & p_s(X2,X3) & p_r(X3,X3) & p_s(X2,X4) & p_r(X4,X4) & p_s(X2,X5) & p_r(X5,X5)) | ~ sP0(X2)) [predicate_definition_introduction]
+18. ! [X1, X2] : (~p_s(X2,X1) | sP0(X2)) [definition_folding 16,17]
+19. ! [X0] : ((! [X1] : (p_r(X1,i_b) | ~p_s(X1,X0)) | ~p_r(i_b,X0)) & (p_r(i_b,X0) | ? [X1] : (~p_r(X1,i_b) & p_s(X1,X0)))) [nnf_transformation 12]
+20. ! [X0] : ((! [X1] : (p_r(X1,i_b) | ~p_s(X1,X0)) | ~p_r(i_b,X0)) & (p_r(i_b,X0) | ? [X2] : (~p_r(X2,i_b) & p_s(X2,X0)))) [rectify 19]
+21. ! [X0] : ((! [X1] : (p_r(X1,i_b) | ~p_s(X1,X0)) | ~p_r(i_b,X0)) & (p_r(i_b,X0) | (~p_r(sK1(X0),i_b) & p_s(sK1(X0),X0)))) [skolemize 20]
+22. ! [X0, X1] : (~p_r(X0,X1) | (i_a = X1)) [rectify 14]
+23. ! [X2] : (? [X3, X4, X5] : ((X3 != X4) & (X3 != X5) & (X4 != X5) & p_s(X2,X3) & p_r(X3,X3) & p_s(X2,X4) & p_r(X4,X4) & p_s(X2,X5) & p_r(X5,X5)) | ~sP0(X2)) [nnf_transformation 17]
+24. ! [X0] : (? [X1, X2, X3] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_s(X0,X1) & p_r(X1,X1) & p_s(X0,X2) & p_r(X2,X2) & p_s(X0,X3) & p_r(X3,X3)) | ~sP0(X0)) [rectify 23]
+25. ! [X0] : (((sK2(X0) != sK3(X0)) & (sK2(X0) != sK4(X0)) & (sK3(X0) != sK4(X0)) & p_s(X0,sK2(X0)) & p_r(sK2(X0),sK2(X0)) & p_s(X0,sK3(X0)) & p_r(sK3(X0),sK3(X0)) & p_s(X0,sK4(X0)) & p_r(sK4(X0),sK4(X0))) | ~sP0(X0)) [skolemize 24]
+26. ! [X0, X1] : (~p_s(X1,X0) | sP0(X1)) [rectify 18]
+27. p_s(sK1(X0),X0) | p_r(i_b,X0) [cnf_transformation 21]
+31. ~p_r(X0,X1) | i_a = X1 [cnf_transformation 22]
+32. p_r(sK4(X0),sK4(X0)) | ~sP0(X0) [cnf_transformation 25]
+34. p_r(sK3(X0),sK3(X0)) | ~sP0(X0) [cnf_transformation 25]
+38. sK3(X0) != sK4(X0) | ~sP0(X0) [cnf_transformation 25]
+41. ~p_s(X1,X0) | sP0(X1) [cnf_transformation 26]
+42. i_b != i_a [cnf_transformation 5]
+46. sP0(sK1(X0)) | p_r(i_b,X0) [resolution 27,41]
+47. ~sP0(X0) | i_a = sK4(X0) [resolution 32,31]
+49. ~sP0(X0) | i_a = sK3(X0) [resolution 34,31]
+51. p_r(i_b,X0) | i_a = sK4(sK1(X0)) [resolution 47,46]
+57. i_a = sK4(sK1(X0)) | i_a = X0 [resolution 51,31]
+67. i_a != sK3(sK1(X0)) | ~sP0(sK1(X0)) | i_a = X0 [superposition 38,57]
+71. 1 <=> ! [X0] : (~sP0(sK1(X0)) | (i_a = X0)) [avatar_definition]
+72. ~sP0(sK1(X0)) | i_a = X0 <- (1) [avatar_component_clause 71]
+78. ~sP0(sK1(X0)) | i_a = X0 [forward_subsumption_resolution 67,49]
+85. 1 [avatar_split_clause 78,71]
+112. i_a = X0 | p_r(i_b,X0) <- (1) [resolution 72,46]
+113. i_a = X0 <- (1) [forward_subsumption_resolution 112,31]
+117. X0 = X1 <- (1) [superposition 113,113]
+118. i_b != X0 <- (1) [superposition 42,113]
+243. X0 != X1 <- (1) [superposition 118,117]
+249. $false <- (1) [forward_subsumption_resolution 243,117]
+250. ~1 [avatar_contradiction_clause 249]
+s3. 1 [sat_conversion 85]
+s21. ~1 [sat_conversion 250]
+s22. # [rat s3,s21]
+251. $false [avatar_sat_refutation s22]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 12 MB
+% Instructions burned: 42 (million)
+% ------------------------------
+% ------------------------------

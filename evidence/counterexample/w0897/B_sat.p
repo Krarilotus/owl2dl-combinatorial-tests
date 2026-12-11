@@ -1,0 +1,5 @@
+% Question: B_sat
+% Format: fof
+fof(ax_1, axiom, (![X1] : (c_A(X1) <=> (((?[Y2] : (p_r(X1, Y2) & p_r(Y2, i_b))) & (![Y3, Y4] : ((p_r(X1, Y3) & p_r(Y3, i_b) & p_r(X1, Y4) & p_r(Y4, i_b)) => ((Y3 = Y4))))) | $true)))).
+fof(ax_2, axiom, (![X5] : ~(((?[Y6] : (p_r(X5, Y6) & p_r(Y6, i_b))) & (![Y7, Y8] : ((p_r(X5, Y7) & p_r(Y7, i_b) & p_r(X5, Y8) & p_r(Y8, i_b)) => ((Y7 = Y8))))) & $true))).
+fof(query, axiom, (?[XQ] : c_B(XQ))).

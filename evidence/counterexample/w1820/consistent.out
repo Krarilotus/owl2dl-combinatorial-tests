@@ -1,0 +1,51 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+1. ! [X0] : (named(X0) <=> ((X0 = i_a) | (X0 = i_b))) [input named_def "evidence/counterexample/w1820/consistent.p"]
+2. ! [X0, X1] : (p_r(X0,X1) => ~p_r(X1,X0)) [input ax_1 "evidence/counterexample/w1820/consistent.p"]
+3. ! [X0, X1, X2] : ((named(X0) & named(X1) & $true & $true & named(X2) & $true & $true) => (X0 = X1)) [input ax_2 "evidence/counterexample/w1820/consistent.p"]
+4. p_r(i_a,i_b) [input ax_3 "evidence/counterexample/w1820/consistent.p"]
+5. ! [X0, X1, X2] : ((named(X0) & named(X1) & named(X2)) => (X0 = X1)) [true_and_false_elimination 3]
+6. ! [X0] : (((X0 = i_a) | (X0 = i_b)) => named(X0)) [unused_predicate_definition_removal 1]
+7. ! [X0] : (named(X0) | ((i_a != X0) & (i_b != X0))) [ennf_transformation 6]
+8. ! [X0, X1] : (~p_r(X1,X0) | ~p_r(X0,X1)) [ennf_transformation 2]
+9. ! [X0, X1, X2] : ((X0 = X1) | (~named(X0) | ~named(X1) | ~named(X2))) [ennf_transformation 5]
+10. ! [X0, X1, X2] : ((X0 = X1) | ~named(X0) | ~named(X1) | ~named(X2)) [flattening 9]
+11. named(X0) | i_b != X0 [cnf_transformation 7]
+12. named(X0) | i_a != X0 [cnf_transformation 7]
+13. ~p_r(X1,X0) | ~p_r(X0,X1) [cnf_transformation 8]
+14. X0 = X1 | ~named(X0) | ~named(X1) | ~named(X2) [cnf_transformation 10]
+15. p_r(i_a,i_b) [cnf_transformation 4]
+16. named(i_a) [equality_resolution 12]
+17. named(i_b) [equality_resolution 11]
+19. 1 <=> ! [X2] : ~named(X2) [avatar_definition]
+20. ~named(X2) <- (1) [avatar_component_clause 19]
+22. 2 <=> ! [X0, X1] : ((X0 = X1) | ~named(X1) | ~named(X0)) [avatar_definition]
+23. ~named(X1) | X0 = X1 | ~named(X0) <- (2) [avatar_component_clause 22]
+24. 1 | 2 [avatar_split_clause 14,22,19]
+25. ~p_r(i_b,i_a) [resolution 13,15]
+26. ~named(X0) | i_a = X0 <- (2) [resolution 23,16]
+29. i_a = i_b <- (2) [resolution 26,17]
+32. ~p_r(i_a,i_a) <- (2) [superposition 25,29]
+33. p_r(i_a,i_a) <- (2) [superposition 15,29]
+35. $false <- (2) [forward_subsumption_resolution 32,33]
+36. ~2 [avatar_contradiction_clause 35]
+37. $false <- (1) [resolution 20,16]
+40. ~1 [avatar_contradiction_clause 37]
+s1. 1 | 2 [sat_conversion 24]
+s2. ~2 [sat_conversion 36]
+s4. ~1 [sat_conversion 40]
+s5. # [rat s1,s2,s4]
+41. $false [avatar_sat_refutation s5]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 12 MB
+% Instructions burned: 38 (million)
+% ------------------------------
+% ------------------------------

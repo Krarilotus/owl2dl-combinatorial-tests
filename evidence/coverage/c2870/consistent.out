@@ -1,0 +1,18 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+39. ? [X0 : obj, X1 : obj] : (p_r(X0,i_a) & ? [X2 : obj, X3 : obj] : (p_s(X0,X2) & $false & p_s(X0,X3) & $false & (X2 != X3)) & ! [X4 : obj, X5 : obj, X6 : obj] : ((p_s(X0,X4) & $false & p_s(X0,X5) & $false & p_s(X0,X6) & $false) => ((X4 = X5) | (X4 = X6) | (X5 = X6))) & p_r(X1,i_a) & ? [X7 : obj, X8 : obj] : (p_s(X1,X7) & $false & p_s(X1,X8) & $false & (X7 != X8)) & ! [X9 : obj, X10 : obj, X11 : obj] : ((p_s(X1,X9) & $false & p_s(X1,X10) & $false & p_s(X1,X11) & $false) => ((X9 = X10) | (X9 = X11) | (X10 = X11))) & (X0 != X1)) & ! [X12 : obj, X13 : obj, X14 : obj] : ((p_r(X12,i_a) & ? [X15 : obj, X16 : obj] : (p_s(X12,X15) & $false & p_s(X12,X16) & $false & (X15 != X16)) & ! [X17 : obj, X18 : obj, X19 : obj] : ((p_s(X12,X17) & $false & p_s(X12,X18) & $false & p_s(X12,X19) & $false) => ((X17 = X18) | (X17 = X19) | (X18 = X19))) & p_r(X13,i_a) & ? [X20 : obj, X21 : obj] : (p_s(X13,X20) & $false & p_s(X13,X21) & $false & (X20 != X21)) & ! [X22 : obj, X23 : obj, X24 : obj] : ((p_s(X13,X22) & $false & p_s(X13,X23) & $false & p_s(X13,X24) & $false) => ((X22 = X23) | (X22 = X24) | (X23 = X24))) & p_r(X14,i_a) & ? [X25 : obj, X26 : obj] : (p_s(X14,X25) & $false & p_s(X14,X26) & $false & (X25 != X26)) & ! [X27 : obj, X28 : obj, X29 : obj] : ((p_s(X14,X27) & $false & p_s(X14,X28) & $false & p_s(X14,X29) & $false) => ((X27 = X28) | (X27 = X29) | (X28 = X29)))) => ((X12 = X13) | (X12 = X14) | (X13 = X14))) [input ax_4 "evidence/coverage/c2870/consistent.p"]
+44. $false [true_and_false_elimination 39]
+110. $false [cnf_transformation 44]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.002 s
+% Peak memory usage: 10 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

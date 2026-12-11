@@ -1,0 +1,40 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 04_B_sub_A
+% SZS output start Proof for 04_B_sub_A
+37. ! [X0 : obj] : (c_A(X0) <=> (p_r(X0,i_a) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_s(X1,X0) & p_r(i_b,X1) & p_s(X2,X0) & p_r(i_b,X2) & p_s(X3,X0) & p_r(i_b,X3)) => ((X1 = X2) | (X1 = X3) | (X2 = X3))))) [input ax_1 "evidence/coverage/c0008/B_sub_A.p"]
+39. ! [X0 : obj, X1 : obj] : (p_r(X0,X1) => (? [X2 : obj] : (p_s(X2,X0) & ? [X3 : dat, X4 : dat] : ($false & dt_string(X3) & $false & dt_string(X4) & (X3 != X4)) & ! [X5 : dat, X6 : dat, X7 : dat] : (($false & dt_string(X5) & $false & dt_string(X6) & $false & dt_string(X7)) => ((X5 = X6) | (X5 = X7) | (X6 = X7)))) & ! [X8 : obj, X9 : obj] : ((p_s(X8,X0) & ? [X10 : dat, X11 : dat] : ($false & dt_string(X10) & $false & dt_string(X11) & (X10 != X11)) & ! [X12 : dat, X13 : dat, X14 : dat] : (($false & dt_string(X12) & $false & dt_string(X13) & $false & dt_string(X14)) => ((X12 = X13) | (X12 = X14) | (X13 = X14))) & p_s(X9,X0) & ? [X15 : dat, X16 : dat] : ($false & dt_string(X15) & $false & dt_string(X16) & (X15 != X16)) & ! [X17 : dat, X18 : dat, X19 : dat] : (($false & dt_string(X17) & $false & dt_string(X18) & $false & dt_string(X19)) => ((X17 = X18) | (X17 = X19) | (X18 = X19)))) => (X8 = X9)))) [input ax_3 "evidence/coverage/c0008/B_sub_A.p"]
+44. ? [X0 : obj] : (c_B(X0) & ~c_A(X0)) [input query "evidence/coverage/c0008/B_sub_A.p"]
+45. ! [X0 : obj, X1 : obj] : ~ p_r(X0,X1) [true_and_false_elimination 39]
+46. ! [X0 : obj, X1 : obj] : ~p_r(X0,X1) [flattening 45]
+50. ! [X0 : obj] : ((p_r(X0,i_a) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_s(X1,X0) & p_r(i_b,X1) & p_s(X2,X0) & p_r(i_b,X2) & p_s(X3,X0) & p_r(i_b,X3)) => ((X1 = X2) | (X1 = X3) | (X2 = X3)))) => c_A(X0)) [unused_predicate_definition_removal 37]
+53. ? [X0 : obj] : ~c_A(X0) [pure_predicate_removal 44]
+54. ! [X0 : obj] : ((p_r(X0,i_a) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(i_b,X1) & p_r(i_b,X2) & p_r(i_b,X3)) => ((X1 = X2) | (X1 = X3) | (X2 = X3)))) => c_A(X0)) [pure_predicate_removal 50]
+59. ! [X0 : obj] : (c_A(X0) | (~p_r(X0,i_a) & ? [X1 : obj, X2 : obj, X3 : obj] : (((X1 != X2) & (X1 != X3) & (X2 != X3)) & (p_r(i_b,X1) & p_r(i_b,X2) & p_r(i_b,X3))))) [ennf_transformation 54]
+60. ! [X0 : obj] : (c_A(X0) | (~p_r(X0,i_a) & ? [X1 : obj, X2 : obj, X3 : obj] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(i_b,X1) & p_r(i_b,X2) & p_r(i_b,X3)))) [flattening 59]
+63. ! [X0 : obj] : (c_A(X0) | (~p_r(X0,i_a) & ((sK0 != sK1) & (sK0 != sK2) & (sK1 != sK2) & p_r(i_b,sK0) & p_r(i_b,sK1) & p_r(i_b,sK2)))) [skolemize 60]
+65. ~c_A(sK6) [skolemize 53]
+105. c_A(X0) | p_r(i_b,sK2) [cnf_transformation 63]
+118. ~p_r(X0,X1) [cnf_transformation 46]
+119. ~c_A(sK6) [cnf_transformation 65]
+120. c_A(X0) [forward_subsumption_resolution 105,118]
+128. 2 <=> ! [X0 : obj] : c_A(X0) [avatar_definition]
+129. c_A(X0) <- (2) [avatar_component_clause 128]
+141. 2 [avatar_split_clause 120,128]
+142. $false <- (2) [resolution 129,119]
+143. ~2 [avatar_contradiction_clause 142]
+s4. 2 [sat_conversion 141]
+s7. ~2 [sat_conversion 143]
+s8. # [rat s4,s7]
+144. $false [avatar_sat_refutation s8]
+% SZS output end Proof for 04_B_sub_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 12 MB
+% Instructions burned: 41 (million)
+% ------------------------------
+% ------------------------------

@@ -1,0 +1,24 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 09_b_in_A
+% SZS output start Proof for 09_b_in_A
+1. ? [X0, X1] : (p_r(i_a,X0) & ! [X2] : ($true => c_A(X2)) & p_r(i_a,X1) & ! [X3] : ($true => c_A(X3)) & (X0 != X1)) & ! [X4, X5, X6] : ((p_r(i_a,X4) & ! [X7] : ($true => c_A(X7)) & p_r(i_a,X5) & ! [X8] : ($true => c_A(X8)) & p_r(i_a,X6) & ! [X9] : ($true => c_A(X9))) => ((X4 = X5) | (X4 = X6) | (X5 = X6))) [input ax_1 "evidence/counterexample/w0362/b_in_A.p"]
+2. ~c_A(i_b) [input query "evidence/counterexample/w0362/b_in_A.p"]
+3. ? [X0, X1] : (p_r(i_a,X0) & ! [X2] : c_A(X2) & p_r(i_a,X1) & ! [X3] : c_A(X3) & (X0 != X1)) & ! [X4, X5, X6] : ((p_r(i_a,X4) & ! [X7] : c_A(X7) & p_r(i_a,X5) & ! [X8] : c_A(X8) & p_r(i_a,X6) & ! [X9] : c_A(X9)) => ((X4 = X5) | (X4 = X6) | (X5 = X6))) [true_and_false_elimination 1]
+4. ? [X0, X1] : (p_r(i_a,X0) & ! [X2] : c_A(X2) & p_r(i_a,X1) & ! [X3] : c_A(X3) & (X0 != X1)) & ! [X4, X5, X6] : (((X4 = X5) | (X4 = X6) | (X5 = X6)) | (~p_r(i_a,X4) | ? [X7] : ~c_A(X7) | ~p_r(i_a,X5) | ? [X8] : ~c_A(X8) | ~p_r(i_a,X6) | ? [X9] : ~c_A(X9))) [ennf_transformation 3]
+5. ? [X0, X1] : (p_r(i_a,X0) & ! [X2] : c_A(X2) & p_r(i_a,X1) & ! [X3] : c_A(X3) & (X0 != X1)) & ! [X4, X5, X6] : ((X4 = X5) | (X4 = X6) | (X5 = X6) | ~p_r(i_a,X4) | ? [X7] : ~c_A(X7) | ~p_r(i_a,X5) | ? [X8] : ~c_A(X8) | ~p_r(i_a,X6) | ? [X9] : ~c_A(X9)) [flattening 4]
+6. (p_r(i_a,sK0) & ! [X2] : c_A(X2) & p_r(i_a,sK1) & ! [X3] : c_A(X3) & (sK0 != sK1)) & ! [X4, X5, X6] : ((X4 = X5) | (X4 = X6) | (X5 = X6) | ~p_r(i_a,X4) | ~c_A(sK2) | ~p_r(i_a,X5) | ~c_A(sK3) | ~p_r(i_a,X6) | ~c_A(sK4)) [skolemize 5]
+9. c_A(X3) [cnf_transformation 6]
+13. ~c_A(i_b) [cnf_transformation 2]
+36. $false [resolution 13,9]
+% SZS output end Proof for 09_b_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 11 MB
+% Instructions burned: 38 (million)
+% ------------------------------
+% ------------------------------

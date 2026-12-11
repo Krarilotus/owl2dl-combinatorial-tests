@@ -1,0 +1,80 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 09_b_in_A
+% SZS output start Proof for 09_b_in_A
+36. ! [X0 : obj] : (c_A(X0) <=> (dp_d(X0,lit_int_0) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(X0,X1) & p_r(i_a,X1) & p_r(X0,X2) & p_r(i_a,X2) & p_r(X0,X3) & p_r(i_a,X3)) => ((X1 = X2) | (X1 = X3) | (X2 = X3))))) [input ax_1 "evidence/coverage/c1022/b_in_A.p"]
+38. ! [X0 : obj, X1 : obj] : ($true => (((X0 = i_a) | (X0 = i_b)) & $true)) [input ax_3 "evidence/coverage/c1022/b_in_A.p"]
+42. ~c_A(i_b) [input query "evidence/coverage/c1022/b_in_A.p"]
+43. ! [X0 : obj] : ($true => (((X0 = i_a) | (X0 = i_b)) & $true)) [rectify 38]
+44. ! [X0 : obj] : ((X0 = i_a) | (X0 = i_b)) [true_and_false_elimination 43]
+49. ! [X0 : obj] : ((dp_d(X0,lit_int_0) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(X0,X1) & p_r(i_a,X1) & p_r(X0,X2) & p_r(i_a,X2) & p_r(X0,X3) & p_r(i_a,X3)) => ((X1 = X2) | (X1 = X3) | (X2 = X3)))) => c_A(X0)) [unused_predicate_definition_removal 36]
+51. ! [X0 : obj] : (! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(X0,X1) & p_r(i_a,X1) & p_r(X0,X2) & p_r(i_a,X2) & p_r(X0,X3) & p_r(i_a,X3)) => ((X1 = X2) | (X1 = X3) | (X2 = X3))) => c_A(X0)) [pure_predicate_removal 49]
+55. ! [X0 : obj] : (c_A(X0) | ? [X1 : obj, X2 : obj, X3 : obj] : (((X1 != X2) & (X1 != X3) & (X2 != X3)) & (p_r(X0,X1) & p_r(i_a,X1) & p_r(X0,X2) & p_r(i_a,X2) & p_r(X0,X3) & p_r(i_a,X3)))) [ennf_transformation 51]
+56. ! [X0 : obj] : (c_A(X0) | ? [X1 : obj, X2 : obj, X3 : obj] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X0,X1) & p_r(i_a,X1) & p_r(X0,X2) & p_r(i_a,X2) & p_r(X0,X3) & p_r(i_a,X3))) [flattening 55]
+61. ! [X0 : obj] : (? [X1 : obj, X2 : obj, X3 : obj] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X0,X1) & p_r(i_a,X1) & p_r(X0,X2) & p_r(i_a,X2) & p_r(X0,X3) & p_r(i_a,X3)) | ~ sP0(X0)) [predicate_definition_introduction]
+62. ! [X0 : obj] : (c_A(X0) | sP0(X0)) [definition_folding 56,61]
+63. ! [X0 : obj] : (? [X1 : obj, X2 : obj, X3 : obj] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X0,X1) & p_r(i_a,X1) & p_r(X0,X2) & p_r(i_a,X2) & p_r(X0,X3) & p_r(i_a,X3)) | ~sP0(X0)) [nnf_transformation 61]
+64. ! [X0 : obj] : (((sK1(X0) != sK2(X0)) & (sK1(X0) != sK3(X0)) & (sK2(X0) != sK3(X0)) & p_r(X0,sK1(X0)) & p_r(i_a,sK1(X0)) & p_r(X0,sK2(X0)) & p_r(i_a,sK2(X0)) & p_r(X0,sK3(X0)) & p_r(i_a,sK3(X0))) | ~sP0(X0)) [skolemize 63]
+111. sK2(X0) != sK3(X0) | ~sP0(X0) [cnf_transformation 64]
+112. sK1(X0) != sK3(X0) | ~sP0(X0) [cnf_transformation 64]
+113. sK1(X0) != sK2(X0) | ~sP0(X0) [cnf_transformation 64]
+114. c_A(X0) | sP0(X0) [cnf_transformation 62]
+115. i_b = X0 | i_a = X0 [cnf_transformation 44]
+123. ~c_A(i_b) [cnf_transformation 42]
+139. sP0(i_b) [resolution 114,123]
+173. i_b != sK2(X0) | ~sP0(X0) | i_a = sK3(X0) [superposition 111,115]
+174. i_b != sK1(X0) | ~sP0(X0) | i_a = sK3(X0) [superposition 112,115]
+175. i_b != sK1(X0) | ~sP0(X0) | i_a = sK2(X0) [superposition 113,115]
+415. i_b != i_b | ~sP0(X0) | i_a = sK3(X0) | i_a = sK2(X0) [superposition 173,115]
+416. ~sP0(X0) | i_a = sK3(X0) | i_a = sK2(X0) [trivial_inequality_removal 415]
+429. i_b != i_b | ~sP0(X0) | i_a = sK3(X0) | i_a = sK1(X0) [superposition 174,115]
+430. ~sP0(X0) | i_a = sK3(X0) | i_a = sK1(X0) [trivial_inequality_removal 429]
+437. i_b != i_b | ~sP0(X0) | i_a = sK2(X0) | i_a = sK1(X0) [superposition 175,115]
+438. ~sP0(X0) | i_a = sK2(X0) | i_a = sK1(X0) [trivial_inequality_removal 437]
+826. i_a = sK3(i_b) | i_a = sK2(i_b) [resolution 416,139]
+839. 23 <=> (i_a = sK2(i_b)) [avatar_definition]
+841. i_a = sK2(i_b) <- (23) [avatar_component_clause 839]
+843. 24 <=> (i_a = sK3(i_b)) [avatar_definition]
+844. i_a != sK3(i_b) <- (~24) [avatar_component_clause 843]
+845. i_a = sK3(i_b) <- (24) [avatar_component_clause 843]
+846. 23 | 24 [avatar_split_clause 826,843,839]
+946. i_a = sK3(i_b) | i_a = sK1(i_b) [resolution 430,139]
+960. i_a = sK2(i_b) | i_a = sK1(i_b) [resolution 438,139]
+964. 26 <=> (i_a = sK1(i_b)) [avatar_definition]
+966. i_a = sK1(i_b) <- (26) [avatar_component_clause 964]
+967. 26 | 23 [avatar_split_clause 960,839,964]
+978. i_a != sK1(i_b) | ~sP0(i_b) <- (24) [superposition 112,845]
+979. i_a != sK2(i_b) | ~sP0(i_b) <- (24) [superposition 111,845]
+985. i_a != sK2(i_b) <- (24) [forward_subsumption_resolution 979,139]
+986. ~sP0(i_b) <- (24, 26) [forward_subsumption_resolution 978,966]
+990. ~23 | ~24 [avatar_split_clause 985,843,839]
+991. $false <- (24, 26) [forward_subsumption_resolution 986,139]
+992. ~24 | ~26 [avatar_contradiction_clause 991]
+994. i_a = sK1(i_b) <- (~24) [forward_subsumption_resolution 946,844]
+995. 26 | 24 [avatar_split_clause 994,843,964]
+1010. i_a != sK1(i_b) | ~sP0(i_b) <- (23) [superposition 113,841]
+1016. ~sP0(i_b) <- (23, 26) [forward_subsumption_resolution 1010,966]
+1019. $false <- (23, 26) [forward_subsumption_resolution 1016,139]
+1020. ~23 | ~26 [avatar_contradiction_clause 1019]
+s39. 23 | 24 [sat_conversion 846]
+s43. 23 | 26 [sat_conversion 967]
+s44. ~23 | ~24 [sat_conversion 990]
+s45. ~24 | ~26 [sat_conversion 992]
+s47. 24 | 26 [sat_conversion 995]
+s48. ~23 | ~26 [sat_conversion 1020]
+s50. 23 [rat s45,s39,s43]
+s51. ~26 [rat s48,s50]
+s52. ~24 [rat s44,s50]
+s53. # [rat s47,s51,s52]
+1021. $false [avatar_sat_refutation s53]
+% SZS output end Proof for 09_b_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.012 s
+% Peak memory usage: 12 MB
+% Instructions burned: 87 (million)
+% ------------------------------
+% ------------------------------

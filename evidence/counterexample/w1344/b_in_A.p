@@ -1,0 +1,5 @@
+% Question: b_in_A
+% Format: fof
+fof(ax_1, axiom, (![X1] : (c_A(X1) <=> ($false | (?[Y2] : ($true & ((Y2 = i_b)))))))).
+fof(ax_2, axiom, (![X3] : ~($false & (?[Y4] : ($true & ((Y4 = i_b))))))).
+fof(query, axiom, (~c_A(i_b))).

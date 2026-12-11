@@ -1,0 +1,52 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 05_T_sub_A
+% SZS output start Proof for 05_T_sub_A
+1. ! [X0] : (! [X1, X2] : ((p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a)) => (X1 = X2)) => c_A(X0)) [input ax_1 "evidence/counterexample/w0011/Top_sub_A.p"]
+2. ? [X0] : ~c_A(X0) [input query "evidence/counterexample/w0011/Top_sub_A.p"]
+3. ! [X0] : (! [X1, X2] : (((X1 = i_a) & (X2 = i_a)) => (X1 = X2)) => c_A(X0)) [pure_predicate_removal 1]
+4. ! [X0] : (c_A(X0) | ? [X1, X2] : ((X1 != X2) & ((X1 = i_a) & (X2 = i_a)))) [ennf_transformation 3]
+5. ! [X0] : (c_A(X0) | ? [X1, X2] : ((X1 != X2) & (X1 = i_a) & (X2 = i_a))) [flattening 4]
+6. ! [X0] : (c_A(X0) | ((sK0 != sK1) & (i_a = sK0) & (i_a = sK1))) [skolemize 5]
+7. ~c_A(sK2) [skolemize 2]
+8. c_A(X0) | i_a = sK1 [cnf_transformation 6]
+9. c_A(X0) | i_a = sK0 [cnf_transformation 6]
+10. c_A(X0) | sK0 != sK1 [cnf_transformation 6]
+11. ~c_A(sK2) [cnf_transformation 7]
+13. 1 <=> (i_a = sK1) [avatar_definition]
+15. i_a = sK1 <- (1) [avatar_component_clause 13]
+17. 2 <=> ! [X0] : c_A(X0) [avatar_definition]
+18. c_A(X0) <- (2) [avatar_component_clause 17]
+19. 1 | 2 [avatar_split_clause 8,17,13]
+21. 3 <=> (i_a = sK0) [avatar_definition]
+23. i_a = sK0 <- (3) [avatar_component_clause 21]
+24. 3 | 2 [avatar_split_clause 9,17,21]
+26. 4 <=> (sK0 = sK1) [avatar_definition]
+28. sK0 != sK1 <- (~4) [avatar_component_clause 26]
+29. ~4 | 2 [avatar_split_clause 10,17,26]
+30. $false <- (2) [resolution 18,11]
+31. ~2 [avatar_contradiction_clause 30]
+32. i_a != sK0 <- (1, ~4) [forward_demodulation 28,15]
+33. $false <- (1, 3, ~4) [forward_subsumption_resolution 32,23]
+34. ~1 | ~3 | 4 [avatar_contradiction_clause 33]
+s1. 1 | 2 [sat_conversion 19]
+s2. 2 | 3 [sat_conversion 24]
+s3. 2 | ~4 [sat_conversion 29]
+s4. ~2 [sat_conversion 31]
+s5. ~1 | ~3 | 4 [sat_conversion 34]
+s6. ~4 [rat s3,s4]
+s7. 3 [rat s2,s4]
+s8. ~1 [rat s5,s6,s7]
+s9. # [rat s1,s4,s8]
+35. $false [avatar_sat_refutation s9]
+% SZS output end Proof for 05_T_sub_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.006 s
+% Peak memory usage: 12 MB
+% Instructions burned: 37 (million)
+% ------------------------------
+% ------------------------------

@@ -1,0 +1,4 @@
+% Question: T_sub_A
+% Format: fof
+fof(ax_1, axiom, (?[Y1] : (p_s(i_a, Y1) & $true))).
+fof(query, axiom, (?[XQ] : ~c_A(XQ))).

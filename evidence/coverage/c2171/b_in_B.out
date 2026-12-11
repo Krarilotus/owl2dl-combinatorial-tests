@@ -1,0 +1,23 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 10_b_in_B
+% SZS output start Proof for 10_b_in_B
+38. ! [X0 : obj] : (c_B(X0) <=> (~dp_d(X0,lit_int_1) | (X0 = i_a) | (X0 = i_b))) [input ax_2 "evidence/coverage/c2171/b_in_B.p"]
+44. ~c_B(i_b) [input query "evidence/coverage/c2171/b_in_B.p"]
+51. ! [X0 : obj] : ((~dp_d(X0,lit_int_1) | (X0 = i_a) | (X0 = i_b)) => c_B(X0)) [unused_predicate_definition_removal 38]
+57. ! [X0 : obj] : (c_B(X0) | (dp_d(X0,lit_int_1) & (i_a != X0) & (i_b != X0))) [ennf_transformation 51]
+103. c_B(X0) | i_b != X0 [cnf_transformation 57]
+110. ~c_B(i_b) [cnf_transformation 44]
+114. c_B(i_b) [equality_resolution 103]
+131. $false [forward_subsumption_resolution 114,110]
+% SZS output end Proof for 10_b_in_B
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.002 s
+% Peak memory usage: 11 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

@@ -1,0 +1,4 @@
+% Question: A_sat
+% Format: fof
+fof(ax_1, axiom, (![Y1] : ($true => ($true & (![Y2] : ~(p_r(Y1, Y2) & $false)))))).
+fof(query, axiom, (?[XQ] : c_A(XQ))).

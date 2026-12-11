@@ -1,0 +1,24 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 07_a_in_A
+% SZS output start Proof for 07_a_in_A
+36. ! [X0 : obj] : (c_A(X0) <=> ($false | ? [X1 : obj] : ($true & (X1 = i_a)))) [input ax_1 "evidence/counterexample/w1640/a_in_A.p"]
+38. ~c_A(i_a) [input query "evidence/counterexample/w1640/a_in_A.p"]
+39. ! [X0 : obj] : (c_A(X0) <=> ? [X1 : obj] : (X1 = i_a)) [true_and_false_elimination 36]
+43. ! [X0 : obj] : (? [X1 : obj] : (X1 = i_a) => c_A(X0)) [unused_predicate_definition_removal 39]
+47. ! [X0 : obj] : (c_A(X0) | ! [X1 : obj] : (i_a != X1)) [ennf_transformation 43]
+87. c_A(X0) | i_a != X1 [cnf_transformation 47]
+88. ~c_A(i_a) [cnf_transformation 38]
+89. c_A(X0) [equality_resolution 87]
+90. $false [resolution 89,88]
+% SZS output end Proof for 07_a_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 11 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

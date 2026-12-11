@@ -1,0 +1,22 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+38. ! [X0 : obj, X1 : obj] : (p_s(X1,X0) => (? [X2 : obj, X3 : obj] : (p_s(X0,X2) & ? [X4 : obj] : ($false & p_s(X4,i_a)) & p_s(X0,X3) & ? [X5 : obj] : ($false & p_s(X5,i_a)) & (X2 != X3)) & ! [X6 : obj, X7 : obj, X8 : obj] : ((p_s(X0,X6) & ? [X9 : obj] : ($false & p_s(X9,i_a)) & p_s(X0,X7) & ? [X10 : obj] : ($false & p_s(X10,i_a)) & p_s(X0,X8) & ? [X11 : obj] : ($false & p_s(X11,i_a))) => ((X6 = X7) | (X6 = X8) | (X7 = X8))))) [input ax_2 "evidence/coverage/c1340/consistent.p"]
+41. p_s(i_a,i_a) [input ax_5 "evidence/coverage/c1340/consistent.p"]
+42. ! [X0 : obj, X1 : obj] : ~ p_s(X1,X0) [true_and_false_elimination 38]
+43. ! [X0 : obj, X1 : obj] : ~p_s(X1,X0) [flattening 42]
+91. ~p_s(X1,X0) [cnf_transformation 43]
+93. p_s(i_a,i_a) [cnf_transformation 41]
+94. $false [resolution 93,91]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 10 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

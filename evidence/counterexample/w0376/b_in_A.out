@@ -1,0 +1,53 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 09_b_in_A
+% SZS output start Proof for 09_b_in_A
+36. ! [X0 : obj] : (c_A(X0) <=> (dp_d(X0,lit_int_0) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a)) => ((X1 = X2) | (X1 = X3) | (X2 = X3))))) [input ax_1 "evidence/counterexample/w0376/b_in_A.p"]
+38. ~c_A(i_b) [input query "evidence/counterexample/w0376/b_in_A.p"]
+40. ! [X0 : obj] : ((dp_d(X0,lit_int_0) | ! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a)) => ((X1 = X2) | (X1 = X3) | (X2 = X3)))) => c_A(X0)) [unused_predicate_definition_removal 36]
+42. ! [X0 : obj] : (! [X1 : obj, X2 : obj, X3 : obj] : ((p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a)) => ((X1 = X2) | (X1 = X3) | (X2 = X3))) => c_A(X0)) [pure_predicate_removal 40]
+43. ! [X0 : obj] : (! [X1 : obj, X2 : obj, X3 : obj] : (((X1 = i_a) & (X2 = i_a) & (X3 = i_a)) => ((X1 = X2) | (X1 = X3) | (X2 = X3))) => c_A(X0)) [pure_predicate_removal 42]
+47. ! [X0 : obj] : (c_A(X0) | ? [X1 : obj, X2 : obj, X3 : obj] : (((X1 != X2) & (X1 != X3) & (X2 != X3)) & ((X1 = i_a) & (X2 = i_a) & (X3 = i_a)))) [ennf_transformation 43]
+48. ! [X0 : obj] : (c_A(X0) | ? [X1 : obj, X2 : obj, X3 : obj] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & (X1 = i_a) & (X2 = i_a) & (X3 = i_a))) [flattening 47]
+49. ! [X0 : obj] : (c_A(X0) | ((sK0 != sK1) & (sK0 != sK2) & (sK1 != sK2) & (i_a = sK0) & (i_a = sK1) & (i_a = sK2))) [skolemize 48]
+90. c_A(X0) | i_a = sK1 [cnf_transformation 49]
+91. c_A(X0) | i_a = sK0 [cnf_transformation 49]
+94. c_A(X0) | sK0 != sK1 [cnf_transformation 49]
+95. ~c_A(i_b) [cnf_transformation 38]
+101. 2 <=> ! [X0 : obj] : c_A(X0) [avatar_definition]
+102. c_A(X0) <- (2) [avatar_component_clause 101]
+105. 3 <=> (i_a = sK1) [avatar_definition]
+107. i_a = sK1 <- (3) [avatar_component_clause 105]
+108. 3 | 2 [avatar_split_clause 90,101,105]
+110. 4 <=> (i_a = sK0) [avatar_definition]
+112. i_a = sK0 <- (4) [avatar_component_clause 110]
+113. 4 | 2 [avatar_split_clause 91,101,110]
+125. 7 <=> (sK0 = sK1) [avatar_definition]
+127. sK0 != sK1 <- (~7) [avatar_component_clause 125]
+128. ~7 | 2 [avatar_split_clause 94,101,125]
+129. $false <- (2) [resolution 102,95]
+130. ~2 [avatar_contradiction_clause 129]
+133. i_a != sK0 <- (3, ~7) [forward_demodulation 127,107]
+138. $false <- (3, 4, ~7) [forward_subsumption_resolution 133,112]
+139. ~3 | ~4 | 7 [avatar_contradiction_clause 138]
+s2. 2 | 3 [sat_conversion 108]
+s3. 2 | 4 [sat_conversion 113]
+s6. 2 | ~7 [sat_conversion 128]
+s7. ~2 [sat_conversion 130]
+s10. ~3 | ~4 | 7 [sat_conversion 139]
+s11. ~7 [rat s6,s7]
+s14. 4 [rat s3,s7]
+s15. ~3 [rat s10,s11,s14]
+s17. # [rat s2,s15,s7]
+140. $false [avatar_sat_refutation s17]
+% SZS output end Proof for 09_b_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 12 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

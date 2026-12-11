@@ -1,0 +1,22 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 05_T_sub_A
+% SZS output start Proof for 05_T_sub_A
+36. ! [X0 : obj] : (c_A(X0) <=> ((? [X1 : dat, X2 : dat] : (dp_d(X0,X1) & (X1 = lit_int_0) & dp_d(X0,X2) & (X2 = lit_int_0) & (X1 != X2)) & ! [X3 : dat, X4 : dat, X5 : dat] : ((dp_d(X0,X3) & (X3 = lit_int_0) & dp_d(X0,X4) & (X4 = lit_int_0) & dp_d(X0,X5) & (X5 = lit_int_0)) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))) | $true)) [input ax_1 "evidence/counterexample/w1055/Top_sub_A.p"]
+38. ? [X0 : obj] : ~c_A(X0) [input query "evidence/counterexample/w1055/Top_sub_A.p"]
+39. ! [X0 : obj] : c_A(X0) [true_and_false_elimination 36]
+52. ~c_A(sK4) [skolemize 38]
+92. c_A(X0) [cnf_transformation 39]
+103. ~c_A(sK4) [cnf_transformation 52]
+107. $false [resolution 103,92]
+% SZS output end Proof for 05_T_sub_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.005 s
+% Peak memory usage: 11 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

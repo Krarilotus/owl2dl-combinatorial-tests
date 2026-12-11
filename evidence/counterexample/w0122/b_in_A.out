@@ -1,0 +1,34 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 09_b_in_A
+% SZS output start Proof for 09_b_in_A
+1. ! [X0] : (c_A(X0) <=> (p_r(X0,X0) | ! [X1, X2, X3] : ((p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a)) => ((X1 = X2) | (X1 = X3) | (X2 = X3))))) [input ax_1 "evidence/counterexample/w0122/b_in_A.p"]
+3. ~c_A(i_b) [input query "evidence/counterexample/w0122/b_in_A.p"]
+4. ! [X0] : ((p_r(X0,X0) | ! [X1, X2, X3] : ((p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a)) => ((X1 = X2) | (X1 = X3) | (X2 = X3)))) => c_A(X0)) [unused_predicate_definition_removal 1]
+5. ! [X0] : (c_A(X0) | (~p_r(X0,X0) & ? [X1, X2, X3] : (((X1 != X2) & (X1 != X3) & (X2 != X3)) & (p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a))))) [ennf_transformation 4]
+6. ! [X0] : (c_A(X0) | (~p_r(X0,X0) & ? [X1, X2, X3] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a)))) [flattening 5]
+9. ! [X0] : (? [X1, X2, X3] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a)) | ~ sP0(X0)) [predicate_definition_introduction]
+10. ! [X0] : (c_A(X0) | (~p_r(X0,X0) & sP0(X0))) [definition_folding 6,9]
+13. ! [X0] : (? [X1, X2, X3] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X0,X1) & (X1 = i_a) & p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a)) | ~sP0(X0)) [nnf_transformation 9]
+14. ! [X0] : (((sK2(X0) != sK3(X0)) & (sK2(X0) != sK4(X0)) & (sK3(X0) != sK4(X0)) & p_r(X0,sK2(X0)) & (i_a = sK2(X0)) & p_r(X0,sK3(X0)) & (i_a = sK3(X0)) & p_r(X0,sK4(X0)) & (i_a = sK4(X0))) | ~sP0(X0)) [skolemize 13]
+17. ~sP0(X0) | i_a = sK4(X0) [cnf_transformation 14]
+19. ~sP0(X0) | i_a = sK3(X0) [cnf_transformation 14]
+23. sK3(X0) != sK4(X0) | ~sP0(X0) [cnf_transformation 14]
+26. c_A(X0) | sP0(X0) [cnf_transformation 10]
+38. ~c_A(i_b) [cnf_transformation 3]
+39. sP0(i_b) [resolution 26,38]
+40. i_a = sK4(i_b) [resolution 17,39]
+47. i_a != sK3(i_b) | ~sP0(i_b) [superposition 23,40]
+48. ~sP0(i_b) [forward_subsumption_resolution 47,19]
+49. $false [forward_subsumption_resolution 48,39]
+% SZS output end Proof for 09_b_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.008 s
+% Peak memory usage: 11 MB
+% Instructions burned: 38 (million)
+% ------------------------------
+% ------------------------------

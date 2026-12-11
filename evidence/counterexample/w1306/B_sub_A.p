@@ -1,0 +1,5 @@
+% Question: B_sub_A
+% Format: fof
+fof(ax_1, axiom, (![X1] : (c_A(X1) <=> ($true | (?[Y2, Y3] : (p_r(Y2, X1) & p_r(Y2, Y2) & p_r(Y3, X1) & p_r(Y3, Y3) & (Y2 != Y3))))))).
+fof(ax_2, axiom, (![X4] : ~($true & (?[Y5, Y6] : (p_r(Y5, X4) & p_r(Y5, Y5) & p_r(Y6, X4) & p_r(Y6, Y6) & (Y5 != Y6)))))).
+fof(query, axiom, (?[XQ] : (c_B(XQ) & ~c_A(XQ)))).

@@ -1,0 +1,26 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+39. ! [X0 : obj, X1 : obj] : ($true => (? [X2 : obj] : (p_r(X2,X1) & ! [X3 : obj] : ~ (p_r(X2,X3) & ((X3 = i_a) | (X3 = i_b)))) & ! [X4 : obj, X5 : obj] : ((p_r(X4,X1) & ! [X6 : obj] : ~ (p_r(X4,X6) & ((X6 = i_a) | (X6 = i_b))) & p_r(X5,X1) & ! [X7 : obj] : ~ (p_r(X5,X7) & ((X7 = i_a) | (X7 = i_b)))) => (X4 = X5)))) [input ax_4 "evidence/coverage/c2804/consistent.p"]
+46. ! [X1 : obj] : ($true => (? [X2 : obj] : (p_r(X2,X1) & ! [X3 : obj] : ~ (p_r(X2,X3) & ((X3 = i_a) | (X3 = i_b)))) & ! [X4 : obj, X5 : obj] : ((p_r(X4,X1) & ! [X6 : obj] : ~ (p_r(X4,X6) & ((X6 = i_a) | (X6 = i_b))) & p_r(X5,X1) & ! [X7 : obj] : ~ (p_r(X5,X7) & ((X7 = i_a) | (X7 = i_b)))) => (X4 = X5)))) [rectify 39]
+47. ! [X1 : obj] : (? [X2 : obj] : (p_r(X2,X1) & ! [X3 : obj] : ~ (p_r(X2,X3) & ((X3 = i_a) | (X3 = i_b)))) & ! [X4 : obj, X5 : obj] : ((p_r(X4,X1) & ! [X6 : obj] : ~ (p_r(X4,X6) & ((X6 = i_a) | (X6 = i_b))) & p_r(X5,X1) & ! [X7 : obj] : ~ (p_r(X5,X7) & ((X7 = i_a) | (X7 = i_b)))) => (X4 = X5))) [true_and_false_elimination 46]
+54. ! [X1 : obj] : (? [X2 : obj] : (p_r(X2,X1) & ! [X3 : obj] : (~p_r(X2,X3) | ((i_a != X3) & (i_b != X3)))) & ! [X4 : obj, X5 : obj] : ((X4 = X5) | (~p_r(X4,X1) | ? [X6 : obj] : (p_r(X4,X6) & ((X6 = i_a) | (X6 = i_b))) | ~p_r(X5,X1) | ? [X7 : obj] : (p_r(X5,X7) & ((X7 = i_a) | (X7 = i_b)))))) [ennf_transformation 47]
+55. ! [X1 : obj] : (? [X2 : obj] : (p_r(X2,X1) & ! [X3 : obj] : (~p_r(X2,X3) | ((i_a != X3) & (i_b != X3)))) & ! [X4 : obj, X5 : obj] : ((X4 = X5) | ~p_r(X4,X1) | ? [X6 : obj] : (p_r(X4,X6) & ((X6 = i_a) | (X6 = i_b))) | ~p_r(X5,X1) | ? [X7 : obj] : (p_r(X5,X7) & ((X7 = i_a) | (X7 = i_b))))) [flattening 54]
+58. ! [X0 : obj] : (? [X1 : obj] : (p_r(X1,X0) & ! [X2 : obj] : (~p_r(X1,X2) | ((i_a != X2) & (i_b != X2)))) & ! [X3 : obj, X4 : obj] : ((X3 = X4) | ~p_r(X3,X0) | ? [X5 : obj] : (p_r(X3,X5) & ((i_a = X5) | (i_b = X5))) | ~p_r(X4,X0) | ? [X6 : obj] : (p_r(X4,X6) & ((i_a = X6) | (i_b = X6))))) [rectify 55]
+59. ! [X0 : obj] : ((p_r(sK2(X0),X0) & ! [X2 : obj] : (~p_r(sK2(X0),X2) | ((i_a != X2) & (i_b != X2)))) & ! [X3 : obj, X4 : obj] : ((X3 = X4) | ~p_r(X3,X0) | (p_r(X3,sK3(X3)) & ((i_a = sK3(X3)) | (i_b = sK3(X3)))) | ~p_r(X4,X0) | (p_r(X4,sK4(X4)) & ((i_a = sK4(X4)) | (i_b = sK4(X4)))))) [skolemize 58]
+105. ~p_r(sK2(X0),X2) | i_a != X2 [cnf_transformation 59]
+106. p_r(sK2(X0),X0) [cnf_transformation 59]
+107. ~p_r(sK2(X0),i_a) [equality_resolution 105]
+124. $false [resolution 107,106]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 10 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

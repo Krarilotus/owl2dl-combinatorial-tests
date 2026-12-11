@@ -1,0 +1,56 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+36. ! [X0 : obj] : (named(X0) <=> ((X0 = i_a) | (X0 = i_b))) [input named_def "evidence/counterexample/w2092/consistent.p"]
+37. ! [X0 : obj, X1 : obj, X2 : obj] : ((named(X0) & named(X1) & ((X0 = i_a) | (X0 = i_b)) & ((X1 = i_a) | (X1 = i_b)) & named(X2) & $true & $true) => (X0 = X1)) [input ax_1 "evidence/counterexample/w2092/consistent.p"]
+38. dp_d(i_a,lit_int_1) [input ax_2 "evidence/counterexample/w2092/consistent.p"]
+39. ~dp_d(i_b,lit_int_1) [input ax_3 "evidence/counterexample/w2092/consistent.p"]
+40. ! [X0 : obj, X1 : obj, X2 : obj] : ((named(X0) & named(X1) & ((X0 = i_a) | (X0 = i_b)) & ((X1 = i_a) | (X1 = i_b)) & named(X2)) => (X0 = X1)) [true_and_false_elimination 37]
+42. ! [X0 : obj] : (((X0 = i_a) | (X0 = i_b)) => named(X0)) [unused_predicate_definition_removal 36]
+46. ! [X0 : obj] : (named(X0) | ((i_a != X0) & (i_b != X0))) [ennf_transformation 42]
+47. ! [X0 : obj, X1 : obj, X2 : obj] : ((X0 = X1) | (~named(X0) | ~named(X1) | ((i_a != X0) & (i_b != X0)) | ((i_a != X1) & (i_b != X1)) | ~named(X2))) [ennf_transformation 40]
+48. ! [X0 : obj, X1 : obj, X2 : obj] : ((X0 = X1) | ~named(X0) | ~named(X1) | ((i_a != X0) & (i_b != X0)) | ((i_a != X1) & (i_b != X1)) | ~named(X2)) [flattening 47]
+88. named(X0) | i_b != X0 [cnf_transformation 46]
+89. named(X0) | i_a != X0 [cnf_transformation 46]
+92. X0 = X1 | ~named(X0) | ~named(X1) | i_a != X0 | i_b != X1 | ~named(X2) [cnf_transformation 48]
+94. dp_d(i_a,lit_int_1) [cnf_transformation 38]
+95. ~dp_d(i_b,lit_int_1) [cnf_transformation 39]
+96. named(i_a) [equality_resolution 89]
+97. named(i_b) [equality_resolution 88]
+100. i_a = X1 | ~named(i_a) | ~named(X1) | i_b != X1 | ~named(X2) [equality_resolution 92]
+101. i_a = i_b | ~named(i_a) | ~named(i_b) | ~named(X2) [equality_resolution 100]
+109. 1 <=> ! [X2 : obj] : ~named(X2) [avatar_definition]
+110. ~named(X2) <- (1) [avatar_component_clause 109]
+112. 2 <=> named(i_a) [avatar_definition]
+113. named(i_a) <- (2) [avatar_component_clause 112]
+116. 3 <=> named(i_b) [avatar_definition]
+120. 4 <=> (i_a = i_b) [avatar_definition]
+122. i_a = i_b <- (4) [avatar_component_clause 120]
+124. 1 | ~3 | ~2 | 4 [avatar_split_clause 101,120,112,116,109]
+125. 3 [avatar_split_clause 97,116]
+126. 2 [avatar_split_clause 96,112]
+127. ~dp_d(i_a,lit_int_1) <- (4) [superposition 95,122]
+129. $false <- (4) [forward_subsumption_resolution 127,94]
+130. ~4 [avatar_contradiction_clause 129]
+131. $false <- (1, 2) [resolution 110,113]
+134. ~1 | ~2 [avatar_contradiction_clause 131]
+s2. 1 | ~2 | ~3 | 4 [sat_conversion 124]
+s3. 3 [sat_conversion 125]
+s4. 2 [sat_conversion 126]
+s5. ~4 [sat_conversion 130]
+s7. ~1 | ~2 [sat_conversion 134]
+s8. ~1 [rat s7,s4]
+s9. # [rat s2,s5,s3,s4,s8]
+135. $false [avatar_sat_refutation s9]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.005 s
+% Peak memory usage: 11 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

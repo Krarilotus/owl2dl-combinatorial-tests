@@ -1,0 +1,5 @@
+% Question: T_sub_A
+% Format: fof
+fof(ax_1, axiom, (![X1] : (c_A(X1) <=> (((?[Y2, Y3] : (p_r(Y2, X1) & p_r(Y2, i_b) & p_r(Y3, X1) & p_r(Y3, i_b) & (Y2 != Y3))) & (![Y4, Y5, Y6] : ((p_r(Y4, X1) & p_r(Y4, i_b) & p_r(Y5, X1) & p_r(Y5, i_b) & p_r(Y6, X1) & p_r(Y6, i_b)) => ((Y4 = Y5) | (Y4 = Y6) | (Y5 = Y6))))) | $true)))).
+fof(ax_2, axiom, (![X7] : ~(((?[Y8, Y9] : (p_r(Y8, X7) & p_r(Y8, i_b) & p_r(Y9, X7) & p_r(Y9, i_b) & (Y8 != Y9))) & (![Y10, Y11, Y12] : ((p_r(Y10, X7) & p_r(Y10, i_b) & p_r(Y11, X7) & p_r(Y11, i_b) & p_r(Y12, X7) & p_r(Y12, i_b)) => ((Y10 = Y11) | (Y10 = Y12) | (Y11 = Y12))))) & $true))).
+fof(query, axiom, (?[XQ] : ~c_A(XQ))).

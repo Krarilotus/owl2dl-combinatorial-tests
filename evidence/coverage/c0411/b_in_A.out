@@ -1,0 +1,24 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 09_b_in_A
+% SZS output start Proof for 09_b_in_A
+37. ! [X0 : obj] : (c_A(X0) <=> (! [X1 : obj] : ~ (p_s(X1,X0) & dp_d(X1,lit_int_1)) | (X0 = i_b))) [input ax_1 "evidence/coverage/c0411/b_in_A.p"]
+44. ~c_A(i_b) [input query "evidence/coverage/c0411/b_in_A.p"]
+49. ! [X0 : obj] : ((! [X1 : obj] : ~ (p_s(X1,X0) & dp_d(X1,lit_int_1)) | (X0 = i_b)) => c_A(X0)) [unused_predicate_definition_removal 37]
+58. ! [X0 : obj] : (c_A(X0) | (? [X1 : obj] : (p_s(X1,X0) & dp_d(X1,lit_int_1)) & (i_b != X0))) [ennf_transformation 49]
+64. ! [X0 : obj] : (c_A(X0) | ((p_s(sK1(X0),X0) & dp_d(sK1(X0),lit_int_1)) & (i_b != X0))) [skolemize 58]
+112. c_A(X0) | i_b != X0 [cnf_transformation 64]
+124. ~c_A(i_b) [cnf_transformation 44]
+127. c_A(i_b) [equality_resolution 112]
+130. $false [forward_subsumption_resolution 127,124]
+% SZS output end Proof for 09_b_in_A
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.003 s
+% Peak memory usage: 10 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

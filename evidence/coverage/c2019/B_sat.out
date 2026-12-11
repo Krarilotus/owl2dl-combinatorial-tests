@@ -1,0 +1,23 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 02_B_sat
+% SZS output start Proof for 02_B_sat
+38. ! [X0 : obj] : (c_B(X0) <=> ($false | (? [X1 : obj, X2 : obj] : (p_s(X0,X1) & $false & p_s(X0,X2) & $false & (X1 != X2)) & ! [X3 : obj, X4 : obj, X5 : obj] : ((p_s(X0,X3) & $false & p_s(X0,X4) & $false & p_s(X0,X5) & $false) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))))) [input ax_2 "evidence/coverage/c2019/B_sat.p"]
+44. ? [X0 : obj] : c_B(X0) [input query "evidence/coverage/c2019/B_sat.p"]
+47. ! [X0 : obj] : ~ c_B(X0) [true_and_false_elimination 38]
+48. ! [X0 : obj] : ~c_B(X0) [flattening 47]
+66. c_B(sK0) [skolemize 44]
+108. ~c_B(X0) [cnf_transformation 48]
+110. c_B(sK0) [cnf_transformation 66]
+120. $false [resolution 110,108]
+% SZS output end Proof for 02_B_sat
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.002 s
+% Peak memory usage: 11 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------

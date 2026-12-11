@@ -1,0 +1,28 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+1. ! [X0, X1] : (p_r(X0,X1) => (? [X2, X3] : (p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a) & (X2 != X3)) & ! [X4, X5, X6] : ((p_r(X0,X4) & (X4 = i_a) & p_r(X0,X5) & (X5 = i_a) & p_r(X0,X6) & (X6 = i_a)) => ((X4 = X5) | (X4 = X6) | (X5 = X6))))) [input ax_1 "evidence/counterexample/w0674/consistent.p"]
+2. p_r(i_a,i_a) [input ax_2 "evidence/counterexample/w0674/consistent.p"]
+3. ! [X0, X1] : ((? [X2, X3] : (p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a) & (X2 != X3)) & ! [X4, X5, X6] : (((X4 = X5) | (X4 = X6) | (X5 = X6)) | (~p_r(X0,X4) | (i_a != X4) | ~p_r(X0,X5) | (i_a != X5) | ~p_r(X0,X6) | (i_a != X6)))) | ~p_r(X0,X1)) [ennf_transformation 1]
+4. ! [X0, X1] : ((? [X2, X3] : (p_r(X0,X2) & (X2 = i_a) & p_r(X0,X3) & (X3 = i_a) & (X2 != X3)) & ! [X4, X5, X6] : ((X4 = X5) | (X4 = X6) | (X5 = X6) | ~p_r(X0,X4) | (i_a != X4) | ~p_r(X0,X5) | (i_a != X5) | ~p_r(X0,X6) | (i_a != X6))) | ~p_r(X0,X1)) [flattening 3]
+5. ! [X0, X1] : (((p_r(X0,sK0(X0)) & (i_a = sK0(X0)) & p_r(X0,sK1(X0)) & (i_a = sK1(X0)) & (sK0(X0) != sK1(X0))) & ! [X4, X5, X6] : ((X4 = X5) | (X4 = X6) | (X5 = X6) | ~p_r(X0,X4) | (i_a != X4) | ~p_r(X0,X5) | (i_a != X5) | ~p_r(X0,X6) | (i_a != X6))) | ~p_r(X0,X1)) [skolemize 4]
+7. sK0(X0) != sK1(X0) | ~p_r(X0,X1) [cnf_transformation 5]
+8. ~p_r(X0,X1) | i_a = sK1(X0) [cnf_transformation 5]
+10. ~p_r(X0,X1) | i_a = sK0(X0) [cnf_transformation 5]
+12. p_r(i_a,i_a) [cnf_transformation 2]
+17. i_a = sK1(i_a) [resolution 8,12]
+23. i_a != sK0(i_a) | ~p_r(i_a,X0) [superposition 7,17]
+24. ~p_r(i_a,X0) [forward_subsumption_resolution 23,10]
+25. $false [resolution 24,12]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 11 MB
+% Instructions burned: 38 (million)
+% ------------------------------
+% ------------------------------

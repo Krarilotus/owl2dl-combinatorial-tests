@@ -1,0 +1,76 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 00_consistency
+% SZS output start Proof for 00_consistency
+1. ~ ! [X0, X1, X2] : ((p_r(i_a,X0) & ((X0 = i_a) | (X0 = i_b)) & p_r(i_a,X1) & ((X1 = i_a) | (X1 = i_b)) & p_r(i_a,X2) & ((X2 = i_a) | (X2 = i_b))) => ((X0 = X1) | (X0 = X2) | (X1 = X2))) [input ax_1 "evidence/counterexample/w0190/consistent.p"]
+2. ~ ! [X0, X1, X2] : ((((X0 = i_a) | (X0 = i_b)) & ((X1 = i_a) | (X1 = i_b)) & ((X2 = i_a) | (X2 = i_b))) => ((X0 = X1) | (X0 = X2) | (X1 = X2))) [pure_predicate_removal 1]
+3. ? [X0, X1, X2] : (((X0 != X1) & (X0 != X2) & (X1 != X2)) & (((X0 = i_a) | (X0 = i_b)) & ((X1 = i_a) | (X1 = i_b)) & ((X2 = i_a) | (X2 = i_b)))) [ennf_transformation 2]
+4. ? [X0, X1, X2] : ((X0 != X1) & (X0 != X2) & (X1 != X2) & ((X0 = i_a) | (X0 = i_b)) & ((X1 = i_a) | (X1 = i_b)) & ((X2 = i_a) | (X2 = i_b))) [flattening 3]
+5. (sK0 != sK1) & (sK0 != sK2) & (sK1 != sK2) & ((i_a = sK0) | (i_b = sK0)) & ((i_a = sK1) | (i_b = sK1)) & ((i_a = sK2) | (i_b = sK2)) [skolemize 4]
+6. i_a = sK2 | i_b = sK2 [cnf_transformation 5]
+7. i_a = sK1 | i_b = sK1 [cnf_transformation 5]
+8. i_a = sK0 | i_b = sK0 [cnf_transformation 5]
+9. sK1 != sK2 [cnf_transformation 5]
+10. sK0 != sK2 [cnf_transformation 5]
+11. sK0 != sK1 [cnf_transformation 5]
+13. 1 <=> (i_b = sK2) [avatar_definition]
+15. i_b = sK2 <- (1) [avatar_component_clause 13]
+17. 2 <=> (i_a = sK2) [avatar_definition]
+19. i_a = sK2 <- (2) [avatar_component_clause 17]
+20. 1 | 2 [avatar_split_clause 6,17,13]
+22. 3 <=> (i_b = sK1) [avatar_definition]
+24. i_b = sK1 <- (3) [avatar_component_clause 22]
+26. 4 <=> (i_a = sK1) [avatar_definition]
+28. i_a = sK1 <- (4) [avatar_component_clause 26]
+29. 3 | 4 [avatar_split_clause 7,26,22]
+31. 5 <=> (i_b = sK0) [avatar_definition]
+33. i_b = sK0 <- (5) [avatar_component_clause 31]
+35. 6 <=> (i_a = sK0) [avatar_definition]
+37. i_a = sK0 <- (6) [avatar_component_clause 35]
+38. 5 | 6 [avatar_split_clause 8,35,31]
+40. sK0 = sK1 <- (3, 5) [superposition 24,33]
+41. $false <- (3, 5) [forward_subsumption_resolution 40,11]
+42. ~3 | ~5 [avatar_contradiction_clause 41]
+46. sK0 = sK2 <- (2, 6) [superposition 37,19]
+50. $false <- (2, 6) [forward_subsumption_resolution 46,10]
+51. ~2 | ~6 [avatar_contradiction_clause 50]
+52. sK1 = sK2 <- (1, 3) [forward_demodulation 15,24]
+54. $false <- (1, 3) [forward_subsumption_resolution 52,9]
+55. ~1 | ~3 [avatar_contradiction_clause 54]
+56. sK0 = sK1 <- (4, 6) [forward_demodulation 28,37]
+57. $false <- (4, 6) [forward_subsumption_resolution 56,11]
+58. ~4 | ~6 [avatar_contradiction_clause 57]
+61. sK0 = sK2 <- (1, 5) [superposition 33,15]
+66. $false <- (1, 5) [forward_subsumption_resolution 61,10]
+67. ~1 | ~5 [avatar_contradiction_clause 66]
+69. sK1 = sK2 <- (2, 4) [forward_demodulation 19,28]
+70. $false <- (2, 4) [forward_subsumption_resolution 69,9]
+71. ~2 | ~4 [avatar_contradiction_clause 70]
+s1. 1 | 2 [sat_conversion 20]
+s2. 3 | 4 [sat_conversion 29]
+s3. 5 | 6 [sat_conversion 38]
+s4. ~3 | ~5 [sat_conversion 42]
+s7. ~2 | ~6 [sat_conversion 51]
+s8. ~1 | ~3 [sat_conversion 55]
+s9. ~4 | ~6 [sat_conversion 58]
+s11. ~1 | ~5 [sat_conversion 67]
+s12. ~2 | ~4 [sat_conversion 71]
+s13. ~2 [rat s4,s3,s2,s7,s12]
+s14. 1 [rat s1,s13]
+s15. ~5 [rat s11,s14]
+s16. ~3 [rat s8,s14]
+s17. 6 [rat s3,s15]
+s18. 4 [rat s2,s16]
+s19. # [rat s9,s17,s18]
+72. $false [avatar_sat_refutation s19]
+% SZS output end Proof for 00_consistency
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.007 s
+% Peak memory usage: 11 MB
+% Instructions burned: 38 (million)
+% ------------------------------
+% ------------------------------

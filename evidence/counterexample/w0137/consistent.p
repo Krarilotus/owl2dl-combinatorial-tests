@@ -1,0 +1,4 @@
+% Question: consistency
+% Format: fof
+fof(ax_1, axiom, (![X1] : (p_r(X1, X1) => ((X1 = i_b))))).
+fof(ax_2, axiom, p_r(i_a, i_a)).

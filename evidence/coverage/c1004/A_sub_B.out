@@ -1,0 +1,35 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for 03_A_sub_B
+% SZS output start Proof for 03_A_sub_B
+36. ! [X0 : obj] : (! [X1 : obj] : ($false => dp_d(X1,lit_int_0)) <=> (X0 = i_a)) [input ax_1 "evidence/coverage/c1004/A_sub_B.p"]
+38. ! [X0 : obj] : (c_A(X0) <=> ((? [X1 : obj, X2 : obj] : (p_s(X1,X0) & p_s(X1,X1) & p_s(X2,X0) & p_s(X2,X2) & (X1 != X2)) & ! [X3 : obj, X4 : obj, X5 : obj] : ((p_s(X3,X0) & p_s(X3,X3) & p_s(X4,X0) & p_s(X4,X4) & p_s(X5,X0) & p_s(X5,X5)) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))) | $false)) [input ax_3 "evidence/coverage/c1004/A_sub_B.p"]
+42. ? [X0 : obj] : (c_A(X0) & ~c_B(X0)) [input query "evidence/coverage/c1004/A_sub_B.p"]
+43. ! [X0 : obj] : (X0 = i_a) [true_and_false_elimination 36]
+46. ! [X0 : obj] : (c_A(X0) <=> (? [X1 : obj, X2 : obj] : (p_s(X1,X0) & p_s(X1,X1) & p_s(X2,X0) & p_s(X2,X2) & (X1 != X2)) & ! [X3 : obj, X4 : obj, X5 : obj] : ((p_s(X3,X0) & p_s(X3,X3) & p_s(X4,X0) & p_s(X4,X4) & p_s(X5,X0) & p_s(X5,X5)) => ((X3 = X4) | (X3 = X5) | (X4 = X5))))) [true_and_false_elimination 38]
+51. ! [X0 : obj] : (c_A(X0) => (? [X1 : obj, X2 : obj] : (p_s(X1,X0) & p_s(X1,X1) & p_s(X2,X0) & p_s(X2,X2) & (X1 != X2)) & ! [X3 : obj, X4 : obj, X5 : obj] : ((p_s(X3,X0) & p_s(X3,X3) & p_s(X4,X0) & p_s(X4,X4) & p_s(X5,X0) & p_s(X5,X5)) => ((X3 = X4) | (X3 = X5) | (X4 = X5))))) [unused_predicate_definition_removal 46]
+55. ? [X0 : obj] : c_A(X0) [pure_predicate_removal 42]
+59. ! [X0 : obj] : ((? [X1 : obj, X2 : obj] : (p_s(X1,X0) & p_s(X1,X1) & p_s(X2,X0) & p_s(X2,X2) & (X1 != X2)) & ! [X3 : obj, X4 : obj, X5 : obj] : (((X3 = X4) | (X3 = X5) | (X4 = X5)) | (~p_s(X3,X0) | ~p_s(X3,X3) | ~p_s(X4,X0) | ~p_s(X4,X4) | ~p_s(X5,X0) | ~p_s(X5,X5)))) | ~c_A(X0)) [ennf_transformation 51]
+60. ! [X0 : obj] : ((? [X1 : obj, X2 : obj] : (p_s(X1,X0) & p_s(X1,X1) & p_s(X2,X0) & p_s(X2,X2) & (X1 != X2)) & ! [X3 : obj, X4 : obj, X5 : obj] : ((X3 = X4) | (X3 = X5) | (X4 = X5) | ~p_s(X3,X0) | ~p_s(X3,X3) | ~p_s(X4,X0) | ~p_s(X4,X4) | ~p_s(X5,X0) | ~p_s(X5,X5))) | ~c_A(X0)) [flattening 59]
+61. ! [X0 : obj] : (((p_s(sK0(X0),X0) & p_s(sK0(X0),sK0(X0)) & p_s(sK1(X0),X0) & p_s(sK1(X0),sK1(X0)) & (sK0(X0) != sK1(X0))) & ! [X3 : obj, X4 : obj, X5 : obj] : ((X3 = X4) | (X3 = X5) | (X4 = X5) | ~p_s(X3,X0) | ~p_s(X3,X3) | ~p_s(X4,X0) | ~p_s(X4,X4) | ~p_s(X5,X0) | ~p_s(X5,X5))) | ~c_A(X0)) [skolemize 60]
+62. c_A(sK2) [skolemize 55]
+102. i_a = X0 [cnf_transformation 43]
+104. sK0(X0) != sK1(X0) | ~c_A(X0) [cnf_transformation 61]
+109. c_A(sK2) [cnf_transformation 62]
+110. X0 = X1 [superposition 102,102]
+111. c_A(i_a) [superposition 109,102]
+116. c_A(X0) [superposition 111,102]
+131. i_a != sK0(X0) | ~c_A(X0) [superposition 104,102]
+132. ~c_A(X0) [forward_subsumption_resolution 131,110]
+133. $false [forward_subsumption_resolution 132,116]
+% SZS output end Proof for 03_A_sub_B
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.008 s
+% Peak memory usage: 11 MB
+% Instructions burned: 41 (million)
+% ------------------------------
+% ------------------------------

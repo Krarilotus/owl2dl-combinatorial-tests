@@ -1,0 +1,4 @@
+% Question: b_in_A
+% Format: fof
+fof(ax_1, axiom, (![X1, Y2] : ($true => ((?[Y3, Y4] : (p_r(Y3, X1) & (![Y5, Y6, Y7] : ((p_r(Y3, Y5) & $true & p_r(Y3, Y6) & $true & p_r(Y3, Y7) & $true) => ((Y5 = Y6) | (Y5 = Y7) | (Y6 = Y7)))) & p_r(Y4, X1) & (![Y8, Y9, Y10] : ((p_r(Y4, Y8) & $true & p_r(Y4, Y9) & $true & p_r(Y4, Y10) & $true) => ((Y8 = Y9) | (Y8 = Y10) | (Y9 = Y10)))) & (Y3 != Y4))) & (![Y11, Y12, Y13] : ((p_r(Y11, X1) & (![Y14, Y15, Y16] : ((p_r(Y11, Y14) & $true & p_r(Y11, Y15) & $true & p_r(Y11, Y16) & $true) => ((Y14 = Y15) | (Y14 = Y16) | (Y15 = Y16)))) & p_r(Y12, X1) & (![Y17, Y18, Y19] : ((p_r(Y12, Y17) & $true & p_r(Y12, Y18) & $true & p_r(Y12, Y19) & $true) => ((Y17 = Y18) | (Y17 = Y19) | (Y18 = Y19)))) & p_r(Y13, X1) & (![Y20, Y21, Y22] : ((p_r(Y13, Y20) & $true & p_r(Y13, Y21) & $true & p_r(Y13, Y22) & $true) => ((Y20 = Y21) | (Y20 = Y22) | (Y21 = Y22))))) => ((Y11 = Y12) | (Y11 = Y13) | (Y12 = Y13)))))))).
+fof(query, axiom, (~c_A(i_b))).
