@@ -687,7 +687,11 @@ def main() -> None:
             sys.exit(1)
 
     if args.fail_on_fail:
-        bad = sum(1 for r in all_rows if r[8] in ("fail", "error", "timeout"))
+        bad = sum(
+            1
+            for r in all_rows
+            if not r[5].startswith("Observation") and r[6] != "-" and r[8] in ("fail", "error", "timeout")
+        )
         if bad > 0:
             sys.exit(1)
 

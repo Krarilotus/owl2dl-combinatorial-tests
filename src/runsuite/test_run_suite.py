@@ -125,6 +125,45 @@ class TestRunSuiteCLI(unittest.TestCase):
         self.assertEqual([r[8] for r in rows], ["unsupported", "unsupported"])
         self.assertTrue(all("exit 2" in r[12] for r in rows))
 
+    def test_observation_error_does_not_fail_ci_when_scored_pass(self) -> None:
+        obs_manifest = MINI_MANIFEST.replace(
+            "\n)\n",
+            """
+  ClassAssertion(suite:Observation :t_obs)
+  DataPropertyAssertion(test:identifier :t_obs "t_obs"^^xsd:string)
+  DataPropertyAssertion(suite:tier :t_obs "coverage"^^xsd:string)
+  DataPropertyAssertion(suite:ontologyId :t_obs "c0001"^^xsd:string)
+  DataPropertyAssertion(suite:classLabel :t_obs "triple-set"^^xsd:string)
+  DataPropertyAssertion(suite:question :t_obs "consistent"^^xsd:string)
+  DataPropertyAssertion(suite:evidenceStatus :t_obs "unsettled"^^xsd:string)
+  DataPropertyAssertion(suite:evidencePath :t_obs ""^^xsd:string)
+  DataPropertyAssertion(test:fsPremiseOntology :t_obs "Prefix(:=<http://example.org/scope#>) Ontology(<http://example.org/obs> ClassAssertion(:B :b))"^^xsd:string)
+)
+""",
+        )
+        m = self.tmp / "with_obs.ofn"
+        m.write_text(obs_manifest, encoding="utf-8")
+        # Return valid answers for scored tests, but crash on the observation premise.
+        cmd = self._write_adapter(
+            "obs_err",
+            (
+                "import pathlib, sys\n"
+                "premise = pathlib.Path(sys.argv[2]).read_text(encoding='utf-8')\n"
+                "if 'example.org/obs' in premise:\n"
+                "    sys.exit(2)\n"
+                "print('false' if sys.argv[1] == 'consistency' else 'true')\n"
+            ),
+        )
+        cmd = cmd + " {premise}"
+        out = self.tmp / "out-obs"
+        res = run_cli(m, out, cmd, ["--fail-on-fail"])
+        self.assertEqual(res.returncode, 0, res.stderr)
+        rows = [ln.split("\t") for ln in (out / "results.tsv").read_text(encoding="utf-8").splitlines()[1:]]
+        by_id = {r[0]: (r[5], r[8]) for r in rows}
+        self.assertEqual(by_id["t_cons"], ("ConsistencyTest", "pass"))
+        self.assertEqual(by_id["t_ent"], ("PositiveEntailmentTest", "pass"))
+        self.assertEqual(by_id["t_obs"], ("Observation", "error"))
+
 
 if __name__ == "__main__":
     unittest.main()

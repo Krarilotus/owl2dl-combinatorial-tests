@@ -189,7 +189,13 @@ python3 src/evaluator/test_model_evaluator.py -v
 sha256sum -c SHA256SUMS
 ```
 
-The Rust bounded enumerator and greedy feature-triple generator live in `src/enumerator/` (requires Rust 1.98+, pinned in `src/enumerator/rust-toolchain.toml`: `cd src/enumerator && cargo run --release --locked --bin scope -- --scope 4,4,4 --count`).
+The Rust bounded enumerator and greedy feature-triple generator live in `src/enumerator/` (requires Rust 1.98+, pinned in `src/enumerator/rust-toolchain.toml`):
+
+```bash
+cd src/enumerator
+cargo run --release --locked --bin scope -- --scope 4,4,4 --count     # bounded census (2,761,335)
+cargo run --release --locked --bin scope -- --covering 3 --count       # triple set (3,354 / 47,905)
+```
 
 ## Scope and Limits
 
