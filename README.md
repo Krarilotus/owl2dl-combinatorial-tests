@@ -1,5 +1,7 @@
 # owl2dl-combinatorial-tests
 
+[![DOI](https://zenodo.org/badge/github/1492453920.svg)](https://doi.org/10.5281/zenodo.25087633)
+
 Small OWL 2 DL conformance tests in the W3C OWL 2 Conformance Test Case format (Direct Semantics, Functional-Style Syntax), whose expected answers depend on no DL reasoner. Every scored answer is backed by a first-order proof or finite model from Vampire 5.1.2, produced through the translator shipped in this repository, and all 39,898 printed finite models are re-checked directly against OWL 2 Direct Semantics by the bundled independent evaluator.
 
 ## Two Tiers and Counts
@@ -219,4 +221,7 @@ The files under `evidence/` are outputs of running Vampire 5.1.2 on the accompan
 
 ## How to Cite
 
-Citation metadata is provided in `CITATION.cff` (version `1.0.0`). An archival Zenodo DOI will be added upon release `v1.0.0`.
+Citation metadata is provided in `CITATION.cff`.
+
+- **Version `v1.0.0` archival DOI:** [`10.5281/zenodo.25087634`](https://doi.org/10.5281/zenodo.25087634)
+- **Concept DOI (all versions):** [`10.5281/zenodo.25087633`](https://doi.org/10.5281/zenodo.25087633)

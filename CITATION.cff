@@ -3,6 +3,15 @@ message: "If you use this test suite, please cite it using the metadata in this 
 type: dataset
 title: "Combinatorial Conformance Tests for OWL 2 DL with Prover-Checked Answers (owl2dl-combinatorial-tests)"
 version: "1.0.0"
+date-released: "2026-12-11"
+doi: "10.5281/zenodo.25087634"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25087634"
+    description: "Archival Zenodo DOI for release v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25087633"
+    description: "Zenodo concept DOI resolving to the latest release"
 license:
   - CC-BY-4.0
   - MIT
