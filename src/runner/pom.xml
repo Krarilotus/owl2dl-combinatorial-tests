@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- The runner for the reference OWL 2 DL reasoners: one shaded jar with HermiT, Openllet and the OWL API. -->
+<!-- Optional OWL API runner jar bundling HermiT, Openllet, JFact, and the OWL API. -->
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">

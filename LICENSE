@@ -1,0 +1,10 @@
+This repository uses separate licences for test data and source code:
+
+- Data, W3C manifests, summary tables, and proof/model evidence (`manifests/`,
+  `evidence/`, `summary.tsv`): Creative Commons Attribution 4.0 International
+  (CC BY 4.0). See `LICENSE-DATA` for the full legal text.
+
+- Source code (`src/`, including the runner, OWL-to-TPTP translator, model
+  evaluator, and enumerator): dual-licensed under the MIT License or the
+  Apache License, Version 2.0, at your option. See `LICENSE-MIT` and
+  `LICENSE-APACHE` for the full texts.

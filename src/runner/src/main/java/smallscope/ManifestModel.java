@@ -21,7 +21,7 @@ import org.semanticweb.owlapi.model.OWLOntology;
 import org.semanticweb.owlapi.model.OWLOntologyManager;
 
 /**
- * Loader for W3C OWL 2 Conformance manifests emitted by {@code src/export/export_suite.py}.
+ * Loader for W3C OWL 2 Conformance manifests in Functional-Style Syntax.
  * Parses the manifest through the OWL API and extracts every test case individual together
  * with its W3C test type, embedded Functional-Style Syntax ontologies, and suite metadata.
  */

@@ -6,8 +6,8 @@ Supports:
   - `--cmd '<template>'` for any external command-line reasoner with `{premise}` and
     `{conclusion}` placeholders (plus optional `{task}`).
 
-Enforces the census caps by default: 20 s per ontology/test, 1.5 GB JVM heap (`--heap 1536m`),
-2 GB virtual address space (`--mem-mb 2048` via `prlimit` on Linux) for native CLI commands.
+Enforces default resource caps: 20 s per ontology/test, 1.5 GB JVM heap (`--heap 1536m`),
+2 GB virtual address space (`--mem-mb 2048` via `prlimit` on Linux) for external CLI commands.
 """
 
 from __future__ import annotations
@@ -339,10 +339,12 @@ def run_single_cmd_test(
             stderr_lines = [ln.strip() for ln in proc.stderr.splitlines() if ln.strip()]
             first_stderr = stderr_lines[0][:200] if stderr_lines else ""
             if proc.returncode != 0:
-                if ans == "error":
-                    detail = f"exit {proc.returncode}: {first_stderr or parse_detail}"
-                else:
+                if ans == "unsupported" and proc.returncode > 0:
                     detail = f"exit {proc.returncode}" + (f": {parse_detail}" if parse_detail else "")
+                else:
+                    raw_note = first_stderr or parse_detail or f"stdout={ans}"
+                    ans = "error"
+                    detail = f"exit {proc.returncode}: {raw_note}"
             else:
                 if parse_detail:
                     detail = parse_detail
@@ -596,12 +598,12 @@ def main() -> None:
         "--manifest",
         type=pathlib.Path,
         required=True,
-        help="Path to a .ofn manifest file or an export directory containing manifests/gold.ofn.",
+        help="Path to a .ofn manifest file or the suite root directory containing manifests/gold-counterexample.ofn and manifests/gold-coverage.ofn.",
     )
     p.add_argument(
         "--observations",
         action="store_true",
-        help="When --manifest is an export directory, also run manifests/observations.ofn (unscored).",
+        help="When --manifest is the suite root directory, also run manifests/observations.ofn (unscored).",
     )
     mode = p.add_mutually_exclusive_group(required=True)
     mode.add_argument(
@@ -637,16 +639,23 @@ def main() -> None:
         help="Extra JVM option passed to java in --reasoner mode (repeatable).",
     )
     p.add_argument(
+        "--fail-on-fail",
+        "--ci",
+        dest="fail_on_fail",
+        action="store_true",
+        help="Exit with status 1 if any scored test fails, errors, or times out (for CI).",
+    )
+    p.add_argument(
         "--reproduce",
         type=pathlib.Path,
         default=None,
-        help="Optional witnesses.tsv path to check exact answer-code reproduction.",
+        help=argparse.SUPPRESS,
     )
     p.add_argument(
         "--reproduce-key",
         type=str,
         default=None,
-        help="Key in witnesses.tsv answers column (defaults to --reasoner).",
+        help=argparse.SUPPRESS,
     )
     args = p.parse_args()
 
@@ -675,6 +684,11 @@ def main() -> None:
             sys.exit("--reproduce-key is required with --reproduce when using --cmd")
         _, _, mismatched = check_reproduction(all_rows, args.reproduce, key, args.out)
         if mismatched > 0:
+            sys.exit(1)
+
+    if args.fail_on_fail:
+        bad = sum(1 for r in all_rows if r[8] in ("fail", "error", "timeout"))
+        if bad > 0:
             sys.exit(1)
 
 

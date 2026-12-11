@@ -1,0 +1,19 @@
+[package]
+name = "smallscope"
+description = "Bounded OWL 2 DL ontology enumerator and t-way feature-coverage generator in Functional-Style Syntax"
+license = "MIT OR Apache-2.0"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.98"
+publish = false
+
+[dependencies]
+foldhash = "0.2"
+
+[[bin]]
+name = "scope"
+path = "src/bin/scope.rs"
+
+[[bin]]
+name = "scope_orbits"
+path = "src/bin/scope_orbits.rs"

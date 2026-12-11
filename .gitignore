@@ -1,0 +1,7 @@
+results/
+results-*/
+src/runner/target/
+src/enumerator/target/
+__pycache__/
+*.pyc
+.DS_Store
