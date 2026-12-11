@@ -86,9 +86,25 @@ By default, `run-suite` exits `0` after writing `summary.md`, `results.tsv`, and
 
 For each test, `run-suite` writes two temporary Functional-Style Syntax files (`premise.ofn` and `conclusion.ofn`) and substitutes `{premise}`, `{conclusion}`, and optional `{task}` (`consistency` or `entailment`).
 
-- **Premise vocabulary:** every premise declares `:A`, `:B`, `:r`, `:s`, `:d`, `:a`, `:b` (and `:dt` when a `DatatypeDefinition` is present) under prefix `:=<http://example.org/t#>`.
+- **Premise vocabulary:** every premise declares `:A`, `:B`, `:r`, `:s`, `:d`, `:a`, `:b` (and `:dt` when a `DatatypeDefinition` is present) under prefix `:=<http://example.org/scope#>`.
 - **Conclusion shapes:** entailment tests contain one logical axiom in `conclusion.ofn`—one of six `SubClassOf` forms (`:A ⊑ ⊥`, `:B ⊑ ⊥`, `:A ⊑ :B`, `:B ⊑ :A`, `⊤ ⊑ :A`, `⊤ ⊑ :B`) or four `ClassAssertion` forms (`:A(:a)`, `:B(:a)`, `:A(:b)`, `:B(:b)`).
 - **Consistency tests:** `conclusion.ofn` receives the W3C Conformance Appendix inconsistent ontology `SubClassOf(owl:Thing owl:Nothing)`, which is entailed if and only if the premise is inconsistent.
+
+Concrete pair passed to `--cmd` for `ce-w0048-B_sub_A` (`{task}` = `entailment`):
+
+```text
+# {premise}
+Prefix(:=<http://example.org/scope#>)
+Prefix(owl:=<http://www.w3.org/2002/07/owl#>) ...
+Ontology(<urn:owl2dl-suite:ontology:ce:w0048>
+  Declaration(Class(:A)) ... Declaration(NamedIndividual(:b))
+  ClassAssertion(ObjectAllValuesFrom(owl:topObjectProperty :A) :a))
+
+# {conclusion}
+Prefix(:=<http://example.org/scope#>) ...
+Ontology(<urn:owl2dl-suite:conclusion:B_sub_A>
+  Declaration(Class(:A)) Declaration(Class(:B)) SubClassOf(:B :A))
+```
 
 **Output tokens (last non-empty line of stdout, first whitespace-delimited token, case-insensitive):**
 
@@ -126,6 +142,18 @@ ce-w0048-B_sub_A	counterexample	w0048	O1	B_sub_A	entailed	not_entailed	evidence/
 ```
 
 `results/results.tsv` adds `test_type`, `verdict`, `evidence_status` (`proved` or `model-found`), elapsed `ms`, and `detail`.
+
+Excerpt of `evidence/counterexample/w0048/B_sub_A.out` (Vampire refutation proving `:B ⊑ :A`):
+
+```text
+% SZS status Unsatisfiable for 04_B_sub_A
+% SZS output start Proof for 04_B_sub_A
+1. ! [X0] : ($true => c_A(X0)) [input ax_1 "evidence/counterexample/w0048/B_sub_A.p"]
+2. ? [X0] : (c_B(X0) & ~c_A(X0)) [input query "evidence/counterexample/w0048/B_sub_A.p"]
+...
+8. $false [resolution 7,6]
+% SZS output end Proof for 04_B_sub_A
+```
 
 ### TPTP-to-OWL Symbol Legend
 

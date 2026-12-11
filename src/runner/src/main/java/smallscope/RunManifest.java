@@ -31,7 +31,8 @@ import org.semanticweb.owlapi.reasoner.SimpleConfiguration;
 
 /**
  * Runs an OWL API reasoner ({@code hermit}, {@code openllet}, or {@code jfact}) over a W3C OWL 2
- * Conformance manifest produced by {@code src/export/export_suite.py}.
+ * Conformance manifest in this suite (e.g. {@code manifests/gold-counterexample.ofn} or
+ * {@code manifests/gold-coverage.ofn}).
  *
  * <pre>
  * java -Xmx1536m -cp dl-runner.jar smallscope.RunManifest MANIFEST.ofn OUT.tsv REASONER TIMEOUT_SECONDS [PART PARTS]

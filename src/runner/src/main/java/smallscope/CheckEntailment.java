@@ -18,8 +18,8 @@ import org.semanticweb.owlapi.reasoner.SimpleConfiguration;
  * java -Xmx1536m -cp dl-runner.jar smallscope.CheckEntailment REASONER PREMISE.ofn CONCLUSION.ofn [TIMEOUT_S]
  * </pre>
  *
- * Prints {@code true} if PREMISE entails CONCLUSION (including when PREMISE is inconsistent) and
- * {@code false} otherwise.
+ * Prints {@code inconsistent} if PREMISE is inconsistent, else {@code true} if PREMISE entails
+ * CONCLUSION and {@code false} otherwise.
  */
 public final class CheckEntailment {
     public static void main(String[] args) throws Exception {
