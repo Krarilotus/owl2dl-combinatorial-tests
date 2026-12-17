@@ -1,0 +1,247 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for cons-1
+% SZS output start Saturation.
+tcf(u100,axiom,
+    (lit_int_1 != d_pos_3)).
+
+tcf(u82,axiom,
+    (dt_int_ge1(d_pos_3))).
+
+tcf(u92,axiom,
+    (~dt_integer(d_oth_3))).
+
+tcf(u128,axiom,
+    (dt_integer(lit_int_0))).
+
+tcf(u94,axiom,
+    (lit_int_0 != d_neg_2)).
+
+tcf(u86,axiom,
+    (dt_string(d_str_3))).
+
+tcf(u127,axiom,
+    (dt_integer(d_pos_4))).
+
+tcf(u80,axiom,
+    (dt_int_ge1(lit_int_1))).
+
+tcf(u121,axiom,
+    ![X0 : obj,X1 : dat] : (~dp_http_www_w3_org_2002_03owlt_description_logic_consistent609_P_1(X0,X1) | ~c_http_oiled_man_example_net_test_p(X0))).
+
+tcf(u72,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | dt_integer(X0))).
+
+tcf(u123,axiom,
+    (c_http_oiled_man_example_net_test_Satisfiable(i_genid3158))).
+
+tcf(u113,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_http_oiled_man_example_net_test_f(X0,X2) | ~p_http_oiled_man_example_net_test_f(X0,X1) | X1 = X2)).
+
+tcf(u74,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | ~dt_int_le0(X0))).
+
+tcf(u115,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_invF1(X1,X0) | p_http_oiled_man_example_net_test_f1(X0,X1))).
+
+tcf(u84,axiom,
+    (dt_string(d_str_1))).
+
+tcf(u125,axiom,
+    (dt_integer(d_pos_2))).
+
+tcf(u137,axiom,
+    (~dt_integer(d_str_2))).
+
+tcf(u76,axiom,
+    (dt_int_le0(lit_int_0))).
+
+tcf(u117,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p_comp(sK1(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u78,axiom,
+    (dt_int_le0(d_neg_2))).
+
+tcf(u119,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p(sK0(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u111,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_f(X0,X1) | p_http_oiled_man_example_net_test_invF(X1,X0))).
+
+tcf(u143,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_f1(X0,X1) | sK1(X0) = X1 | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u105,axiom,
+    (d_str_1 != d_str_2)).
+
+tcf(u144,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p_comp(sK0(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u107,axiom,
+    (d_str_2 != d_str_3)).
+
+tcf(u97,axiom,
+    (d_neg_1 != d_neg_3)).
+
+tcf(u99,axiom,
+    (lit_int_1 != d_pos_2)).
+
+tcf(u139,axiom,
+    ![X0 : obj] : (p_http_oiled_man_example_net_test_invF1(sK1(X0),X0) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u109,axiom,
+    (d_oth_1 != d_oth_3)).
+
+tcf(u141,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p(X0) | ~c_http_oiled_man_example_net_test_p_comp(X0))).
+
+tcf(u101,axiom,
+    (lit_int_1 != d_pos_4)).
+
+tcf(u103,axiom,
+    (d_pos_2 != d_pos_4)).
+
+tcf(u129,axiom,
+    (dt_integer(d_neg_1))).
+
+tcf(u131,axiom,
+    (dt_integer(d_neg_3))).
+
+tcf(u95,axiom,
+    (lit_int_0 != d_neg_3)).
+
+tcf(u89,axiom,
+    (~dt_string(d_oth_2))).
+
+tcf(u133,axiom,
+    (~dt_int_le0(d_pos_2))).
+
+tcf(u135,axiom,
+    (~dt_int_le0(d_pos_4))).
+
+tcf(u91,axiom,
+    (~dt_string(d_oth_3))).
+
+tcf(u81,axiom,
+    (dt_int_ge1(d_pos_2))).
+
+tcf(u83,axiom,
+    (dt_int_ge1(d_pos_4))).
+
+tcf(u120,axiom,
+    ![X0 : obj] : (p_http_oiled_man_example_net_test_f(X0,sK0(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u93,axiom,
+    (lit_int_0 != d_neg_1)).
+
+tcf(u122,axiom,
+    ![X0 : obj] : (dp_http_www_w3_org_2002_03owlt_description_logic_consistent609_P_1(X0,sK2(X0)) | ~c_http_oiled_man_example_net_test_p_comp(X0))).
+
+tcf(u85,axiom,
+    (dt_string(d_str_2))).
+
+tcf(u114,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_f1(X0,X1) | p_http_oiled_man_example_net_test_invF1(X1,X0))).
+
+tcf(u87,axiom,
+    (~dt_string(d_oth_1))).
+
+tcf(u124,axiom,
+    (dt_integer(lit_int_1))).
+
+tcf(u79,axiom,
+    (dt_int_le0(d_neg_3))).
+
+tcf(u126,axiom,
+    (dt_integer(d_pos_3))).
+
+tcf(u73,axiom,
+    ![X0 : dat] : (~dt_int_le0(X0) | dt_integer(X0))).
+
+tcf(u118,axiom,
+    ![X0 : obj] : (p_http_oiled_man_example_net_test_f1(X0,sK1(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u75,axiom,
+    ![X0 : dat] : (~dt_string(X0) | ~dt_integer(X0))).
+
+tcf(u112,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_invF(X1,X0) | p_http_oiled_man_example_net_test_f(X0,X1))).
+
+tcf(u104,axiom,
+    (d_pos_3 != d_pos_4)).
+
+tcf(u77,axiom,
+    (dt_int_le0(d_neg_1))).
+
+tcf(u106,axiom,
+    (d_str_1 != d_str_3)).
+
+tcf(u134,axiom,
+    (~dt_int_le0(d_pos_3))).
+
+tcf(u98,axiom,
+    (d_neg_2 != d_neg_3)).
+
+tcf(u136,axiom,
+    (~dt_integer(d_str_1))).
+
+tcf(u138,axiom,
+    (~dt_integer(d_str_3))).
+
+tcf(u108,axiom,
+    (d_oth_1 != d_oth_2)).
+
+tcf(u110,axiom,
+    (d_oth_2 != d_oth_3)).
+
+tcf(u140,axiom,
+    ![X0 : obj] : (p_http_oiled_man_example_net_test_invF(sK0(X0),X0) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u142,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_f(X0,X1) | sK0(X0) = X1 | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u102,axiom,
+    (d_pos_2 != d_pos_3)).
+
+tcf(u96,axiom,
+    (d_neg_1 != d_neg_2)).
+
+tcf(u130,axiom,
+    (dt_integer(d_neg_2))).
+
+tcf(u88,axiom,
+    (~dt_integer(d_oth_1))).
+
+tcf(u132,axiom,
+    (~dt_int_le0(lit_int_1))).
+
+tcf(u90,axiom,
+    (~dt_integer(d_oth_2))).
+
+tcf(u116,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_http_oiled_man_example_net_test_f1(X0,X2) | ~p_http_oiled_man_example_net_test_f1(X0,X1) | X1 = X2)).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define p_http_oiled_man_example_net_test_s(X0,X1) := $false
+for all groundings,
+    whenever ? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_consistent609_P_1(X0,X1) is true, set c_http_oiled_man_example_net_test_p_comp(X0) to true
+for all groundings,
+    whenever ! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_consistent609_P_1(X0,X1) is true, set c_http_oiled_man_example_net_test_p(X0) to true
+for all groundings,
+    whenever ? [X1 : obj] : (p_http_oiled_man_example_net_test_f(X0,X1) & c_http_oiled_man_example_net_test_p(X1)) & ? [X2 : obj] : (p_http_oiled_man_example_net_test_f1(X0,X2) & c_http_oiled_man_example_net_test_p_comp(X2)) is true, set c_http_oiled_man_example_net_test_Satisfiable(X0) to true
+for all inputs,
+    define p_http_oiled_man_example_net_test_invS(X0,X1) := p_http_oiled_man_example_net_test_s(X1,X0)
+for all groundings,
+    whenever dt_int_le0(X0) | dt_int_ge1(X0) is false, set ~dt_integer(X0) to true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.004 s
+% Peak memory usage: 16 MB
+% Instructions burned: 41 (million)
+% ------------------------------
+% ------------------------------

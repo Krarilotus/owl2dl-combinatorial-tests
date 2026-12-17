@@ -2,16 +2,22 @@ cff-version: 1.2.0
 message: "If you use this test suite, please cite it using the metadata in this file."
 type: dataset
 title: "Combinatorial Conformance Tests for OWL 2 DL with Prover-Checked Answers (owl2dl-combinatorial-tests)"
-version: "1.0.0"
-date-released: "2026-12-11"
-doi: "10.5281/zenodo.25087634"
+version: "1.1.0"
+date-released: "2026-12-17"
+doi: "V110-DOI-AFTER-ZENODO"
 identifiers:
+  - type: doi
+    value: "V110-DOI-AFTER-ZENODO"
+    description: "Archival Zenodo DOI for release v1.1.0"
   - type: doi
     value: "10.5281/zenodo.25087634"
     description: "Archival Zenodo DOI for release v1.0.0"
   - type: doi
     value: "10.5281/zenodo.25087633"
     description: "Zenodo concept DOI resolving to the latest release"
+  - type: doi
+    value: "10.5281/zenodo.25315194"
+    description: "Dataset: the prover run over all 2,761,335 enumerated ontologies"
 license:
   - CC-BY-4.0
   - MIT
@@ -22,7 +28,7 @@ authors:
     given-names: "Johannes"
     affiliation: "Friedrich Schiller University Jena"
     orcid: "https://orcid.org/0009-0004-3579-1399"
-abstract: "Small OWL 2 DL conformance tests whose expected answers depend on no DL reasoner: each scored answer is established by a first-order prover with a finite-model mode (Vampire) through the bundled translator, and all 39,898 printed finite models are re-checked directly against OWL 2 Direct Semantics. The 44,669 scored tests are released in the W3C conformance-test format with proofs, models, and a CLI runner."
+abstract: "Small OWL 2 DL conformance tests whose expected answers depend on no DL reasoner: each scored answer is established by a first-order prover with a finite-model mode (Vampire) through the bundled translator, and all 39,898 printed finite models are re-checked directly against OWL 2 Direct Semantics. The 44,669 scored tests are released in the W3C conformance-test format with proofs, models, and a CLI runner. Version 1.1.0 adds per-test results of seven systems (Konclude at two states) under one protocol and of a second run of the same systems (Konclude also at a third state, commit 8d2f7874) with their adapters, E prover results on the 4,771 refutations, written derivations for 218 tests, and a separate dataset with the prover run over the whole enumeration."
 keywords:
   - "OWL 2 DL"
   - "conformance testing"

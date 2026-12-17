@@ -1,0 +1,214 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for neg-1
+% SZS output start Saturation.
+tcf(u124,axiom,
+    ![X1 : obj] : (~p_r(i_a,X1) | ~p_r(X1,i_a))).
+
+tcf(u100,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_a,X1) | ~p_r(X1,X0) | c_A(X0) | p_r(sK1(X0),X0))).
+
+tcf(u82,axiom,
+    (lit_int_0 != d_neg_3)).
+
+tcf(u103,axiom,
+    ![X0 : obj,X1 : obj] : (sK0(X0) != sK1(X0) | ~p_r(X1,X0) | ~p_r(i_a,X1) | c_A(X0))).
+
+tcf(u92,axiom,
+    (d_str_1 != d_str_2)).
+
+tcf(u94,axiom,
+    (d_str_2 != d_str_3)).
+
+tcf(u86,axiom,
+    (lit_int_1 != d_pos_2)).
+
+tcf(u102,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_a,X1) | ~p_r(X1,X0) | c_A(X0) | p_r(sK0(X0),X0))).
+
+tcf(u80,axiom,
+    (lit_int_0 != d_neg_1)).
+
+tcf(u72,axiom,
+    (dt_string(d_str_2))).
+
+tcf(u74,axiom,
+    (~dt_string(d_oth_1))).
+
+tcf(u84,axiom,
+    (d_neg_1 != d_neg_3)).
+
+tcf(u66,axiom,
+    (dt_int_le0(d_neg_3))).
+
+tcf(u151,axiom,
+    (dt_integer(d_neg_1))).
+
+tcf(u76,axiom,
+    (~dt_string(d_oth_2))).
+
+tcf(u159,axiom,
+    (~dt_integer(d_str_2))).
+
+tcf(u78,axiom,
+    (~dt_string(d_oth_3))).
+
+tcf(u68,axiom,
+    (dt_int_ge1(d_pos_2))).
+
+tcf(u153,axiom,
+    (dt_integer(d_neg_3))).
+
+tcf(u70,axiom,
+    (dt_int_ge1(d_pos_4))).
+
+tcf(u155,axiom,
+    (~dt_int_le0(d_pos_2))).
+
+tcf(u111,axiom,
+    (~c_A(i_urn_w3c_check_witness1))).
+
+tcf(u64,axiom,
+    (dt_int_le0(d_neg_1))).
+
+tcf(u147,axiom,
+    (dt_integer(d_pos_2))).
+
+tcf(u157,axiom,
+    (~dt_int_le0(d_pos_4))).
+
+tcf(u97,axiom,
+    (d_oth_2 != d_oth_3)).
+
+tcf(u149,axiom,
+    (dt_integer(d_pos_4))).
+
+tcf(u59,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | dt_integer(X0))).
+
+tcf(u160,axiom,
+    (~dt_integer(d_str_3))).
+
+tcf(u101,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_a,X1) | ~p_r(X1,X0) | c_A(X0) | p_r(i_a,sK0(X0)))).
+
+tcf(u62,axiom,
+    ![X0 : dat] : (~dt_string(X0) | ~dt_integer(X0))).
+
+tcf(u61,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | ~dt_int_le0(X0))).
+
+tcf(u95,axiom,
+    (d_oth_1 != d_oth_2)).
+
+tcf(u89,axiom,
+    (d_pos_2 != d_pos_3)).
+
+tcf(u154,axiom,
+    (~dt_int_le0(lit_int_1))).
+
+tcf(u91,axiom,
+    (d_pos_3 != d_pos_4)).
+
+tcf(u81,axiom,
+    (lit_int_0 != d_neg_2)).
+
+tcf(u83,axiom,
+    (d_neg_1 != d_neg_2)).
+
+tcf(u93,axiom,
+    (d_str_1 != d_str_3)).
+
+tcf(u99,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_a,X1) | ~p_r(X1,X0) | c_A(X0) | p_r(i_a,sK1(X0)))).
+
+tcf(u85,axiom,
+    (d_neg_2 != d_neg_3)).
+
+tcf(u87,axiom,
+    (lit_int_1 != d_pos_3)).
+
+tcf(u79,axiom,
+    (~dt_integer(d_oth_3))).
+
+tcf(u109,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X2,X1) | ~p_r(X2,X0) | X0 = X1)).
+
+tcf(u73,axiom,
+    (dt_string(d_str_3))).
+
+tcf(u152,axiom,
+    (dt_integer(d_neg_2))).
+
+tcf(u75,axiom,
+    (~dt_integer(d_oth_1))).
+
+tcf(u65,axiom,
+    (dt_int_le0(d_neg_2))).
+
+tcf(u112,axiom,
+    (c_A(i_a))).
+
+tcf(u67,axiom,
+    (dt_int_ge1(lit_int_1))).
+
+tcf(u146,axiom,
+    (dt_integer(lit_int_1))).
+
+tcf(u77,axiom,
+    (~dt_integer(d_oth_2))).
+
+tcf(u156,axiom,
+    (~dt_int_le0(d_pos_3))).
+
+tcf(u69,axiom,
+    (dt_int_ge1(d_pos_3))).
+
+tcf(u158,axiom,
+    (~dt_integer(d_str_1))).
+
+tcf(u148,axiom,
+    (dt_integer(d_pos_3))).
+
+tcf(u71,axiom,
+    (dt_string(d_str_1))).
+
+tcf(u150,axiom,
+    (dt_integer(lit_int_0))).
+
+tcf(u63,axiom,
+    (dt_int_le0(lit_int_0))).
+
+tcf(u110,axiom,
+    (i_a != i_b)).
+
+tcf(u60,axiom,
+    ![X0 : dat] : (~dt_int_le0(X0) | dt_integer(X0))).
+
+tcf(u96,axiom,
+    (d_oth_1 != d_oth_3)).
+
+tcf(u88,axiom,
+    (lit_int_1 != d_pos_4)).
+
+tcf(u90,axiom,
+    (d_pos_2 != d_pos_4)).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define p_s(X0,X1) := $false
+for all groundings,
+    whenever (? [X1 : obj] : (p_r(X1,X0) & p_r(i_a,X1)) & ! [X2 : obj, X3 : obj] : ((p_r(X2,X0) & p_r(i_a,X2) & p_r(X3,X0) & p_r(i_a,X3)) => (X2 = X3))) | (X0 = i_a) is false, set ~c_A(X0) to true
+for all groundings,
+    whenever dt_int_le0(X0) | dt_int_ge1(X0) is false, set ~dt_integer(X0) to true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.004 s
+% Peak memory usage: 14 MB
+% Instructions burned: 41 (million)
+% ------------------------------
+% ------------------------------

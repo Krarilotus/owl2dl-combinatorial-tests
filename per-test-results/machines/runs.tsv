@@ -1,0 +1,35 @@
+run	jobs	machine	reserved	ask_gib
+hermit	2	AMD Ryzen 7 7800X3D + AMD Ryzen 9 5950X	yes	18
+openllet	2	AMD Ryzen 9 5950X	yes	18
+jfact	6	AMD Ryzen 7 7800X3D + AMD Ryzen 9 5950X	yes	18
+nrese	1	AMD Ryzen 7 7800X3D	yes	12
+rustdl	1	AMD Ryzen 7 7800X3D	yes	10
+km	14	AMD Ryzen 7 7800X3D + AMD Ryzen 9 5950X	yes	20
+konclude-0.7.0	1	AMD Ryzen 9 5950X	yes	18
+konclude-0.7.0/repeat	1	AMD Ryzen 9 5950X	yes	18
+konclude-0.7.0/raw-run	1	AMD Ryzen 9 5950X	yes	18
+konclude-189a00b1	1	AMD Ryzen 9 5950X	yes	18
+konclude-189a00b1/repeat	1	AMD Ryzen 9 5950X	yes	18
+konclude-189a00b1/raw-run	1	AMD Ryzen 9 5950X	yes	18
+hermit/repeats	1	AMD Ryzen 9 5950X	yes	18
+jfact/repeats	1	AMD Ryzen 9 5950X	yes	18
+openllet/repeats	1	AMD Ryzen 7 7800X3D	yes	18
+km/repeats	1	AMD Ryzen 7 7800X3D	yes	22
+km/limits/none-run1+none-run2	1	AMD Ryzen 9 5950X	yes	24
+km/limits/8gib	1	AMD Ryzen 9 5950X	yes	12
+km/limits/2gib	1	AMD Ryzen 9 5950X	yes	6
+nrese/repeats/r1	1	AMD Ryzen 9 5950X	yes	12
+rustdl/repeats/r1	1	AMD Ryzen 9 5950X	no	10
+rustdl/repeats/r2	1	AMD Ryzen 7 7800X3D	yes	10
+openllet/fresh-jvm-60s	1	AMD Ryzen 9 5950X	no	18
+jfact/relaxed-120s-4gib	1	AMD Ryzen 7 7800X3D	no	20
+jfact/per-ontology-run	1	not recorded	no	7
+openllet/earlier/java-mode-20s-r0	1	not recorded	no	6
+openllet/earlier/java-mode-20s-r1+r2	1	AMD Ryzen 9 5950X	no	12
+openllet/earlier/java-mode-120s-6gib-2w	1	AMD Ryzen 9 5950X	no	16
+openllet/earlier/java-mode-120s-4gib-4w	1	AMD Ryzen 9 5950X	no	20
+jfact/earlier/java-mode-20s-r1	1	AMD Ryzen 7 7800X3D	no	18
+jfact/earlier/java-mode-20s-r2	1	AMD Ryzen 7 7800X3D	no	18
+nrese/survey-1.5.0	1	not recorded	no	4
+nrese/observations	1	AMD Ryzen 7 7800X3D	yes	12
+hermit/observations	1	AMD Ryzen 7 7800X3D	yes	18

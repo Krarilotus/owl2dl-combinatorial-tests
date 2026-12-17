@@ -1,0 +1,123 @@
+key	test_type	problem	evaluator	reason
+Bnode2somevaluesfrom	ConsistencyTest	cons-1	confirmed	ok
+Chain2trans	ConsistencyTest	cons-1	confirmed	ok
+DisjointClasses-2D001	ConsistencyTest	cons-1	confirmed	ok
+DisjointClasses-2D003	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+FS2RDF-2Ddifferent-2Dindividuals-2D2-2Dar	ConsistencyTest	cons-1	confirmed	ok
+FS2RDF-2Ddifferent-2Dindividuals-2D3-2Dar	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DDisjointObjectProperties-2D001	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DDisjointObjectProperties-2D002	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DDisjointUnion-2D001	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DObjectPropertyChain-2D001	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D003	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D004	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D004	NegativeEntailmentTest	neg-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DObjectQCR-2D001	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DObjectQCR-2D002	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+New-2DFeature-2DReflexiveProperty-2D001	ConsistencyTest	cons-1	confirmed	ok
+New-2DFeature-2DSelfRestriction-2D001	ConsistencyTest	cons-1	confirmed	ok
+New-2DFeature-2DSelfRestriction-2D002	ConsistencyTest	cons-1	confirmed	ok
+Owl2-2Drl-2Danonymous-2Dindividual	ConsistencyTest	cons-1	confirmed	ok
+Owl2-2Drl-2Dinvalid-2Dleftside-2Dallvaluesfrom	ConsistencyTest	cons-1	confirmed	ok
+Owl2-2Drl-2Dinvalid-2Dleftside-2Dmaxcard	ConsistencyTest	cons-1	confirmed	ok
+Owl2-2Drl-2Dinvalid-2Dmincard	ConsistencyTest	cons-1	confirmed	ok
+Owl2-2Drl-2Dinvalid-2Doneof	ConsistencyTest	cons-1	confirmed	ok
+Owl2-2Drl-2Dinvalid-2Drightside-2Dsomevaluesfrom	ConsistencyTest	cons-1	confirmed	ok
+Owl2-2Drl-2Dinvalid-2Drightside-2Dunionof	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+Owl2-2Drl-2Dinvalid-2Dunionof	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+Owl2-2Drl-2Drules-2Dfp-2DdifferentFrom	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+Owl2-2Drl-2Drules-2Difp-2DdifferentFrom	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+Owl2-2Drl-2Dvalid-2Doneof	ConsistencyTest	cons-1	confirmed	ok
+Owl2-2Drl-2Dvalid-2Drightside-2Dallvaluesfrom	ConsistencyTest	cons-1	confirmed	ok
+Plus-2Dand-2Dminus-2D0-2Dintegers	ConsistencyTest	cons-1	confirmed	ok
+Somevaluesfrom2bnode	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI4.5-2D001	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI4.6-2D004	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI4.6-2D004	NegativeEntailmentTest	neg-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI5.2-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI5.2-2D002	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI5.2-2D003	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI5.2-2D004	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI5.2-2D005	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI5.2-2D006	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI5.24-2D003	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI5.24-2D004	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI5.26-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI5.26-2D002	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI5.26-2D003	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI5.26-2D004	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI5.26-2D005	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DI5.3-2D006	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DI5.3-2D010	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DOntology-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DThing-2D004	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DTransitiveProperty-2D002	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DallValuesFrom-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DallValuesFrom-2D002	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2Dcardinality-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2Dcardinality-2D002	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2Dcardinality-2D003	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2Dcardinality-2D004	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D005	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D006	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D009	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D016	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D018	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D024	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D025	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D028	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D031	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D034	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	NegativeEntailmentTest	neg-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D501	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D503	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D605	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D606	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D609	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D616	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D624	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D625	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D628	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D631	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D634	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D901	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D902	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D902	NegativeEntailmentTest	neg-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D905	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D908	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DdifferentFrom-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DdisjointWith-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DdisjointWith-2D003	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DdisjointWith-2D004	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DdisjointWith-2D005	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DdisjointWith-2D006	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DdisjointWith-2D007	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DdisjointWith-2D008	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DdisjointWith-2D009	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DequivalentClass-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentClass-2D002	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentClass-2D003	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentClass-2D004	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentClass-2D005	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentClass-2D005	NegativeEntailmentTest	neg-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentClass-2D005	NegativeEntailmentTest	neg-2	confirmed	ok
+TestCase-3AWebOnt-2DequivalentClass-2D009	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DequivalentProperty-2D001	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentProperty-2D002	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentProperty-2D003	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DequivalentProperty-2D004	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2Dmiscellaneous-2D102	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2Dmiscellaneous-2D103	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DoneOf-2D001	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DsomeValuesFrom-2D003	ConsistencyTest	cons-1	confirmed	ok
+TestCase-3AWebOnt-2DunionOf-2D003	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary
+TestCase-3AWebOnt-2DunionOf-2D004	ConsistencyTest	cons-1	unchecked	names outside the suite's vocabulary

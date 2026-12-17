@@ -1,0 +1,21 @@
+$ /work/unpacked/Konclude-v0.7.0-1138-Linux-x64-GCC-Static-Qt5.12.10/Binaries/Konclude owllinkfile -w 1 -i /work/c/ce-w1175-Top_sub_A-request.xml -o /out/seven-release/owllink/ce-w1175-Top_sub_A-a1-response.xml
+{info} 01:37:55:488 >> Starting Konclude ... 
+{info} 01:37:55:488 >> Konclude - Uni Ulm Parallel Reasoner
+{info} 01:37:55:488 >> Reasoner for the SROIQV(D) Description Logic, 64-bit, Version v0.7.0-1138 - 500e11d9 (Jun 19 2021)
+
+{info} 01:37:55:490 >> Processing OWLlink request from file '/work/c/ce-w1175-Top_sub_A-request.xml'.
+{info} 01:37:55:490 >> Initializing reasoner. Creating calculation context.
+{info} 01:37:55:492 >> Reasoner initialized with 1 processing unit(s).
+{info} 01:37:55:495 >> Preprocessing ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A'.
+{info} 01:37:55:496 >> Preprocessing ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A'.
+{info} 01:37:55:500 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A'.
+{info} 01:37:55:500 >> Precomputing ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A', expressiveness 'SOIQ(D)'.
+{info} 01:37:55:501 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A'.
+{info} 01:37:55:502 >> Precomputing ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A', expressiveness 'SOIQ(D)'.
+{info} 01:37:55:504 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A'.
+{info} 01:37:55:504 >> Query 'UnnamedConsistencyQuery' processed in '0' ms.
+{info} 01:37:55:504 >> Preprocessing ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A'.
+{info} 01:37:55:507 >> Finished precomputing in 5 ms for ontology 'http://konclude.test/kb/ce-w1175-Top_sub_A'.
+{info} 01:37:55:507 >> Processing Query 'http://konclude.test/kb/ce-w1175-Top_sub_A KB-Query'.
+timeout: the monitored command dumped core
+rc=139

@@ -1,0 +1,351 @@
+key	test_type	reach	reason	problems	sources	names
+Bnode2somevaluesfrom	ConsistencyTest	in		1	premise=owlapi;anon=premise	renamed
+Bnode2somevaluesfrom	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=premise	renamed
+Chain2trans	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Chain2trans	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	renamed
+Consistent-2Dbut-2Dall-2Dunsat	ConsistencyTest	out	axiom AnnotationAssertion			
+Consistent-2Dbut-2Dall-2Dunsat	PositiveEntailmentTest	out	axiom AnnotationAssertion			
+Consistent-2Ddataproperty-2Ddisjointness	ConsistencyTest	out	literal outside integers 0 and 1			
+Consistent-2DdateTime	ConsistencyTest	out	datatype xsd:dateTime			
+Consistent-2Dinteger-2Dfiller	ConsistencyTest	out	literal outside integers 0 and 1			
+Contradicting-2Ddatatype-2Drestrictions	InconsistencyTest	out	literal outside integers 0 and 1			
+Contradicting-2DdateTime-2Drestrictions	InconsistencyTest	out	datatype xsd:dateTime			
+Datacomplement-2Dplus-2Drestrictions	InconsistencyTest	out	literal outside integers 0 and 1			
+Datatype-2DDataComplementOf-2D001	ConsistencyTest	out	datatype xsd:positiveInteger			
+Datatype-2DFloat-2DDiscrete-2D001	InconsistencyTest	out	datatype xsd:float			
+Datatype-2Drestriction-2Dmin-2Dmax-2Dinconsistency	InconsistencyTest	out	facet outside min/maxInclusive 0/1 on xsd:integer			
+Datatype-2Drestrictions-2Ddifferent-2Dtypes	ConsistencyTest	out	literal outside integers 0 and 1			
+Different-2Dtypes-2Dplus-2Dcomplement	InconsistencyTest	out	literal outside integers 0 and 1			
+DisjointClasses-2D001	ConsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+DisjointClasses-2D001	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+DisjointClasses-2D002	InconsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+DisjointClasses-2D003	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+DisjointClasses-2D003	PositiveEntailmentTest	in		2	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+FS2RDF-2Ddifferent-2Dindividuals-2D2-2Dar	ConsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+FS2RDF-2Ddifferent-2Dindividuals-2D3-2Dar	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+FS2RDF-2Dno-2Dbuiltin-2Dprefixes-2Dar	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+FS2RDF-2Dsame-2Dindividual-2D2-2Dar	ConsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+Functionality-2Dclash	InconsistencyTest	out	literal outside integers 0 and 1			
+Inconsistent-2Dbyte-2Dfiller	InconsistencyTest	out	datatype xsd:byte			
+Inconsistent-2Ddisjoint-2Ddataproperties	InconsistencyTest	out	literal outside integers 0 and 1			
+Inconsistent-2Dinteger-2Dfiller	InconsistencyTest	out	literal outside integers 0 and 1			
+Inconsistent_datatypes	InconsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+Minus-2Dinf-2Dnot-2Dowlreal	InconsistencyTest	out	datatype owl:real			
+New-2DFeature-2DAnnotationAnnotations-2D001	ConsistencyTest	out	axiom Annotation			
+New-2DFeature-2DAsymmetricProperty-2D001	InconsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DAxiomAnnotations-2D001	ConsistencyTest	out	class expression Annotation			
+New-2DFeature-2DBottomDataProperty-2D001	InconsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DBottomObjectProperty-2D001	InconsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DDataQCR-2D001	ConsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DDataQCR-2D001	PositiveEntailmentTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DDisjointDataProperties-2D001	InconsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DDisjointDataProperties-2D002	ConsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DDisjointDataProperties-2D002	PositiveEntailmentTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DDisjointObjectProperties-2D001	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointObjectProperties-2D001	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointObjectProperties-2D002	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointObjectProperties-2D002	PositiveEntailmentTest	in		3	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointUnion-2D001	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointUnion-2D001	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DIrreflexiveProperty-2D001	InconsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DKeys-2D001	ConsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D001	PositiveEntailmentTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D002	InconsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D003	ConsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D003	PositiveEntailmentTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D004	ConsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D004	NegativeEntailmentTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D005	ConsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D006	InconsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D007	ConsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DKeys-2D007	NegativeEntailmentTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DNegativeDataPropertyAssertion-2D001	InconsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DNegativeObjectPropertyAssertion-2D001	InconsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DObjectPropertyChain-2D001	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectPropertyChain-2D001	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D003	PositiveEntailmentTest	out	conclusion form AnnotationAssertion			
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D004	NegativeEntailmentTest	in		1	premise=owlapi;nonconclusion=owlapi;anon=none	full-iri
+New-2DFeature-2DObjectQCR-2D001	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectQCR-2D001	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectQCR-2D002	ConsistencyTest	in		1	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectQCR-2D002	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DRational-2D001	ConsistencyTest	out	datatype owl:rational			
+New-2DFeature-2DRational-2D002	InconsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DRational-2D003	ConsistencyTest	out	literal outside integers 0 and 1			
+New-2DFeature-2DReflexiveProperty-2D001	ConsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DReflexiveProperty-2D001	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+New-2DFeature-2DSelfRestriction-2D001	ConsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DSelfRestriction-2D001	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+New-2DFeature-2DSelfRestriction-2D002	ConsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DSelfRestriction-2D002	PositiveEntailmentTest	in		1	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+New-2DFeature-2DTopObjectProperty-2D001	InconsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+One_equals_two	InconsistencyTest	out	axiom AnnotationAssertion			
+Owl2-2Drl-2Danonymous-2Dindividual	ConsistencyTest	in		1	premise=owlapi;anon=premise	renamed
+Owl2-2Drl-2Dinvalid-2Dleftside-2Dallvaluesfrom	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Dleftside-2Dmaxcard	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Dmincard	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Doneof	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Dowlreal	ConsistencyTest	out	datatype owl:real			
+Owl2-2Drl-2Dinvalid-2Drightside-2Dsomevaluesfrom	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Drightside-2Dunionof	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+Owl2-2Drl-2Dinvalid-2Dunionof	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+Owl2-2Drl-2Drules-2Dfp-2DdifferentFrom	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+Owl2-2Drl-2Drules-2Dfp-2DdifferentFrom	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+Owl2-2Drl-2Drules-2Difp-2DdifferentFrom	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+Owl2-2Drl-2Drules-2Difp-2DdifferentFrom	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+Owl2-2Drl-2Dvalid-2Doneof	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dvalid-2Drightside-2Dallvaluesfrom	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Owlreal-2Dplus-2DoneOf	ConsistencyTest	out	datatype owl:real			
+Plus-2Dand-2Dminus-2D0-2Dintegers	ConsistencyTest	in		1	premise=w3c-fs;anon=none	renamed
+Plus-2Dminus-2D0-2Dplus-2Ddisjointness	InconsistencyTest	out	literal outside integers 0 and 1			
+Qualified-2Dcardinality-2Dboolean	ConsistencyTest	out	datatype xsd:boolean			
+Qualified-2Dcardinality-2Dboolean	PositiveEntailmentTest	out	datatype xsd:boolean			
+Somevaluesfrom2bnode	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+Somevaluesfrom2bnode	PositiveEntailmentTest	out	anonymous individual in conclusion			
+String-2Dinteger-2Dclash	InconsistencyTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2DAnnotationProperty-2D002	ConsistencyTest	out	axiom AnnotationAssertion			
+TestCase-3AWebOnt-2DAnnotationProperty-2D002	PositiveEntailmentTest	out	conclusion form AnnotationAssertion			
+TestCase-3AWebOnt-2DAnnotationProperty-2D003	ConsistencyTest	out	axiom AnnotationAssertion			
+TestCase-3AWebOnt-2DAnnotationProperty-2D004	ConsistencyTest	out	axiom AnnotationPropertyRange			
+TestCase-3AWebOnt-2DI4.5-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI4.5-2D001	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI4.5-2D002	InconsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI4.6-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI4.6-2D004	NegativeEntailmentTest	in		1	premise=owlapi;nonconclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI4.6-2D005-2DDirect	ConsistencyTest	out	axiom AnnotationAssertion			
+TestCase-3AWebOnt-2DI4.6-2D005-2DDirect	PositiveEntailmentTest	out	conclusion form AnnotationAssertion			
+TestCase-3AWebOnt-2DI5.2-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.2-2D002	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.2-2D002	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.2-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D004	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D005	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D006	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D006	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.21-2D002	ConsistencyTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2DI5.21-2D002	PositiveEntailmentTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2DI5.24-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.24-2D003	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.24-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.24-2D004	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.26-2D001	ConsistencyTest	in		1	premise=owlapi;anon=premise	renamed
+TestCase-3AWebOnt-2DI5.26-2D002	ConsistencyTest	in		1	premise=owlapi;anon=premise	renamed
+TestCase-3AWebOnt-2DI5.26-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.26-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.26-2D005	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.26-2D009	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.26-2D009	PositiveEntailmentTest	out	conclusion has no logical axiom			
+TestCase-3AWebOnt-2DI5.26-2D010	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.26-2D010	PositiveEntailmentTest	out	conclusion form AnnotationAssertion			
+TestCase-3AWebOnt-2DI5.3-2D006	ConsistencyTest	in		1	premise=owlapi;anon=premise	renamed
+TestCase-3AWebOnt-2DI5.3-2D008	ConsistencyTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2DI5.3-2D010	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2DI5.3-2D011	ConsistencyTest	out	axiom AnnotationAssertion			
+TestCase-3AWebOnt-2DI5.5-2D005	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.5-2D005	PositiveEntailmentTest	out	conclusion has no logical axiom			
+TestCase-3AWebOnt-2DI5.8-2D006	ConsistencyTest	out	datatype xsd:byte			
+TestCase-3AWebOnt-2DI5.8-2D006	PositiveEntailmentTest	out	conclusion form DataPropertyRange			
+TestCase-3AWebOnt-2DI5.8-2D007	ConsistencyTest	out	datatype xsd:short			
+TestCase-3AWebOnt-2DI5.8-2D007	NegativeEntailmentTest	out	conclusion form DataPropertyRange			
+TestCase-3AWebOnt-2DI5.8-2D008	ConsistencyTest	out	datatype xsd:short			
+TestCase-3AWebOnt-2DI5.8-2D008	PositiveEntailmentTest	out	conclusion form DataPropertyRange			
+TestCase-3AWebOnt-2DI5.8-2D009	ConsistencyTest	out	datatype xsd:nonNegativeInteger			
+TestCase-3AWebOnt-2DI5.8-2D009	PositiveEntailmentTest	out	conclusion form DataPropertyRange			
+TestCase-3AWebOnt-2DI5.8-2D010	ConsistencyTest	out	datatype xsd:nonNegativeInteger			
+TestCase-3AWebOnt-2DI5.8-2D010	PositiveEntailmentTest	out	datatype xsd:nonNegativeInteger			
+TestCase-3AWebOnt-2DI5.8-2D011	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.8-2D011	PositiveEntailmentTest	out	conclusion has no logical axiom			
+TestCase-3AWebOnt-2DNothing-2D001	InconsistencyTest	in		1	premise=owlapi;anon=premise	renamed
+TestCase-3AWebOnt-2DOntology-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DOntology-2D001	PositiveEntailmentTest	in		4	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DRestriction-2D001	InconsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DRestriction-2D002	InconsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DRestriction-2D003	ConsistencyTest	out	datatype xsd:byte			
+TestCase-3AWebOnt-2DRestriction-2D004	ConsistencyTest	out	datatype xsd:byte			
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	PositiveEntailmentTest	in		6	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DThing-2D003	InconsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DThing-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DTransitiveProperty-2D002	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DTransitiveProperty-2D002	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DallValuesFrom-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DallValuesFrom-2D001	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DallValuesFrom-2D002	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DallValuesFrom-2D002	NegativeEntailmentTest	out	anonymous individual in conclusion			
+TestCase-3AWebOnt-2DbackwardCompatibleWith-2D002	ConsistencyTest	out	axiom AnnotationAssertion			
+TestCase-3AWebOnt-2Dcardinality-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D001	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D002	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D002	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D003	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D004	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D001	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D002	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D003	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D005	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D006	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D007	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D008	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D009	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D010	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D011	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D012	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D013	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D014	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D015	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D016	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D017	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D018	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D019	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D020	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D021	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D022	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D023	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D024	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D025	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D026	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D027	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D028	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D029	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D030	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D031	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D032	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D033	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D034	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D035	InconsistencyTest	out	axiom Annotation			
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D040	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D101	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D102	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D103	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D104	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D105	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D106	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D107	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D108	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D109	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D110	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D111	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	PositiveEntailmentTest	in		9	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	PositiveEntailmentTest	in		9	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	PositiveEntailmentTest	in		4	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	PositiveEntailmentTest	in		45	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	NegativeEntailmentTest	in		2	premise=owlapi;nonconclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D501	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D502	InconsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D503	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D504	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D601	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D602	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D603	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D604	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D605	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D606	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D608	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D609	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D610	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D611	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D612	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D613	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D614	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D615	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D616	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D617	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D623	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D624	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D625	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D626	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D627	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D628	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D629	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D630	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D631	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D633	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D634	ConsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D641	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D642	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D643	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D644	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D646	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D650	InconsistencyTest	in		1	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	PositiveEntailmentTest	in		9	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	PositiveEntailmentTest	in		9	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	PositiveEntailmentTest	in		4	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D901	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D901	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D902	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D902	NegativeEntailmentTest	in		1	premise=owlapi;nonconclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D905	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D908	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdifferentFrom-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DdifferentFrom-2D001	PositiveEntailmentTest	in		1	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DdisjointWith-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DdisjointWith-2D001	PositiveEntailmentTest	in		3	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DdisjointWith-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D005	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D006	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D007	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D008	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D009	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DequivalentClass-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D001	PositiveEntailmentTest	in		4	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D002	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D002	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D003	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D004	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D005	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D005	NegativeEntailmentTest	in		2	premise=owlapi;nonconclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D006	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D006	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D008-2DDirect	ConsistencyTest	out	axiom AnnotationAssertion			
+TestCase-3AWebOnt-2DequivalentClass-2D008-2DDirect	PositiveEntailmentTest	out	conclusion form AnnotationAssertion			
+TestCase-3AWebOnt-2DequivalentClass-2D009	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DequivalentProperty-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D001	PositiveEntailmentTest	in		3	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D002	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D002	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D003	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D004	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dimports-2D011	ConsistencyTest	out	premise unconverted (imports)			
+TestCase-3AWebOnt-2Dimports-2D011	PositiveEntailmentTest	out	premise unconverted (imports)			
+TestCase-3AWebOnt-2DmaxCardinality-2D001	InconsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Dmiscellaneous-2D001	ConsistencyTest	out	premise unconverted (imports)			
+TestCase-3AWebOnt-2Dmiscellaneous-2D002	ConsistencyTest	out	premise unconverted (imports)			
+TestCase-3AWebOnt-2Dmiscellaneous-2D102	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dmiscellaneous-2D103	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dmiscellaneous-2D202	ConsistencyTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2Dmiscellaneous-2D203	InconsistencyTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2Dmiscellaneous-2D204	InconsistencyTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2Dmiscellaneous-2D302-2DDirect	ConsistencyTest	out	axiom AnnotationAssertion			
+TestCase-3AWebOnt-2Dmiscellaneous-2D302-2DDirect	PositiveEntailmentTest	out	conclusion form AnnotationAssertion			
+TestCase-3AWebOnt-2Dmiscellaneous-2D303	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DoneOf-2D001	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DoneOf-2D004	ConsistencyTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2DoneOf-2D004	PositiveEntailmentTest	out	literal outside integers 0 and 1			
+TestCase-3AWebOnt-2DsameAs-2D001	ConsistencyTest	out	axiom AnnotationAssertion			
+TestCase-3AWebOnt-2DsameAs-2D001	PositiveEntailmentTest	out	conclusion form AnnotationAssertion			
+TestCase-3AWebOnt-2DsomeValuesFrom-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DsomeValuesFrom-2D003	PositiveEntailmentTest	out	anonymous individual in conclusion			
+TestCase-3AWebOnt-2DunionOf-2D003	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DunionOf-2D003	PositiveEntailmentTest	in		2	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DunionOf-2D004	ConsistencyTest	in		1	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DunionOf-2D004	PositiveEntailmentTest	in		4	premise=owlapi;conclusion=owlapi;anon=none	full-iri

@@ -1,0 +1,378 @@
+key	problem	verdict	evidence	prover_rc	prover_szs	prover_secs	prover_maxrss_kb	prover_stopped	fmb_rc	fmb_szs	fmb_secs	fmb_maxrss_kb	fmb_stopped	fmb2_rc	fmb2_szs	fmb2_secs	fmb2_maxrss_kb	fmb2_stopped
+Bnode2somevaluesfrom	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Bnode2somevaluesfrom	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+Bnode2somevaluesfrom	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+Chain2trans	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+Chain2trans	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+DisjointClasses-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+DisjointClasses-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+DisjointClasses-2D002	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+DisjointClasses-2D003	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+DisjointClasses-2D003	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+DisjointClasses-2D003	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+FS2RDF-2Ddifferent-2Dindividuals-2D2-2Dar	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+FS2RDF-2Ddifferent-2Dindividuals-2D3-2Dar	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+FS2RDF-2Dno-2Dbuiltin-2Dprefixes-2Dar	cons-1	no-answer		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+FS2RDF-2Dsame-2Dindividual-2D2-2Dar	cons-1	no-answer		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Inconsistent_datatypes	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DAsymmetricProperty-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DBottomDataProperty-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DBottomObjectProperty-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DDisjointObjectProperties-2D001	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+New-2DFeature-2DDisjointObjectProperties-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DDisjointObjectProperties-2D002	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+New-2DFeature-2DDisjointObjectProperties-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DDisjointObjectProperties-2D002	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DDisjointObjectProperties-2D002	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DDisjointUnion-2D001	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+New-2DFeature-2DDisjointUnion-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DIrreflexiveProperty-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DNegativeObjectPropertyAssertion-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DObjectPropertyChain-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+New-2DFeature-2DObjectPropertyChain-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D003	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D004	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D004	neg-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+New-2DFeature-2DObjectQCR-2D001	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+New-2DFeature-2DObjectQCR-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DObjectQCR-2D002	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+New-2DFeature-2DObjectQCR-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DReflexiveProperty-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+New-2DFeature-2DReflexiveProperty-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DSelfRestriction-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+New-2DFeature-2DSelfRestriction-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DSelfRestriction-2D002	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+New-2DFeature-2DSelfRestriction-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+New-2DFeature-2DTopObjectProperty-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+Owl2-2Drl-2Danonymous-2Dindividual	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Dinvalid-2Dleftside-2Dallvaluesfrom	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Dinvalid-2Dleftside-2Dmaxcard	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Dinvalid-2Dmincard	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Dinvalid-2Doneof	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Dinvalid-2Drightside-2Dsomevaluesfrom	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Dinvalid-2Drightside-2Dunionof	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Dinvalid-2Dunionof	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Drules-2Dfp-2DdifferentFrom	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+Owl2-2Drl-2Drules-2Dfp-2DdifferentFrom	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+Owl2-2Drl-2Drules-2Difp-2DdifferentFrom	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+Owl2-2Drl-2Drules-2Difp-2DdifferentFrom	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+Owl2-2Drl-2Dvalid-2Doneof	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Owl2-2Drl-2Dvalid-2Drightside-2Dallvaluesfrom	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+Plus-2Dand-2Dminus-2D0-2Dintegers	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+Somevaluesfrom2bnode	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI4.5-2D001	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI4.5-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI4.5-2D002	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI4.6-2D004	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI4.6-2D004	neg-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.2-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.2-2D002	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.2-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.2-2D002	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.2-2D003	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.2-2D004	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.2-2D004	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.2-2D004	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.2-2D005	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.2-2D006	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.2-2D006	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.2-2D006	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.24-2D003	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.24-2D003	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.24-2D004	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.24-2D004	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DI5.26-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.26-2D002	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.26-2D003	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.26-2D004	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.26-2D005	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.26-2D009	cons-1	no-answer		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.26-2D010	cons-1	no-answer		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.3-2D006	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.3-2D010	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.5-2D005	cons-1	no-answer		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DI5.8-2D011	cons-1	no-answer		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DNothing-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DOntology-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DOntology-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DOntology-2D001	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DOntology-2D001	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DOntology-2D001	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DRestriction-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DRestriction-2D002	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	pos-5	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	pos-6	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DThing-2D003	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DThing-2D004	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2DTransitiveProperty-2D002	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2DTransitiveProperty-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DTransitiveProperty-2D002	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DallValuesFrom-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2DallValuesFrom-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DallValuesFrom-2D001	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2DallValuesFrom-2D002	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2Dcardinality-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2Dcardinality-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Dcardinality-2D001	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Dcardinality-2D002	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2Dcardinality-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Dcardinality-2D003	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2Dcardinality-2D003	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Dcardinality-2D003	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Dcardinality-2D004	cons-1	consistent	model2	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900	
+TestCase-3AWebOnt-2Dcardinality-2D004	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D002	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D003	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D005	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D006	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D007	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D008	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		0	Unsatisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D009	cons-1	consistent	model	0	Satisfiable	0.05	14900		0	Satisfiable	0.05	14900						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D010	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	14900		-9		0.05	14900	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D011	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15028		0	Unsatisfiable	0.05	15028						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D012	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15028		0	Unsatisfiable	0.05	15028						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D013	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15028		0	Unsatisfiable	0.05	15028						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D014	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15028		-9		0.05	15028	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D015	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15028		0	Unsatisfiable	0.05	15028						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D016	cons-1	consistent	model	0	Satisfiable	0.05	15028		0	Satisfiable	0.05	15028						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D017	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15028		0	Unsatisfiable	0.05	15028						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D018	cons-1	consistent	model	0	Satisfiable	0.05	15028		0	Satisfiable	1.9	15028						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D019	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15028		0	Unsatisfiable	0.05	15028						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D020	cons-1	no-answer		0	Satisfiable	0.45	15028		-9	Satisfiable	310.02	15028	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D021	cons-1	no-answer		0	Satisfiable	11.48	20456		-9	Satisfiable	310.02	15156	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D022	incons-1	inconsistent	proof	0	Unsatisfiable	0.75	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D023	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D024	cons-1	consistent	model	-9		0.05	15796	stopped	0	Satisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D025	cons-1	consistent	model	-9		0.05	15796	stopped	0	Satisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D026	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		-9		0.05	15796	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D027	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		-9		0.05	15796	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D028	cons-1	consistent	model	-9		0.05	16104	stopped	0	Satisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D029	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		-9		0.05	15796	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D030	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		-9		0.05	15796	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D031	cons-1	consistent	model	-9		0.05	16104	stopped	0	Satisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D032	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		-9		0.05	15796	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D033	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D034	cons-1	consistent	model2	0	Satisfiable	0.05	15796		0	Satisfiable	0.05	15796		0	Satisfiable	0.05	15796	
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D040	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D101	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D102	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D103	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D104	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D105	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D106	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D107	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15796		0	Unsatisfiable	0.05	15796						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D108	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D109	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D110	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D111	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	cons-1	consistent	model	0	Satisfiable	0.05	15832		0	Satisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-5	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-6	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-7	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-8	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	pos-9	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	cons-1	consistent	model	0	Satisfiable	0.05	15832		0	Satisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-5	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-6	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-7	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-8	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	pos-9	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	cons-1	consistent	model2	0	Satisfiable	0.05	15832		0	Satisfiable	0.05	15832		0	Satisfiable	0.05	15832	
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	cons-1	consistent	model	0	Satisfiable	0.05	15840		0	Satisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15832		0	Unsatisfiable	0.05	15832						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	15876		0	Unsatisfiable	0.05	15876						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	15876		0	Unsatisfiable	0.05	15876						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	15876		0	Unsatisfiable	0.05	15876						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-5	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-6	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-7	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-8	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-9	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-10	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-11	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-12	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-13	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-14	inconsistent	proof	0	Unsatisfiable	0.05	16076		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-15	inconsistent	proof	0	Unsatisfiable	0.05	16484		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-16	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-17	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-18	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-19	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-20	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-21	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-22	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-23	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-24	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-25	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-26	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-27	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-28	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-29	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-30	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-31	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-32	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-33	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-34	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-35	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-36	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-37	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-38	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-39	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-40	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-41	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-42	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-43	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-44	inconsistent	proof	0	Unsatisfiable	0.05	16004		-9		0.05	16004	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	pos-45	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	cons-1	consistent	model	0	Satisfiable	0.05	16004		0	Satisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	neg-1	consistent	model	0	Satisfiable	0.05	16184		0	Satisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	neg-2	inconsistent	proof	0	Unsatisfiable	0.05	16004		0	Unsatisfiable	0.05	16004						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D501	cons-1	consistent	model	0	Satisfiable	0.05	16388		0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D502	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D503	cons-1	consistent	model	0	Satisfiable	0.05	16388		0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D504	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D601	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D602	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D603	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D604	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D605	cons-1	consistent	model	0	Satisfiable	0.05	16388		0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D606	cons-1	consistent	model	0	Satisfiable	0.05	16388		0	Satisfiable	0.5	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D608	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D609	cons-1	consistent	model	0	Satisfiable	0.05	16388		0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D610	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		-9		0.05	16388	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D611	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D612	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D613	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D614	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		-9		0.05	16388	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D615	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D616	cons-1	consistent	model	0	Satisfiable	0.05	16388		0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D617	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D623	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		-9		0.05	16388	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D624	cons-1	consistent	model	-9		0.05	19048	stopped	0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D625	cons-1	consistent	model	-9		0.05	19944	stopped	0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D626	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		-9		0.05	16388	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D627	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		-9		0.05	16388	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D628	cons-1	consistent	model	-9		0.05	16388	stopped	0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D629	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		-9		0.05	16388	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D630	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		-9		0.05	16388	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D631	cons-1	consistent	model	-9		0.05	16388	stopped	0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		-9		0.05	16388	stopped					
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D633	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D634	cons-1	consistent	model	0	Satisfiable	0.05	16388		0	Satisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D641	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D642	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D643	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D644	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D646	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D650	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	cons-1	consistent	model	0	Satisfiable	0.05	16388		0	Satisfiable	0.3	34152						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	16388		0	Unsatisfiable	0.05	16388						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	16492		0	Unsatisfiable	0.05	16492						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	16492		0	Unsatisfiable	0.05	16492						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	16492		0	Unsatisfiable	0.05	16492						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-5	inconsistent	proof	0	Unsatisfiable	0.05	16492		0	Unsatisfiable	0.05	16492						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-6	inconsistent	proof	0	Unsatisfiable	0.05	16492		0	Unsatisfiable	0.05	16492						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-7	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-8	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	pos-9	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-5	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-6	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-7	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-8	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	pos-9	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D901	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D901	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D902	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D902	neg-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D905	cons-1	consistent	model	-9		0.1	18156	stopped	0	Satisfiable	0.1	18156						
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D908	cons-1	consistent	model	-9		0.05	18156	stopped	0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DdifferentFrom-2D001	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DdifferentFrom-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DdisjointWith-2D001	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DdisjointWith-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DdisjointWith-2D001	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DdisjointWith-2D001	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DdisjointWith-2D003	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DdisjointWith-2D004	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DdisjointWith-2D005	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DdisjointWith-2D006	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DdisjointWith-2D007	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DdisjointWith-2D008	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DdisjointWith-2D009	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentClass-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentClass-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D001	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D001	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D001	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D002	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentClass-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D002	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D003	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D003	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D003	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D004	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentClass-2D004	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D004	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D005	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentClass-2D005	neg-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D005	neg-2	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D006	cons-1	no-answer		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentClass-2D006	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D006	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentClass-2D009	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentProperty-2D001	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentProperty-2D001	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D001	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D001	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D002	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DequivalentProperty-2D002	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D002	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D003	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D003	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D003	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D004	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D004	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DequivalentProperty-2D004	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DmaxCardinality-2D001	incons-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2Dmiscellaneous-2D102	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2Dmiscellaneous-2D103	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2Dmiscellaneous-2D303	cons-1	no-answer		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DoneOf-2D001	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DsomeValuesFrom-2D003	cons-1	consistent	model	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156						
+TestCase-3AWebOnt-2DunionOf-2D003	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DunionOf-2D003	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DunionOf-2D003	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DunionOf-2D004	cons-1	consistent	model2	0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156		0	Satisfiable	0.05	18156	
+TestCase-3AWebOnt-2DunionOf-2D004	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DunionOf-2D004	pos-2	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DunionOf-2D004	pos-3	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						
+TestCase-3AWebOnt-2DunionOf-2D004	pos-4	inconsistent	proof	0	Unsatisfiable	0.05	18156		0	Unsatisfiable	0.05	18156						

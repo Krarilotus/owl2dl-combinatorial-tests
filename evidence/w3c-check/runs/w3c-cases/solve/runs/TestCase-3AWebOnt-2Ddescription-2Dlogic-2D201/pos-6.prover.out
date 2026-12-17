@@ -1,0 +1,38 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for pos-6
+% SZS output start Proof for pos-6
+42. ! [X0] : (c_http_oiled_man_example_net_test_C56(X0) <=> (c_http_oiled_man_example_net_test_C4(X0) & ~c_http_oiled_man_example_net_test_C10(X0))) [input ax_42 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201/pos-6.p"]
+43. ! [X0] : (c_http_oiled_man_example_net_test_C58(X0) <=> (c_http_oiled_man_example_net_test_C34(X0) & c_http_oiled_man_example_net_test_C56(X0))) [input ax_43 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201/pos-6.p"]
+69. c_http_oiled_man_example_net_test_C34(i_http_oiled_man_example_net_test_V822576) [input ax_69 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201/pos-6.p"]
+70. c_http_oiled_man_example_net_test_C4(i_http_oiled_man_example_net_test_V822576) [input ax_70 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201/pos-6.p"]
+72. ~c_http_oiled_man_example_net_test_C10(i_http_oiled_man_example_net_test_V822576) [input ax_72 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201/pos-6.p"]
+90. ~c_http_oiled_man_example_net_test_C58(i_http_oiled_man_example_net_test_V822576) [input ax_90 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201/pos-6.p"]
+92. ! [X0] : ((c_http_oiled_man_example_net_test_C34(X0) & c_http_oiled_man_example_net_test_C56(X0)) => c_http_oiled_man_example_net_test_C58(X0)) [unused_predicate_definition_removal 43]
+93. ! [X0] : ((c_http_oiled_man_example_net_test_C4(X0) & ~c_http_oiled_man_example_net_test_C10(X0)) => c_http_oiled_man_example_net_test_C56(X0)) [unused_predicate_definition_removal 42]
+145. ! [X0] : (c_http_oiled_man_example_net_test_C56(X0) | (~c_http_oiled_man_example_net_test_C4(X0) | c_http_oiled_man_example_net_test_C10(X0))) [ennf_transformation 93]
+146. ! [X0] : (c_http_oiled_man_example_net_test_C56(X0) | ~c_http_oiled_man_example_net_test_C4(X0) | c_http_oiled_man_example_net_test_C10(X0)) [flattening 145]
+147. ! [X0] : (c_http_oiled_man_example_net_test_C58(X0) | (~c_http_oiled_man_example_net_test_C34(X0) | ~c_http_oiled_man_example_net_test_C56(X0))) [ennf_transformation 92]
+148. ! [X0] : (c_http_oiled_man_example_net_test_C58(X0) | ~c_http_oiled_man_example_net_test_C34(X0) | ~c_http_oiled_man_example_net_test_C56(X0)) [flattening 147]
+198. ~c_http_oiled_man_example_net_test_C4(X0) | c_http_oiled_man_example_net_test_C56(X0) | c_http_oiled_man_example_net_test_C10(X0) [cnf_transformation 146]
+199. ~c_http_oiled_man_example_net_test_C56(X0) | ~c_http_oiled_man_example_net_test_C34(X0) | c_http_oiled_man_example_net_test_C58(X0) [cnf_transformation 148]
+214. c_http_oiled_man_example_net_test_C34(i_http_oiled_man_example_net_test_V822576) [cnf_transformation 69]
+215. c_http_oiled_man_example_net_test_C4(i_http_oiled_man_example_net_test_V822576) [cnf_transformation 70]
+216. ~c_http_oiled_man_example_net_test_C10(i_http_oiled_man_example_net_test_V822576) [cnf_transformation 72]
+234. ~c_http_oiled_man_example_net_test_C58(i_http_oiled_man_example_net_test_V822576) [cnf_transformation 90]
+299. c_http_oiled_man_example_net_test_C56(i_http_oiled_man_example_net_test_V822576) | c_http_oiled_man_example_net_test_C10(i_http_oiled_man_example_net_test_V822576) [resolution 198,215]
+301. c_http_oiled_man_example_net_test_C56(i_http_oiled_man_example_net_test_V822576) [forward_subsumption_resolution 299,216]
+302. ~c_http_oiled_man_example_net_test_C34(i_http_oiled_man_example_net_test_V822576) | c_http_oiled_man_example_net_test_C58(i_http_oiled_man_example_net_test_V822576) [resolution 199,301]
+303. c_http_oiled_man_example_net_test_C58(i_http_oiled_man_example_net_test_V822576) [forward_subsumption_resolution 302,214]
+304. $false [forward_subsumption_resolution 303,234]
+% SZS output end Proof for pos-6
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 15 MB
+% Instructions burned: 44 (million)
+% ------------------------------
+% ------------------------------

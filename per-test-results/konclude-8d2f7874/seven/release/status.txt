@@ -1,0 +1,6 @@
+apt exit 0
+download exit 0
+zip-sha256 exit 0
+unzip exit 0
+libpcre3-sha256 exit 0
+done exit 0

@@ -1,0 +1,6 @@
+problem	p_sha256	szs_status	rc	elapsed_ms	peak_rss_mb	killed	last_lines
+c1024-consistent.p	1d9660cfb6993568b023d030675eb5dd8682c41d8d9a37922c29c689c0dd4f4d	Unsatisfiable	0	331645	19452		% Presaturation interreduction done | % Proof found! | % SZS status Unsatisfiable
+c2854-B_sub_A.p	c9f8664fea7d9e1dfe2106c9ca881b6c767da72bfe79efe96758d01f7e1284df	GaveUp	9	1038388	19451		% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 885044 completed with status 2 | % Schedule exhausted | % SZS status GaveUp
+c2854-Top_sub_A.p	5d3923137e3b6ff8e82911433b0860083821380772077e5f8c8b6f71baeee55b	GaveUp	9	976785	19451		% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 1987135 completed with status 2 | % Schedule exhausted | % SZS status GaveUp
+c2854-a_in_A.p	bdee0240742aafed83f7af771d48288a20c2b6c5752f9bc9d5a2d7b567ea0c3a	GaveUp	9	967766	19451		% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 2812522 completed with status 2 | % Schedule exhausted | % SZS status GaveUp
+c2854-b_in_A.p	a6b61c72bcd617c71d2e9227b944e410bbe949b6d89561dc5aeac728823c3af7	GaveUp	9	963269	19451		% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 3875635 completed with status 2 | % Schedule exhausted | % SZS status GaveUp

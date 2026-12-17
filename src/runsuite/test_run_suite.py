@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import importlib.util
 import pathlib
 import subprocess
 import sys
@@ -163,6 +164,99 @@ class TestRunSuiteCLI(unittest.TestCase):
         self.assertEqual(by_id["t_cons"], ("ConsistencyTest", "pass"))
         self.assertEqual(by_id["t_ent"], ("PositiveEntailmentTest", "pass"))
         self.assertEqual(by_id["t_obs"], ("Observation", "error"))
+
+    # Spec (v1.1.0, README "Using run-suite in CI"): when no scored test gets an answer, the summary says that no
+    # answer was compared (never "no failures"), and --require-answers exits 1.
+    def test_nothing_answered_is_reported_and_fails_require_answers(self) -> None:
+        cmd = self._write_adapter("unknown", "import sys\nprint('unknown')\nsys.exit(1)\n")
+        res = run_cli(self.manifest, self.tmp / "out-none", cmd, ["--require-answers"])
+        self.assertEqual(res.returncode, 1)
+        summary = (self.tmp / "out-none" / "summary.md").read_text(encoding="utf-8")
+        self.assertIn("Answers compared with the expected answer: **0**", summary)
+        self.assertIn("No answer was compared", summary)
+        self.assertEqual(run_cli(self.manifest, self.tmp / "out-none2", cmd, []).returncode, 0)
+
+    # Spec (same): with answers compared and none differing, --require-answers exits 0 and the summary counts them.
+    def test_answers_compared_are_counted(self) -> None:
+        cmd = self._write_adapter("good2", "import sys\nprint('false' if sys.argv[1] == 'consistency' else 'true')\n")
+        res = run_cli(self.manifest, self.tmp / "out-cmp", cmd, ["--require-answers"])
+        self.assertEqual(res.returncode, 0, res.stderr)
+        summary = (self.tmp / "out-cmp" / "summary.md").read_text(encoding="utf-8")
+        self.assertIn("Answers compared with the expected answer: **2** (pass 2, fail 0)", summary)
+        self.assertIn("No answer differs from the expected answer.", summary)
+
+    # Spec (v1.1.0, README "Quickstart"): --ontologies and --limit-ontologies run all tests of the chosen ontologies
+    # and no other test; an id the manifests do not hold is refused.
+    def test_slice_by_ontology_keeps_whole_ontologies(self) -> None:
+        extra = """
+  ClassAssertion(test:NegativeEntailmentTest :t_cons2)
+  DataPropertyAssertion(test:identifier :t_cons2 "t_cons2"^^xsd:string)
+  DataPropertyAssertion(suite:tier :t_cons2 "counterexample"^^xsd:string)
+  DataPropertyAssertion(suite:ontologyId :t_cons2 "w0001"^^xsd:string)
+  DataPropertyAssertion(suite:question :t_cons2 "A_sat"^^xsd:string)
+  DataPropertyAssertion(test:fsPremiseOntology :t_cons2 "Prefix(:=<http://example.org/t#>) Ontology(<http://example.org/t> ClassAssertion(:A :a))"^^xsd:string)
+  DataPropertyAssertion(test:fsNonConclusionOntology :t_cons2 "Prefix(:=<http://example.org/t#>) Ontology(<http://example.org/t> SubClassOf(:A owl:Nothing))"^^xsd:string)
+)
+"""
+        m = self.tmp / "three.ofn"
+        m.write_text(MINI_MANIFEST.replace("\n)\n", extra), encoding="utf-8")
+        cmd = self._write_adapter("any", "print('false')\n")
+
+        def ids(out: pathlib.Path) -> list[str]:
+            return sorted(ln.split("\t")[0] for ln in (out / "results.tsv").read_text(encoding="utf-8").splitlines()[1:])
+
+        run_cli(m, self.tmp / "s1", cmd, ["--limit-ontologies", "1"])
+        self.assertEqual(ids(self.tmp / "s1"), ["t_cons", "t_cons2"])
+        run_cli(m, self.tmp / "s2", cmd, ["--ontologies", "w0048"])
+        self.assertEqual(ids(self.tmp / "s2"), ["t_ent"])
+        res = run_cli(m, self.tmp / "s3", cmd, ["--ontologies", "w9999"])
+        self.assertNotEqual(res.returncode, 0)
+        self.assertIn("w9999", res.stderr)
+
+    # Spec (v1.1.0, README "Writing a `--cmd` Adapter"): {timeout} is replaced by the --timeout seconds, so an
+    # adapter's own time limit is set by the caller.
+    def test_timeout_placeholder_carries_the_runner_limit(self) -> None:
+        cmd = self._write_adapter(
+            "limit", "import sys\nprint(('false' if sys.argv[1] == 'consistency' else 'true') if sys.argv[2] == '7' else 'error')\n"
+        )
+        out = self.tmp / "out-limit"
+        run_cli(self.manifest, out, cmd + " {timeout}", ["--timeout", "7"])
+        rows = [ln.split("\t") for ln in (out / "results.tsv").read_text(encoding="utf-8").splitlines()[1:]]
+        self.assertEqual([r[8] for r in rows], ["pass", "pass"])
+
+    # Spec (v1.1.0, README "Options"): without --timeout a test has 600 s, and {timeout} says so to the adapter.
+    def test_default_time_limit_is_600_seconds(self) -> None:
+        cmd = self._write_adapter(
+            "limit600", "import sys\nprint(('false' if sys.argv[1] == 'consistency' else 'true') if sys.argv[2] == '600' else 'error')\n"
+        )
+        out = self.tmp / "out-limit600"
+        run_cli(self.manifest, out, cmd + " {timeout}", [])
+        rows = [ln.split("\t") for ln in (out / "results.tsv").read_text(encoding="utf-8").splitlines()[1:]]
+        self.assertEqual([r[8] for r in rows], ["pass", "pass"])
+
+
+def load_run_suite():
+    spec = importlib.util.spec_from_file_location("run_suite", RUN_SUITE)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["run_suite"] = mod  # dataclasses look the module up by name
+    spec.loader.exec_module(mod)
+    return mod
+
+
+class TestRunSuiteDefaults(unittest.TestCase):
+    # Spec (v1.1.0, README "Options" and "Changed code"): the runner sets no memory limit of its own unless asked:
+    # no address-space cap for --cmd (--mem-mb 0) and, in --reasoner mode, no -Xmx unless --heap is given, so
+    # Java's own default heap applies; --jobs stays 4.
+    def test_defaults_set_no_memory_limit(self) -> None:
+        rs = load_run_suite()
+        a = rs.build_parser(pathlib.Path(".")).parse_args(["--manifest", "m.ofn", "--cmd", "x", "--out", "o"])
+        self.assertEqual((a.timeout, a.mem_mb, a.heap, a.jobs), (600, 0, None, 4))
+
+    def test_java_gets_a_heap_limit_only_when_asked(self) -> None:
+        rs = load_run_suite()
+        args = (pathlib.Path("dl-runner.jar"), [], pathlib.Path("m.ofn"), pathlib.Path("p.tsv"), "hermit", 600, 0, 4)
+        self.assertFalse(any(t.startswith("-Xmx") for t in rs.owlapi_java_argv(None, *args)))
+        self.assertIn("-Xmx8g", rs.owlapi_java_argv("8g", *args))
 
 
 if __name__ == "__main__":

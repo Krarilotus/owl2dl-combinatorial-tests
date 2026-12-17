@@ -1,0 +1,89 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for neg-1
+% SZS output start Saturation.
+cnf(u34,axiom,
+    (~sP0(i_b))).
+
+cnf(u17,axiom,
+    (p_r(sK2(X0),i_b) | ~sP0(X0))).
+
+cnf(u22,axiom,
+    (sK1(X0) != sK3(X0) | ~sP0(X0))).
+
+cnf(u29,axiom,
+    (~p_r(sK1(X1),X2) | ~p_r(X0,i_b) | ~p_r(X0,X2) | sK1(X1) = X0 | sP0(X2) | ~sP0(X1))).
+
+cnf(u24,axiom,
+    (~p_r(X2,i_b) | ~p_r(X1,i_b) | ~p_r(X2,X0) | ~p_r(X1,X0) | X1 = X2 | sP0(X0))).
+
+cnf(u15,axiom,
+    (p_r(sK3(X0),i_b) | ~sP0(X0))).
+
+cnf(u73,axiom,
+    (~p_r(X0,i_b) | sK1(X1) = X0 | ~sP0(X1))).
+
+cnf(u52,axiom,
+    (~sP0(X1) | ~sP0(X0) | sK3(X0) = sK3(X1))).
+
+cnf(u27,axiom,
+    (~p_r(sK2(X1),X2) | ~p_r(X0,i_b) | ~p_r(X0,X2) | sK2(X1) = X0 | sP0(X2) | ~sP0(X1))).
+
+cnf(u51,axiom,
+    (~p_r(X0,i_b) | sK3(X1) = X0 | ~sP0(X1))).
+
+cnf(u62,axiom,
+    (~p_r(X0,i_b) | sK2(X1) = X0 | ~sP0(X1))).
+
+cnf(u21,axiom,
+    (sK2(X0) != sK3(X0) | ~sP0(X0))).
+
+cnf(u16,axiom,
+    (p_r(sK3(X0),X0) | ~sP0(X0))).
+
+cnf(u65,axiom,
+    (~sP0(X1) | ~sP0(X0) | sK2(X0) = sK2(X1))).
+
+cnf(u20,axiom,
+    (p_r(sK1(X0),X0) | ~sP0(X0))).
+
+cnf(u19,axiom,
+    (p_r(sK1(X0),i_b) | ~sP0(X0))).
+
+cnf(u54,axiom,
+    (~sP0(X1) | ~sP0(X0) | sK3(X0) = sK2(X1))).
+
+cnf(u23,axiom,
+    (sK1(X0) != sK2(X0) | ~sP0(X0))).
+
+cnf(u56,axiom,
+    (~sP0(X1) | ~sP0(X0) | sK3(X0) = sK1(X1))).
+
+cnf(u18,axiom,
+    (p_r(sK2(X0),X0) | ~sP0(X0))).
+
+cnf(u25,axiom,
+    (~p_r(sK3(X1),X2) | ~p_r(X0,i_b) | ~p_r(X0,X2) | sK3(X1) = X0 | sP0(X2) | ~sP0(X1))).
+
+cnf(u67,axiom,
+    (~sP0(X1) | ~sP0(X0) | sK2(X0) = sK1(X1))).
+
+cnf(u78,axiom,
+    (~sP0(X1) | ~sP0(X0) | sK1(X0) = sK1(X1))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define c_A(X0) := $true
+for all inputs,
+    define c_B(X0) := $false
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.004 s
+% Peak memory usage: 15 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

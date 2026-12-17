@@ -1,0 +1,47 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for pos-14
+% SZS output start Proof for pos-14
+38. ! [X0] : (c_http_oiled_man_example_net_test_C60(X0) <=> ? [X1] : (p_http_oiled_man_example_net_test_R1(X0,X1) & ~c_http_oiled_man_example_net_test_C12(X1))) [input ax_38 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208/pos-14.p"]
+39. ! [X0] : (c_http_oiled_man_example_net_test_C62(X0) <=> (c_http_oiled_man_example_net_test_C60(X0) & ~c_http_oiled_man_example_net_test_C58(X0))) [input ax_39 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208/pos-14.p"]
+89. ~c_http_oiled_man_example_net_test_C58(i_http_oiled_man_example_net_test_V16453) [input ax_89 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208/pos-14.p"]
+95. p_http_oiled_man_example_net_test_R1(i_http_oiled_man_example_net_test_V16453,i_http_oiled_man_example_net_test_V16461) [input ax_95 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208/pos-14.p"]
+147. ~c_http_oiled_man_example_net_test_C12(i_http_oiled_man_example_net_test_V16461) [input ax_147 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208/pos-14.p"]
+199. ~c_http_oiled_man_example_net_test_C62(i_http_oiled_man_example_net_test_V16453) [input ax_199 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208/pos-14.p"]
+385. ! [X0] : ((c_http_oiled_man_example_net_test_C60(X0) | ! [X1] : (~p_http_oiled_man_example_net_test_R1(X0,X1) | c_http_oiled_man_example_net_test_C12(X1))) & (? [X1] : (p_http_oiled_man_example_net_test_R1(X0,X1) & ~c_http_oiled_man_example_net_test_C12(X1)) | ~c_http_oiled_man_example_net_test_C60(X0))) [nnf_transformation 38]
+386. ! [X0] : ((c_http_oiled_man_example_net_test_C60(X0) | ! [X1] : (~p_http_oiled_man_example_net_test_R1(X0,X1) | c_http_oiled_man_example_net_test_C12(X1))) & (? [X2] : (p_http_oiled_man_example_net_test_R1(X0,X2) & ~c_http_oiled_man_example_net_test_C12(X2)) | ~c_http_oiled_man_example_net_test_C60(X0))) [rectify 385]
+387. ! [X0] : ((c_http_oiled_man_example_net_test_C60(X0) | ! [X1] : (~p_http_oiled_man_example_net_test_R1(X0,X1) | c_http_oiled_man_example_net_test_C12(X1))) & ((p_http_oiled_man_example_net_test_R1(X0,sK17(X0)) & ~c_http_oiled_man_example_net_test_C12(sK17(X0))) | ~c_http_oiled_man_example_net_test_C60(X0))) [skolemize 386]
+388. ! [X0] : ((c_http_oiled_man_example_net_test_C62(X0) | (~c_http_oiled_man_example_net_test_C60(X0) | c_http_oiled_man_example_net_test_C58(X0))) & ((c_http_oiled_man_example_net_test_C60(X0) & ~c_http_oiled_man_example_net_test_C58(X0)) | ~c_http_oiled_man_example_net_test_C62(X0))) [nnf_transformation 39]
+389. ! [X0] : ((c_http_oiled_man_example_net_test_C62(X0) | ~c_http_oiled_man_example_net_test_C60(X0) | c_http_oiled_man_example_net_test_C58(X0)) & ((c_http_oiled_man_example_net_test_C60(X0) & ~c_http_oiled_man_example_net_test_C58(X0)) | ~c_http_oiled_man_example_net_test_C62(X0))) [flattening 388]
+465. ~p_http_oiled_man_example_net_test_R1(X0,X1) | c_http_oiled_man_example_net_test_C60(X0) | c_http_oiled_man_example_net_test_C12(X1) [cnf_transformation 387]
+468. ~c_http_oiled_man_example_net_test_C60(X0) | c_http_oiled_man_example_net_test_C62(X0) | c_http_oiled_man_example_net_test_C58(X0) [cnf_transformation 389]
+515. ~c_http_oiled_man_example_net_test_C58(i_http_oiled_man_example_net_test_V16453) [cnf_transformation 89]
+521. p_http_oiled_man_example_net_test_R1(i_http_oiled_man_example_net_test_V16453,i_http_oiled_man_example_net_test_V16461) [cnf_transformation 95]
+567. ~c_http_oiled_man_example_net_test_C12(i_http_oiled_man_example_net_test_V16461) [cnf_transformation 147]
+614. ~c_http_oiled_man_example_net_test_C62(i_http_oiled_man_example_net_test_V16453) [cnf_transformation 199]
+5449. 836 <=> c_http_oiled_man_example_net_test_C60(i_http_oiled_man_example_net_test_V16453) [avatar_definition]
+5450. c_http_oiled_man_example_net_test_C60(i_http_oiled_man_example_net_test_V16453) <- (836) [avatar_component_clause 5449]
+5451. ~c_http_oiled_man_example_net_test_C60(i_http_oiled_man_example_net_test_V16453) <- (~836) [avatar_component_clause 5449]
+6147. c_http_oiled_man_example_net_test_C60(i_http_oiled_man_example_net_test_V16453) | c_http_oiled_man_example_net_test_C12(i_http_oiled_man_example_net_test_V16461) [resolution 465,521]
+6154. c_http_oiled_man_example_net_test_C12(i_http_oiled_man_example_net_test_V16461) <- (~836) [forward_subsumption_resolution 6147,5451]
+6160. $false <- (~836) [forward_subsumption_resolution 6154,567]
+6161. 836 [avatar_contradiction_clause 6160]
+6875. c_http_oiled_man_example_net_test_C62(i_http_oiled_man_example_net_test_V16453) | c_http_oiled_man_example_net_test_C58(i_http_oiled_man_example_net_test_V16453) <- (836) [resolution 5450,468]
+6876. c_http_oiled_man_example_net_test_C58(i_http_oiled_man_example_net_test_V16453) <- (836) [forward_subsumption_resolution 6875,614]
+6877. $false <- (836) [forward_subsumption_resolution 6876,515]
+6878. ~836 [avatar_contradiction_clause 6877]
+s705. 836 [sat_conversion 6161]
+s773. ~836 [sat_conversion 6878]
+s774. # [rat s705,s773]
+6879. $false [avatar_sat_refutation s774]
+% SZS output end Proof for pos-14
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.013 s
+% Peak memory usage: 15 MB
+% Instructions burned: 96 (million)
+% ------------------------------
+% ------------------------------

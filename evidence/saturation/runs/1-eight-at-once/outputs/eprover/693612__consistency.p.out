@@ -1,0 +1,54 @@
+% Preprocessing class: FSSSSMSSSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_302_C18_F1_URBAN_RG_S04BN with 3600s (1) cores
+% G-E--_302_C18_F1_URBAN_RG_S04BN with pid 847210 completed with status 1
+% Result found by G-E--_302_C18_F1_URBAN_RG_S04BN
+% No SInE strategy applied
+% Search class: FHUSM-FFSF11-SFFFFFNN
+% partial match(1): FHUSM-FFSF21-SFFFFFNN
+% Scheduled 6 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_208_C18_F1_AE_CS_SP_PI_S0a with 1945s (1) cores
+% G-E--_208_C18_F1_AE_CS_SP_PI_S0a with pid 847211 completed with status 1
+% Result found by G-E--_208_C18_F1_AE_CS_SP_PI_S0a
+% Initializing proof state
+% Scanning for AC axioms
+%
+%cnf(i_0_1, plain, (esk1_1(X1)!=esk2_1(X1))).
+%
+%cnf(i_0_4, plain, (p_s(esk1_1(X1),i_a))).
+%
+%cnf(i_0_2, plain, (p_s(esk2_1(X1),i_a))).
+%
+%cnf(i_0_5, plain, (p_r(esk1_1(X1),X1))).
+%
+%cnf(i_0_3, plain, (p_r(esk2_1(X1),X1))).
+%
+%cnf(i_0_6, plain, (X2=X3|~p_r(X1,X3)|~p_r(X1,X2))).
+%
+%cnf(i_0_7, plain, (X1=X2|~p_r(esk2_1(X1),X2))).
+%
+%cnf(i_0_8, plain, (X1=X2|~p_r(esk1_1(X1),X2))).
+%%
+% No proof found!
+% SZS status Satisfiable
+% Processed positive unit clauses:
+cnf(i_0_4, plain, (p_s(esk1_1(X1),i_a))).
+cnf(i_0_2, plain, (p_s(esk2_1(X1),i_a))).
+cnf(i_0_5, plain, (p_r(esk1_1(X1),X1))).
+cnf(i_0_3, plain, (p_r(esk2_1(X1),X1))).
+
+% Processed negative unit clauses:
+cnf(i_0_1, plain, (esk1_1(X1)!=esk2_1(X1))).
+
+% Processed non-unit clauses:
+cnf(i_0_6, plain, (X1=X2|~p_r(X3,X2)|~p_r(X3,X1))).
+cnf(i_0_7, plain, (X1=X2|~p_r(esk2_1(X1),X2))).
+cnf(i_0_8, plain, (X1=X2|~p_r(esk1_1(X1),X2))).
+
+% Unprocessed positive unit clauses:
+
+% Unprocessed negative unit clauses:
+
+% Unprocessed non-unit clauses:
+
+

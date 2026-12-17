@@ -1,0 +1,46 @@
+### nrese/nrese.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/nrese/gold-counterexample.ofn --cmd "python3 /kit/nrese_check.py /work/dl_classify {task} {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/nrese/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/nrese/gold-coverage.ofn --cmd "python3 /kit/nrese_check.py /work/dl_classify {task} {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/nrese/coverage
+
+### nrese/rustc.txt
+rustc 1.98.1 (48a229cea 2026-09-01)
+
+### nrese/python.txt
+Python 3.11.2
+
+### nrese/commit.txt
+1f323e0e3ee6e61e464da6d53ce45fe162de5526
+
+### nrese/image.txt
+docker.io/library/rust:1.98.1-bookworm
+rust@sha256:93ce27a88655056a51dbdd8f5f2d7ddc071c7b0070fb288a37b5a285fc83971e
+
+### nrese/cgroup-memory-max.txt
+12884901888
+
+### nrese/nproc.txt
+16
+
+### nrese/jobs.txt
+8
+
+### nrese/source-sha256.txt
+18cb8552b87c959a3ac982b37ed4e61247b049b143a7e95534ae054186cdc22b  /work/dl_classify
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+c93b91fecb88cb0f32f038d2c81e05d505e8cc663f0e8325883e812768926b3f  /kit/nrese_check.py
+
+### nrese/nrese.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 16714 tests on 2484 ontologies
+/suite/manifests/gold-coverage.ofn: kept 27955 tests on 3351 ontologies
+
+### nrese/container.txt
+2026-12-13T04:39:25Z sha256sum-check exit 0
+2026-12-13T04:39:27Z clone exit 0
+2026-12-13T04:40:09Z cargo-build exit 0
+2026-12-13T04:40:54Z arm nrese/counterexample exit 0 seconds 45
+2026-12-13T04:42:10Z arm nrese/coverage exit 0 seconds 76
+2026-12-13T04:42:10Z DONE
+
+### nrese/wall-times.tsv
+nrese/counterexample	0	45
+nrese/coverage	0	76

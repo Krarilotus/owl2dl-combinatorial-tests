@@ -1,0 +1,104 @@
+$ /work/unpacked/Konclude-v0.7.0-1138-Linux-x64-GCC-Static-Qt5.12.10/Binaries/Konclude owllinkfile -w 1 -i /work/c/ce-w0034-Top_sub_A-request.xml -o /out/seven-release/owllink/ce-w0034-Top_sub_A-a3-response.xml
+{info} 01:38:03:601 >> Starting Konclude ... 
+{info} 01:38:03:601 >> Konclude - Uni Ulm Parallel Reasoner
+{info} 01:38:03:601 >> Reasoner for the SROIQV(D) Description Logic, 64-bit, Version v0.7.0-1138 - 500e11d9 (Jun 19 2021)
+
+{info} 01:38:03:603 >> Processing OWLlink request from file '/work/c/ce-w0034-Top_sub_A-request.xml'.
+{info} 01:38:03:603 >> Initializing reasoner. Creating calculation context.
+{info} 01:38:03:604 >> Reasoner initialized with 1 processing unit(s).
+{info} 01:38:03:608 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:609 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:612 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:612 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:614 >> Finished preprocessing in 5 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:615 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:616 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:617 >> Query 'UnnamedConsistencyQuery' processed in '0' ms.
+{info} 01:38:03:617 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:620 >> Finished precomputing in 5 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:620 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:620 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'No'.
+
+{info} 01:38:03:620 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '0' ms.
+{info} 01:38:03:621 >> Up to now calculation computing time: 0 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:621 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:622 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:624 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:626 >> Finished precomputing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:626 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:627 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'No'.
+
+{info} 01:38:03:627 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:38:03:627 >> Up to now calculation computing time: 1 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:628 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:628 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:630 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:632 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:632 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:632 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:38:03:633 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:38:03:633 >> Up to now calculation computing time: 1 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:634 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:635 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:636 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:638 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:638 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:638 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:38:03:639 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:38:03:639 >> Up to now calculation computing time: 1 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:640 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:640 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:642 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:644 >> Finished precomputing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:644 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:645 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:38:03:645 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:38:03:645 >> Up to now calculation computing time: 1 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:646 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:647 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:648 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:650 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:651 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:651 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'No'.
+
+{info} 01:38:03:651 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '0' ms.
+{info} 01:38:03:651 >> Up to now calculation computing time: 2 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:652 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:653 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:654 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:656 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:656 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:657 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'ClassAssertion'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:38:03:657 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:38:03:657 >> Up to now calculation computing time: 5 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:658 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:659 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:660 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:663 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:663 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:663 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'ClassAssertion'-axiom entailed?' answered with 'No'.
+
+{info} 01:38:03:663 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '0' ms.
+{info} 01:38:03:663 >> Up to now calculation computing time: 5 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:664 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:665 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:667 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:668 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:668 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:669 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'ClassAssertion'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:38:03:669 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:38:03:669 >> Up to now calculation computing time: 6 ms, calculation memory consumption: 342 KByte.
+{info} 01:38:03:670 >> Finished preprocessing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:671 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:38:03:673 >> Finished precomputing in 2 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:38:03:673 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:38:03:674 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'ClassAssertion'-axiom entailed?' answered with 'No'.
+
+{info} 01:38:03:674 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:38:03:674 >> Up to now calculation computing time: 7 ms, calculation memory consumption: 342 KByte.
+rc=0

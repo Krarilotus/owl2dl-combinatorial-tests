@@ -1,0 +1,48 @@
+% Running in auto input_syntax mode. Trying TPTP
+% TRYING [1]
+% TRYING [2]
+% TRYING [3]
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for incons-1
+% SZS output start Proof for incons-1
+1. ! [X0, X1, X2] : ((p_http_oiled_man_example_net_test_rx(X0,X1) & p_http_oiled_man_example_net_test_rx(X0,X2)) => (X1 = X2)) [input ax_1 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004/incons-1.p"]
+2. ! [X0, X1] : (p_http_oiled_man_example_net_test_rx3(X0,X1) => p_http_oiled_man_example_net_test_rx(X0,X1)) [input ax_2 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004/incons-1.p"]
+4. ! [X0, X1, X2] : ((p_http_oiled_man_example_net_test_rx3(X0,X1) & p_http_oiled_man_example_net_test_rx3(X0,X2)) => (X1 = X2)) [input ax_4 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004/incons-1.p"]
+8. ! [X0, X1] : (p_http_oiled_man_example_net_test_rx4(X0,X1) => p_http_oiled_man_example_net_test_rx(X0,X1)) [input ax_8 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004/incons-1.p"]
+10. ! [X0, X1, X2] : ((p_http_oiled_man_example_net_test_rx4(X0,X1) & p_http_oiled_man_example_net_test_rx4(X0,X2)) => (X1 = X2)) [input ax_10 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004/incons-1.p"]
+14. ! [X0] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) <=> (~ ? [X1] : (p_http_oiled_man_example_net_test_rx3(X0,X1) & c_http_oiled_man_example_net_test_c1(X1) & c_http_oiled_man_example_net_test_c2(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_rx3(X0,X2) & c_http_oiled_man_example_net_test_c1(X2)) & ? [X3] : (p_http_oiled_man_example_net_test_rx4(X0,X3) & c_http_oiled_man_example_net_test_c2(X3)))) [input ax_14 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004/incons-1.p"]
+15. c_http_oiled_man_example_net_test_Unsatisfiable(i_genid487) [input ax_15 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004/incons-1.p"]
+16. ! [X0] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) => (~ ? [X1] : (p_http_oiled_man_example_net_test_rx3(X0,X1) & c_http_oiled_man_example_net_test_c1(X1) & c_http_oiled_man_example_net_test_c2(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_rx3(X0,X2) & c_http_oiled_man_example_net_test_c1(X2)) & ? [X3] : (p_http_oiled_man_example_net_test_rx4(X0,X3) & c_http_oiled_man_example_net_test_c2(X3)))) [unused_predicate_definition_removal 14]
+25. ! [X0, X1, X2] : ((X1 = X2) | (~p_http_oiled_man_example_net_test_rx(X0,X1) | ~p_http_oiled_man_example_net_test_rx(X0,X2))) [ennf_transformation 1]
+26. ! [X0, X1, X2] : ((X1 = X2) | ~p_http_oiled_man_example_net_test_rx(X0,X1) | ~p_http_oiled_man_example_net_test_rx(X0,X2)) [flattening 25]
+27. ! [X0, X1] : (p_http_oiled_man_example_net_test_rx(X0,X1) | ~p_http_oiled_man_example_net_test_rx3(X0,X1)) [ennf_transformation 2]
+28. ! [X0, X1, X2] : ((X1 = X2) | (~p_http_oiled_man_example_net_test_rx3(X0,X1) | ~p_http_oiled_man_example_net_test_rx3(X0,X2))) [ennf_transformation 4]
+29. ! [X0, X1, X2] : ((X1 = X2) | ~p_http_oiled_man_example_net_test_rx3(X0,X1) | ~p_http_oiled_man_example_net_test_rx3(X0,X2)) [flattening 28]
+30. ! [X0, X1] : (p_http_oiled_man_example_net_test_rx(X0,X1) | ~p_http_oiled_man_example_net_test_rx4(X0,X1)) [ennf_transformation 8]
+31. ! [X0, X1, X2] : ((X1 = X2) | (~p_http_oiled_man_example_net_test_rx4(X0,X1) | ~p_http_oiled_man_example_net_test_rx4(X0,X2))) [ennf_transformation 10]
+32. ! [X0, X1, X2] : ((X1 = X2) | ~p_http_oiled_man_example_net_test_rx4(X0,X1) | ~p_http_oiled_man_example_net_test_rx4(X0,X2)) [flattening 31]
+33. ! [X0] : ((! [X1] : (~p_http_oiled_man_example_net_test_rx3(X0,X1) | ~c_http_oiled_man_example_net_test_c1(X1) | ~c_http_oiled_man_example_net_test_c2(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_rx3(X0,X2) & c_http_oiled_man_example_net_test_c1(X2)) & ? [X3] : (p_http_oiled_man_example_net_test_rx4(X0,X3) & c_http_oiled_man_example_net_test_c2(X3))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [ennf_transformation 16]
+34. ! [X0] : ((! [X1] : (~p_http_oiled_man_example_net_test_rx3(X0,X1) | ~c_http_oiled_man_example_net_test_c1(X1) | ~c_http_oiled_man_example_net_test_c2(X1)) & (p_http_oiled_man_example_net_test_rx3(X0,sK0(X0)) & c_http_oiled_man_example_net_test_c1(sK0(X0))) & (p_http_oiled_man_example_net_test_rx4(X0,sK1(X0)) & c_http_oiled_man_example_net_test_c2(sK1(X0)))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [skolemize 33]
+35. X0 = X1 | ~p_http_oiled_man_example_net_test_rx(X2,X0) | ~p_http_oiled_man_example_net_test_rx(X2,X1) [cnf_transformation 26]
+36. p_http_oiled_man_example_net_test_rx(X0,X1) | ~p_http_oiled_man_example_net_test_rx3(X0,X1) [cnf_transformation 27]
+37. X0 = X1 | ~p_http_oiled_man_example_net_test_rx3(X2,X0) | ~p_http_oiled_man_example_net_test_rx3(X2,X1) [cnf_transformation 29]
+38. p_http_oiled_man_example_net_test_rx(X0,X1) | ~p_http_oiled_man_example_net_test_rx4(X0,X1) [cnf_transformation 30]
+39. X0 = X1 | ~p_http_oiled_man_example_net_test_rx4(X2,X0) | ~p_http_oiled_man_example_net_test_rx4(X2,X1) [cnf_transformation 32]
+40. c_http_oiled_man_example_net_test_c2(sK1(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 34]
+41. p_http_oiled_man_example_net_test_rx4(X0,sK1(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 34]
+42. c_http_oiled_man_example_net_test_c1(sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 34]
+43. p_http_oiled_man_example_net_test_rx3(X0,sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 34]
+44. ~p_http_oiled_man_example_net_test_rx3(X0,X1) | ~c_http_oiled_man_example_net_test_c1(X1) | ~c_http_oiled_man_example_net_test_c2(X1) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 34]
+45. c_http_oiled_man_example_net_test_Unsatisfiable(i_genid487) [cnf_transformation 15]
+51. $false [finite_model_not_found_exhaustively_excluded_all_possible_domain_size_assignments 35,36,37,38,39,44,43,42,41,40,45]
+% SZS output end Proof for incons-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.0000 s
+% Peak memory usage: 14 MB
+% Instructions burned: 2 (million)
+% ------------------------------
+% ------------------------------

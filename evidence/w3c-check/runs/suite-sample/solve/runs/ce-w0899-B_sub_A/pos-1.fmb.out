@@ -1,0 +1,42 @@
+% Running in auto input_syntax mode. Trying TPTP
+% TRYING [1]
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for pos-1
+% SZS output start Proof for pos-1
+1. ! [X0] : (c_A(X0) <=> ((? [X1, X2] : (p_r(X0,X1) & p_r(X1,i_a) & p_r(X0,X2) & p_r(X2,i_a) & (X1 != X2)) & ! [X3, X4, X5] : ((p_r(X0,X3) & p_r(X3,i_a) & p_r(X0,X4) & p_r(X4,i_a) & p_r(X0,X5) & p_r(X5,i_a)) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))) | $true)) [input ax_1 "suite-sample/problems/ce-w0899-B_sub_A/pos-1.p"]
+2. ! [X0] : ~ (? [X1, X2] : (p_r(X0,X1) & p_r(X1,i_a) & p_r(X0,X2) & p_r(X2,i_a) & (X1 != X2)) & ! [X3, X4, X5] : ((p_r(X0,X3) & p_r(X3,i_a) & p_r(X0,X4) & p_r(X4,i_a) & p_r(X0,X5) & p_r(X5,i_a)) => ((X3 = X4) | (X3 = X5) | (X4 = X5))) & $true) [input ax_2 "suite-sample/problems/ce-w0899-B_sub_A/pos-1.p"]
+3. c_B(i_urn_w3c_check_witness1) & ~c_A(i_urn_w3c_check_witness1) [input ax_3 "suite-sample/problems/ce-w0899-B_sub_A/pos-1.p"]
+4. ! [X0] : c_A(X0) [true_and_false_elimination 1]
+5. ! [X0] : ~ (? [X1, X2] : (p_r(X0,X1) & p_r(X1,i_a) & p_r(X0,X2) & p_r(X2,i_a) & (X1 != X2)) & ! [X3, X4, X5] : ((p_r(X0,X3) & p_r(X3,i_a) & p_r(X0,X4) & p_r(X4,i_a) & p_r(X0,X5) & p_r(X5,i_a)) => ((X3 = X4) | (X3 = X5) | (X4 = X5)))) [true_and_false_elimination 2]
+6. ~c_A(i_urn_w3c_check_witness1) [pure_predicate_removal 3]
+7. ! [X0] : (! [X1, X2] : (~p_r(X0,X1) | ~p_r(X1,i_a) | ~p_r(X0,X2) | ~p_r(X2,i_a) | (X1 = X2)) | ? [X3, X4, X5] : (((X3 != X4) & (X3 != X5) & (X4 != X5)) & (p_r(X0,X3) & p_r(X3,i_a) & p_r(X0,X4) & p_r(X4,i_a) & p_r(X0,X5) & p_r(X5,i_a)))) [ennf_transformation 5]
+8. ! [X0] : (! [X1, X2] : (~p_r(X0,X1) | ~p_r(X1,i_a) | ~p_r(X0,X2) | ~p_r(X2,i_a) | (X1 = X2)) | ? [X3, X4, X5] : ((X3 != X4) & (X3 != X5) & (X4 != X5) & p_r(X0,X3) & p_r(X3,i_a) & p_r(X0,X4) & p_r(X4,i_a) & p_r(X0,X5) & p_r(X5,i_a))) [flattening 7]
+9. ! [X0] : (? [X3, X4, X5] : ((X3 != X4) & (X3 != X5) & (X4 != X5) & p_r(X0,X3) & p_r(X3,i_a) & p_r(X0,X4) & p_r(X4,i_a) & p_r(X0,X5) & p_r(X5,i_a)) | ~ sP0(X0)) [predicate_definition_introduction]
+10. ! [X0] : (! [X1, X2] : (~p_r(X0,X1) | ~p_r(X1,i_a) | ~p_r(X0,X2) | ~p_r(X2,i_a) | (X1 = X2)) | sP0(X0)) [definition_folding 8,9]
+11. ! [X0] : (? [X3, X4, X5] : ((X3 != X4) & (X3 != X5) & (X4 != X5) & p_r(X0,X3) & p_r(X3,i_a) & p_r(X0,X4) & p_r(X4,i_a) & p_r(X0,X5) & p_r(X5,i_a)) | ~sP0(X0)) [nnf_transformation 9]
+12. ! [X0] : (? [X1, X2, X3] : ((X1 != X2) & (X1 != X3) & (X2 != X3) & p_r(X0,X1) & p_r(X1,i_a) & p_r(X0,X2) & p_r(X2,i_a) & p_r(X0,X3) & p_r(X3,i_a)) | ~sP0(X0)) [rectify 11]
+13. ! [X0] : (((sK1(X0) != sK2(X0)) & (sK1(X0) != sK3(X0)) & (sK2(X0) != sK3(X0)) & p_r(X0,sK1(X0)) & p_r(sK1(X0),i_a) & p_r(X0,sK2(X0)) & p_r(sK2(X0),i_a) & p_r(X0,sK3(X0)) & p_r(sK3(X0),i_a)) | ~sP0(X0)) [skolemize 12]
+14. c_A(X0) [cnf_transformation 4]
+15. p_r(sK3(X0),i_a) | ~sP0(X0) [cnf_transformation 13]
+16. p_r(X0,sK3(X0)) | ~sP0(X0) [cnf_transformation 13]
+17. p_r(sK2(X0),i_a) | ~sP0(X0) [cnf_transformation 13]
+18. p_r(X0,sK2(X0)) | ~sP0(X0) [cnf_transformation 13]
+19. p_r(sK1(X0),i_a) | ~sP0(X0) [cnf_transformation 13]
+20. p_r(X0,sK1(X0)) | ~sP0(X0) [cnf_transformation 13]
+21. sK2(X0) != sK3(X0) | ~sP0(X0) [cnf_transformation 13]
+22. sK1(X0) != sK3(X0) | ~sP0(X0) [cnf_transformation 13]
+23. sK1(X0) != sK2(X0) | ~sP0(X0) [cnf_transformation 13]
+24. ~p_r(X0,X1) | ~p_r(X1,i_a) | ~p_r(X0,X2) | ~p_r(X2,i_a) | X1 = X2 | sP0(X0) [cnf_transformation 10]
+25. ~c_A(i_urn_w3c_check_witness1) [cnf_transformation 6]
+47. $false [finite_model_not_found_exhaustively_excluded_all_possible_domain_size_assignments 14,23,22,21,20,19,18,17,16,15,24,25]
+% SZS output end Proof for pos-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.0000 s
+% Peak memory usage: 15 MB
+% Instructions burned: 1 (million)
+% ------------------------------
+% ------------------------------

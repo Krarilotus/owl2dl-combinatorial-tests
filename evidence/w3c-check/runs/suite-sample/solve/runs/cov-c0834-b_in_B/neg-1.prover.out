@@ -1,0 +1,210 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for neg-1
+% SZS output start Saturation.
+tcf(u82,axiom,
+    (lit_int_0 != d_neg_2)).
+
+tcf(u103,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_s(X2,X1) | ~named(X0) | ~named(X1) | p_r(sK0(X0),sK0(X0)) | p_r(sK1(X1),sK1(X1)) | ~named(X2) | ~p_s(X2,X0) | X0 = X1)).
+
+tcf(u92,axiom,
+    (d_pos_3 != d_pos_4)).
+
+tcf(u94,axiom,
+    (d_str_1 != d_str_3)).
+
+tcf(u86,axiom,
+    (d_neg_2 != d_neg_3)).
+
+tcf(u102,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X1,X0) | ~p_r(X0,X1))).
+
+tcf(u80,axiom,
+    (~dt_integer(d_oth_3))).
+
+tcf(u121,axiom,
+    (~dt_integer(d_str_1))).
+
+tcf(u72,axiom,
+    (dt_string(d_str_1))).
+
+tcf(u123,axiom,
+    (~dt_integer(d_str_3))).
+
+tcf(u113,axiom,
+    (dt_integer(lit_int_0))).
+
+tcf(u74,axiom,
+    (dt_string(d_str_3))).
+
+tcf(u115,axiom,
+    (dt_integer(d_neg_2))).
+
+tcf(u84,axiom,
+    (d_neg_1 != d_neg_2)).
+
+tcf(u66,axiom,
+    (dt_int_le0(d_neg_2))).
+
+tcf(u76,axiom,
+    (~dt_integer(d_oth_1))).
+
+tcf(u117,axiom,
+    (~dt_int_le0(lit_int_1))).
+
+tcf(u78,axiom,
+    (~dt_integer(d_oth_2))).
+
+tcf(u68,axiom,
+    (dt_int_ge1(lit_int_1))).
+
+tcf(u119,axiom,
+    (~dt_int_le0(d_pos_3))).
+
+tcf(u70,axiom,
+    (dt_int_ge1(d_pos_3))).
+
+tcf(u111,axiom,
+    (dt_integer(d_pos_3))).
+
+tcf(u64,axiom,
+    (dt_int_le0(lit_int_0))).
+
+tcf(u105,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_s(X2,X1) | ~named(X0) | ~named(X1) | p_s(sK0(X0),X0) | p_r(sK1(X1),sK1(X1)) | ~named(X2) | ~p_s(X2,X0) | X0 = X1)).
+
+tcf(u107,axiom,
+    (named(i_a))).
+
+tcf(u97,axiom,
+    (d_oth_1 != d_oth_3)).
+
+tcf(u109,axiom,
+    (dt_integer(lit_int_1))).
+
+tcf(u101,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_s(X1,X2) | ~p_s(X0,X2) | X0 = X1)).
+
+tcf(u62,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | ~dt_int_le0(X0))).
+
+tcf(u61,axiom,
+    ![X0 : dat] : (~dt_int_le0(X0) | dt_integer(X0))).
+
+tcf(u95,axiom,
+    (d_str_2 != d_str_3)).
+
+tcf(u89,axiom,
+    (lit_int_1 != d_pos_4)).
+
+tcf(u91,axiom,
+    (d_pos_2 != d_pos_4)).
+
+tcf(u81,axiom,
+    (lit_int_0 != d_neg_1)).
+
+tcf(u83,axiom,
+    (lit_int_0 != d_neg_3)).
+
+tcf(u120,axiom,
+    (~dt_int_le0(d_pos_4))).
+
+tcf(u93,axiom,
+    (d_str_1 != d_str_2)).
+
+tcf(u122,axiom,
+    (~dt_integer(d_str_2))).
+
+tcf(u85,axiom,
+    (d_neg_1 != d_neg_3)).
+
+tcf(u114,axiom,
+    (dt_integer(d_neg_1))).
+
+tcf(u87,axiom,
+    (lit_int_1 != d_pos_2)).
+
+tcf(u79,axiom,
+    (~dt_string(d_oth_3))).
+
+tcf(u73,axiom,
+    (dt_string(d_str_2))).
+
+tcf(u118,axiom,
+    (~dt_int_le0(d_pos_2))).
+
+tcf(u75,axiom,
+    (~dt_string(d_oth_1))).
+
+tcf(u65,axiom,
+    (dt_int_le0(d_neg_1))).
+
+tcf(u112,axiom,
+    (dt_integer(d_pos_4))).
+
+tcf(u67,axiom,
+    (dt_int_le0(d_neg_3))).
+
+tcf(u104,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_s(X2,X1) | ~named(X0) | ~named(X1) | p_r(sK0(X0),sK0(X0)) | p_s(sK1(X1),X1) | ~named(X2) | ~p_s(X2,X0) | X0 = X1)).
+
+tcf(u77,axiom,
+    (~dt_string(d_oth_2))).
+
+tcf(u106,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_s(X2,X1) | ~named(X0) | ~named(X1) | p_s(sK0(X0),X0) | p_s(sK1(X1),X1) | ~named(X2) | ~p_s(X2,X0) | X0 = X1)).
+
+tcf(u69,axiom,
+    (dt_int_ge1(d_pos_2))).
+
+tcf(u116,axiom,
+    (dt_integer(d_neg_3))).
+
+tcf(u98,axiom,
+    (d_oth_2 != d_oth_3)).
+
+tcf(u71,axiom,
+    (dt_int_ge1(d_pos_4))).
+
+tcf(u108,axiom,
+    (named(i_b))).
+
+tcf(u63,axiom,
+    ![X0 : dat] : (~dt_string(X0) | ~dt_integer(X0))).
+
+tcf(u110,axiom,
+    (dt_integer(d_pos_2))).
+
+tcf(u60,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | dt_integer(X0))).
+
+tcf(u96,axiom,
+    (d_oth_1 != d_oth_2)).
+
+tcf(u88,axiom,
+    (lit_int_1 != d_pos_3)).
+
+tcf(u90,axiom,
+    (d_pos_2 != d_pos_3)).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define c_B(X0) := $false
+for all inputs,
+    define dp_d(X0,X1) := $false
+for all groundings,
+    whenever (X0 = i_a) | (X0 = i_b) is false, set ~named(X0) to true
+for all groundings,
+    whenever dt_int_le0(X0) | dt_int_ge1(X0) is false, set ~dt_integer(X0) to true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.004 s
+% Peak memory usage: 15 MB
+% Instructions burned: 41 (million)
+% ------------------------------
+% ------------------------------

@@ -1,0 +1,28 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for pos-7
+% SZS output start Proof for pos-7
+151. ! [X0 : obj] : (c_http_oiled_man_example_net_test_C80(X0) <=> (c_http_oiled_man_example_net_test_C76_comp(X0) & c_http_oiled_man_example_net_test_C78_comp(X0))) [input ax_116 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661/pos-7.p"]
+192. c_http_oiled_man_example_net_test_C76_comp(i_http_oiled_man_example_net_test_V822576) [input ax_157 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661/pos-7.p"]
+193. c_http_oiled_man_example_net_test_C78_comp(i_http_oiled_man_example_net_test_V822576) [input ax_158 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661/pos-7.p"]
+203. ~c_http_oiled_man_example_net_test_C80(i_http_oiled_man_example_net_test_V822576) [input ax_168 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661/pos-7.p"]
+607. ! [X0 : obj] : ((c_http_oiled_man_example_net_test_C80(X0) | (~c_http_oiled_man_example_net_test_C76_comp(X0) | ~c_http_oiled_man_example_net_test_C78_comp(X0))) & ((c_http_oiled_man_example_net_test_C76_comp(X0) & c_http_oiled_man_example_net_test_C78_comp(X0)) | ~c_http_oiled_man_example_net_test_C80(X0))) [nnf_transformation 151]
+608. ! [X0 : obj] : ((c_http_oiled_man_example_net_test_C80(X0) | ~c_http_oiled_man_example_net_test_C76_comp(X0) | ~c_http_oiled_man_example_net_test_C78_comp(X0)) & ((c_http_oiled_man_example_net_test_C76_comp(X0) & c_http_oiled_man_example_net_test_C78_comp(X0)) | ~c_http_oiled_man_example_net_test_C80(X0))) [flattening 607]
+963. ~c_http_oiled_man_example_net_test_C78_comp(X0) | ~c_http_oiled_man_example_net_test_C76_comp(X0) | c_http_oiled_man_example_net_test_C80(X0) [cnf_transformation 608]
+1034. c_http_oiled_man_example_net_test_C76_comp(i_http_oiled_man_example_net_test_V822576) [cnf_transformation 192]
+1035. c_http_oiled_man_example_net_test_C78_comp(i_http_oiled_man_example_net_test_V822576) [cnf_transformation 193]
+1044. ~c_http_oiled_man_example_net_test_C80(i_http_oiled_man_example_net_test_V822576) [cnf_transformation 203]
+1590. ~c_http_oiled_man_example_net_test_C76_comp(i_http_oiled_man_example_net_test_V822576) | c_http_oiled_man_example_net_test_C80(i_http_oiled_man_example_net_test_V822576) [resolution 963,1035]
+1592. c_http_oiled_man_example_net_test_C80(i_http_oiled_man_example_net_test_V822576) [forward_subsumption_resolution 1590,1034]
+1593. $false [forward_subsumption_resolution 1592,1044]
+% SZS output end Proof for pos-7
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.008 s
+% Peak memory usage: 17 MB
+% Instructions burned: 70 (million)
+% ------------------------------
+% ------------------------------

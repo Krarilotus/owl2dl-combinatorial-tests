@@ -1,0 +1,53 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for cons-1
+% SZS output start Saturation.
+cnf(u32,axiom,
+    (~p_http_oiled_man_example_net_test_f2(X0,X1) | sK1(X0) = X1 | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+cnf(u30,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK1(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+cnf(u23,axiom,
+    (p_http_oiled_man_example_net_test_f2(X0,sK1(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+cnf(u25,axiom,
+    (p_http_oiled_man_example_net_test_f1(X0,sK0(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+cnf(u22,axiom,
+    (c_http_oiled_man_example_net_test_p2(sK1(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+cnf(u24,axiom,
+    (c_http_oiled_man_example_net_test_p1(sK0(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+cnf(u27,axiom,
+    (~p_http_oiled_man_example_net_test_f1(X0,X2) | ~p_http_oiled_man_example_net_test_f1(X0,X1) | X1 = X2)).
+
+cnf(u26,axiom,
+    (~c_http_oiled_man_example_net_test_p2(X0) | ~c_http_oiled_man_example_net_test_p1(X0))).
+
+cnf(u29,axiom,
+    (c_http_oiled_man_example_net_test_Satisfiable(i_genid674))).
+
+cnf(u28,axiom,
+    (~p_http_oiled_man_example_net_test_f2(X0,X2) | ~p_http_oiled_man_example_net_test_f2(X0,X1) | X1 = X2)).
+
+cnf(u31,axiom,
+    (~p_http_oiled_man_example_net_test_f1(X0,X1) | sK0(X0) = X1 | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define p_http_oiled_man_example_net_test_r(X0,X1) := $false
+for all groundings,
+    whenever ? [X1] : (p_http_oiled_man_example_net_test_f1(X0,X1) & c_http_oiled_man_example_net_test_p1(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_f2(X0,X2) & c_http_oiled_man_example_net_test_p2(X2)) is true, set c_http_oiled_man_example_net_test_Satisfiable(X0) to true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.005 s
+% Peak memory usage: 14 MB
+% Instructions burned: 38 (million)
+% ------------------------------
+% ------------------------------

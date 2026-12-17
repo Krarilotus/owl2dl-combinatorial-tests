@@ -1,0 +1,526 @@
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 3600s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 846951 completed with status 1
+% Result found by G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI
+% No SInE strategy applied
+% Search class: FGHSS-FFMM32-SFFFFFNN
+% Scheduled 6 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_215_C46_F1_AE_CS_SP_PS_S2S with 1945s (1) cores
+% G-E--_215_C46_F1_AE_CS_SP_PS_S2S with pid 846952 completed with status 1
+% Result found by G-E--_215_C46_F1_AE_CS_SP_PS_S2S
+% Initializing proof state
+% Scanning for AC axioms
+%
+%tcf(i_0_51, plain, d_neg_1!=lit_int_0).
+%
+%tcf(i_0_52, plain, d_neg_2!=lit_int_0).
+%
+%tcf(i_0_54, plain, d_neg_2!=d_neg_1).
+%
+%tcf(i_0_53, plain, d_neg_3!=lit_int_0).
+%
+%tcf(i_0_55, plain, d_neg_3!=d_neg_1).
+%
+%tcf(i_0_56, plain, d_neg_3!=d_neg_2).
+%
+%tcf(i_0_57, plain, d_pos_2!=lit_int_1).
+%
+%tcf(i_0_58, plain, d_pos_3!=lit_int_1).
+%
+%tcf(i_0_60, plain, d_pos_3!=d_pos_2).
+%
+%tcf(i_0_59, plain, d_pos_4!=lit_int_1).
+%
+%tcf(i_0_61, plain, d_pos_4!=d_pos_2).
+%
+%tcf(i_0_62, plain, d_pos_4!=d_pos_3).
+%
+%tcf(i_0_63, plain, d_str_1!=d_str_2).
+%
+%tcf(i_0_64, plain, d_str_1!=d_str_3).
+%
+%tcf(i_0_65, plain, d_str_3!=d_str_2).
+%
+%tcf(i_0_66, plain, d_oth_1!=d_oth_2).
+%
+%tcf(i_0_67, plain, d_oth_3!=d_oth_1).
+%
+%tcf(i_0_68, plain, d_oth_3!=d_oth_2).
+%
+%tcf(i_0_88, plain, ~c_A(i_b)).
+%
+%tcf(i_0_46, plain, ~dt_integer(d_oth_1)).
+%
+%tcf(i_0_48, plain, ~dt_integer(d_oth_2)).
+%
+%tcf(i_0_42, plain, dt_string(d_str_1)).
+%
+%tcf(i_0_50, plain, ~dt_integer(d_oth_3)).
+%
+%tcf(i_0_45, plain, ~dt_string(d_oth_1)).
+%
+%tcf(i_0_47, plain, ~dt_string(d_oth_2)).
+%
+%tcf(i_0_49, plain, ~dt_string(d_oth_3)).
+%
+%tcf(i_0_43, plain, dt_string(d_str_2)).
+%
+%tcf(i_0_44, plain, dt_string(d_str_3)).
+%
+%tcf(i_0_34, plain, dt_int_le0(lit_int_0)).
+%
+%tcf(i_0_35, plain, dt_int_le0(d_neg_1)).
+%
+%tcf(i_0_36, plain, dt_int_le0(d_neg_2)).
+%
+%tcf(i_0_37, plain, dt_int_le0(d_neg_3)).
+%
+%tcf(i_0_38, plain, dt_int_ge1(lit_int_1)).
+%
+%tcf(i_0_39, plain, dt_int_ge1(d_pos_2)).
+%
+%tcf(i_0_40, plain, dt_int_ge1(d_pos_3)).
+%
+%tcf(i_0_41, plain, dt_int_ge1(d_pos_4)).
+%
+%tcf(i_0_33, plain, ![X1:dat]:((~dt_string(X1)|~dt_integer(X1)))).
+%
+%tcf(i_0_32, plain, ![X1:dat]:((~dt_int_ge1(X1)|~dt_int_le0(X1)))).
+%
+%tcf(i_0_70, plain, ![X2:obj]:((named(X2)|X2!=i_a))).
+%
+%tcf(i_0_69, plain, ![X2:obj]:((named(X2)|X2!=i_b))).
+%
+%tcf(i_0_76, plain, ![X2:obj]:(c_A(esk3_1(X2)))).
+%
+%tcf(i_0_30, plain, ![X1:dat]:((dt_integer(X1)|~dt_int_le0(X1)))).
+%
+%tcf(i_0_29, plain, ![X1:dat]:((dt_integer(X1)|~dt_int_ge1(X1)))).
+%
+%tcf(i_0_71, plain, ![X2:obj]:((X2=i_b|X2=i_a|~named(X2)))).
+%
+%tcf(i_0_78, plain, ![X2:obj]:(p_s(esk2_1(X2),X2))).
+%
+%tcf(i_0_74, plain, ![X3:obj, X2:obj]:((p_s(X3,X2)|~p_r(X2,X3)))).
+%
+%tcf(i_0_75, plain, ![X3:obj, X2:obj]:((p_r(X3,X2)|~p_s(X2,X3)))).
+%
+%tcf(i_0_31, plain, ![X1:dat]:((dt_int_ge1(X1)|dt_int_le0(X1)|~dt_integer(X1)))).
+%
+%tcf(i_0_77, plain, ![X2:obj]:(p_r(esk2_1(X2),esk3_1(X2)))).
+%
+%tcf(i_0_73, plain, ![X2:obj]:((p_r(X2,esk1_1(X2))|c_B(X2)))).
+%
+%tcf(i_0_83, plain, ![X2:obj, X3:obj, X4:obj]:((p_s(X2,esk4_1(X2))|~p_s(X3,X4)))).
+%
+%tcf(i_0_79, plain, ![X3:obj, X2:obj, X4:obj, X5:obj]:((~dp_d(X3,lit_int_1)|~p_s(X2,X3)|~p_r(X4,X5)))).
+%
+%tcf(i_0_81, plain, ![X3:obj, X4:obj, X5:obj, X6:obj, X2:obj]:((X3=X4|~p_s(X5,X6)|~p_s(X2,X4)|~p_s(X2,X3)))).
+%
+%tcf(i_0_84, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj, X6:obj]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,X6),lit_int_0)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X6,X2)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_85, plain, ![X3:obj, X4:obj, X5:obj, X1:dat, X6:obj, X2:obj]:((X3=X4|dp_d(esk5_5(X3,X4,X5,X1,X6),lit_int_0)|p_r(X2,esk6_5(X3,X4,X5,X1,X2))|~dp_d(X4,X1)|~dp_d(X3,X1)|~p_s(X6,X3)|~p_s(X2,X4)|~named(X5)|~named(X4)|~named(X3)))).
+%
+%tcf(i_0_86, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj, X6:obj]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(X6,esk5_5(X2,X3,X4,X1,X6))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X6,X2)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_87, plain, ![X3:obj, X4:obj, X2:obj, X5:obj, X1:dat, X6:obj]:((X3=X4|p_r(X2,esk6_5(X3,X4,X5,X1,X2))|p_r(X6,esk5_5(X3,X4,X5,X1,X6))|~dp_d(X4,X1)|~dp_d(X3,X1)|~p_s(X6,X3)|~p_s(X2,X4)|~named(X5)|~named(X4)|~named(X3)))).
+% Presaturation interreduction done
+%
+%tcf(i_0_51, plain, d_neg_1!=lit_int_0).
+%
+%tcf(i_0_52, plain, d_neg_2!=lit_int_0).
+%
+%tcf(i_0_54, plain, d_neg_2!=d_neg_1).
+%
+%tcf(i_0_53, plain, d_neg_3!=lit_int_0).
+%
+%tcf(i_0_55, plain, d_neg_3!=d_neg_1).
+%
+%tcf(i_0_56, plain, d_neg_3!=d_neg_2).
+%
+%tcf(i_0_57, plain, d_pos_2!=lit_int_1).
+%
+%tcf(i_0_58, plain, d_pos_3!=lit_int_1).
+%
+%tcf(i_0_42, plain, dt_string(d_str_1)).
+%
+%tcf(i_0_60, plain, d_pos_3!=d_pos_2).
+%
+%tcf(i_0_59, plain, d_pos_4!=lit_int_1).
+%
+%tcf(i_0_61, plain, d_pos_4!=d_pos_2).
+%
+%tcf(i_0_62, plain, d_pos_4!=d_pos_3).
+%
+%tcf(i_0_63, plain, d_str_1!=d_str_2).
+%
+%tcf(i_0_64, plain, d_str_1!=d_str_3).
+%
+%tcf(i_0_65, plain, d_str_3!=d_str_2).
+%
+%tcf(i_0_66, plain, d_oth_1!=d_oth_2).
+%
+%tcf(i_0_67, plain, d_oth_3!=d_oth_1).
+%
+%tcf(i_0_68, plain, d_oth_3!=d_oth_2).
+%
+%tcf(i_0_43, plain, dt_string(d_str_2)).
+%
+%tcf(i_0_88, plain, ~c_A(i_b)).
+%
+%tcf(i_0_46, plain, ~dt_integer(d_oth_1)).
+%
+%tcf(i_0_48, plain, ~dt_integer(d_oth_2)).
+%
+%tcf(i_0_50, plain, ~dt_integer(d_oth_3)).
+%
+%tcf(i_0_45, plain, ~dt_string(d_oth_1)).
+%
+%tcf(i_0_47, plain, ~dt_string(d_oth_2)).
+%
+%tcf(i_0_49, plain, ~dt_string(d_oth_3)).
+%
+%tcf(i_0_44, plain, dt_string(d_str_3)).
+%
+%tcf(i_0_34, plain, dt_int_le0(lit_int_0)).
+%
+%tcf(i_0_35, plain, dt_int_le0(d_neg_1)).
+%
+%tcf(i_0_36, plain, dt_int_le0(d_neg_2)).
+%
+%tcf(i_0_37, plain, dt_int_le0(d_neg_3)).
+%
+%tcf(i_0_38, plain, dt_int_ge1(lit_int_1)).
+%
+%tcf(i_0_39, plain, dt_int_ge1(d_pos_2)).
+%
+%tcf(i_0_40, plain, dt_int_ge1(d_pos_3)).
+%
+%tcf(i_0_41, plain, dt_int_ge1(d_pos_4)).
+%
+%tcf(i_0_33, plain, ![X1:dat]:((~dt_string(X1)|~dt_integer(X1)))).
+%
+%tcf(i_0_32, plain, ![X1:dat]:((~dt_int_ge1(X1)|~dt_int_le0(X1)))).
+%
+%tcf(i_0_89, plain, ~dt_int_le0(lit_int_1)).
+%
+%tcf(i_0_90, plain, ~dt_int_le0(d_pos_2)).
+%
+%tcf(i_0_91, plain, ~dt_int_le0(d_pos_3)).
+%
+%tcf(i_0_76, plain, ![X2:obj]:(c_A(esk3_1(X2)))).
+%
+%tcf(i_0_92, plain, ~dt_int_le0(d_pos_4)).
+%
+%tcf(i_0_70, plain, ![X2:obj]:((named(X2)|X2!=i_a))).
+%
+%tcf(i_0_93, plain, named(i_a)).
+%
+%tcf(i_0_69, plain, ![X2:obj]:((named(X2)|X2!=i_b))).
+%
+%tcf(i_0_94, plain, named(i_b)).
+%
+%tcf(i_0_30, plain, ![X1:dat]:((dt_integer(X1)|~dt_int_le0(X1)))).
+%
+%tcf(i_0_96, plain, ~dt_int_le0(d_oth_1)).
+%
+%tcf(i_0_97, plain, ~dt_int_le0(d_oth_2)).
+%
+%tcf(i_0_98, plain, ~dt_int_le0(d_oth_3)).
+%
+%tcf(i_0_95, plain, ![X1:dat]:((~dt_int_le0(X1)|~dt_string(X1)))).
+%
+%tcf(i_0_78, plain, ![X2:obj]:(p_s(esk2_1(X2),X2))).
+%
+%tcf(i_0_99, plain, ~dt_string(lit_int_0)).
+%
+%tcf(i_0_100, plain, ~dt_string(d_neg_1)).
+%
+%tcf(i_0_101, plain, ~dt_string(d_neg_2)).
+%
+%tcf(i_0_102, plain, ~dt_string(d_neg_3)).
+%
+%tcf(i_0_29, plain, ![X1:dat]:((dt_integer(X1)|~dt_int_ge1(X1)))).
+%
+%tcf(i_0_104, plain, ~dt_int_ge1(d_oth_1)).
+%
+%tcf(i_0_105, plain, ~dt_int_ge1(d_oth_2)).
+%
+%tcf(i_0_106, plain, ~dt_int_ge1(d_oth_3)).
+%
+%tcf(i_0_103, plain, ![X1:dat]:((~dt_int_ge1(X1)|~dt_string(X1)))).
+%
+%tcf(i_0_107, plain, ~dt_string(lit_int_1)).
+%
+%tcf(i_0_77, plain, ![X2:obj]:(p_r(esk2_1(X2),esk3_1(X2)))).
+%
+%tcf(i_0_108, plain, ~dt_string(d_pos_2)).
+%
+%tcf(i_0_109, plain, ~dt_string(d_pos_3)).
+%
+%tcf(i_0_110, plain, ~dt_string(d_pos_4)).
+%
+%tcf(i_0_71, plain, ![X2:obj]:((X2=i_a|X2=i_b|~named(X2)))).
+%
+%tcf(i_0_74, plain, ![X2:obj, X3:obj]:((p_s(X2,X3)|~p_r(X3,X2)))).
+%
+%tcf(i_0_75, plain, ![X2:obj, X3:obj]:((p_r(X2,X3)|~p_s(X3,X2)))).
+%
+%tcf(i_0_112, plain, ![X2:obj]:(p_r(X2,esk2_1(X2)))).
+%
+%tcf(i_0_31, plain, ![X1:dat]:((dt_int_ge1(X1)|dt_int_le0(X1)|~dt_integer(X1)))).
+%
+%tcf(i_0_111, plain, ![X2:obj]:(p_s(esk3_1(X2),esk2_1(X2)))).
+%
+%tcf(i_0_73, plain, ![X2:obj]:((p_r(X2,esk1_1(X2))|c_B(X2)))).
+%
+%tcf(i_0_83, plain, ![X2:obj, X3:obj, X4:obj]:((p_s(X2,esk4_1(X2))|~p_s(X3,X4)))).
+%
+%tcf(i_0_118, plain, ![X2:obj]:(p_s(X2,esk4_1(X2)))).
+%
+%tcf(i_0_120, plain, ![X2:obj]:(p_r(esk4_1(X2),X2))).
+%
+%tcf(i_0_117, plain, ![X2:obj]:((p_s(esk1_1(X2),X2)|c_B(X2)))).
+%%
+%tcf(i_0_79, plain, ![X2:obj, X3:obj, X4:obj, X5:obj]:((~dp_d(X2,lit_int_1)|~p_s(X3,X2)|~p_r(X4,X5)))).
+%
+%tcf(i_0_81, plain, ![X2:obj, X3:obj, X4:obj, X5:obj, X6:obj]:((X2=X3|~p_s(X4,X5)|~p_s(X6,X3)|~p_s(X6,X2)))).
+%
+%tcf(i_0_123, plain, ![X2:obj, X3:obj, X5:obj]:((X2=X3|~p_s(X5,X3)|~p_s(X5,X2)))).
+%
+%tcf(i_0_127, plain, ![X2:obj, X3:obj]:((X2=X3|~p_s(esk2_1(X3),X2)))).
+%
+%tcf(i_0_131, plain, ![X2:obj]:(esk4_1(esk2_1(X2))=X2)).
+%
+%tcf(i_0_128, plain, ![X2:obj, X3:obj]:((X2=esk4_1(X3)|~p_s(X3,X2)))).
+%
+%tcf(i_0_84, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X6:obj, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,X6),lit_int_0)|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X6,X2)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_135, plain, ![X2:obj]:(esk4_1(esk3_1(X2))=esk2_1(X2))).
+%
+%tcf(i_0_129, plain, ![X2:obj, X3:obj]:((X2=esk2_1(X3)|~p_s(esk3_1(X3),X2)))).
+%
+%tcf(i_0_136, plain, ![X2:obj]:((esk4_1(esk1_1(X2))=X2|c_B(X2)))).
+%
+%tcf(i_0_130, plain, ![X2:obj, X3:obj]:((X2=X3|c_B(X3)|~p_s(esk1_1(X3),X2)))).
+%%%%
+%tcf(i_0_137, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_147, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk2_1(X3)),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_150, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk1_1(X3)),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|c_B(X3)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_85, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj, X6:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(X6,esk6_5(X2,X3,X4,X1,X6))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X2)|~p_s(X6,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_151, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|p_r(X5,esk6_5(X2,X3,X4,X1,X5))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_155, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|p_r(esk2_1(X3),esk6_5(X2,X3,X4,X1,esk2_1(X3)))|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_148, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk5_5(X2,esk4_1(X3),X4,X1,esk2_1(X2)),lit_int_0)|dp_d(esk6_5(X2,esk4_1(X3),X4,X1,X3),lit_int_0)|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+%%%
+%tcf(i_0_156, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk5_5(X2,esk4_1(X3),X4,X1,esk2_1(X2)),lit_int_0)|p_r(X3,esk6_5(X2,esk4_1(X3),X4,X1,X3))|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+%%
+%tcf(i_0_158, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|p_r(esk1_1(X3),esk6_5(X2,X3,X4,X1,esk1_1(X3)))|c_B(X3)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%%
+%tcf(i_0_140, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_86, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj, X6:obj]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(X6,esk5_5(X2,X3,X4,X1,X6))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X6,X2)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_169, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,X3,X4,X1,esk2_1(X2)))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_173, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk2_1(X3)),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,X3,X4,X1,esk2_1(X2)))|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_165, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk2_1(X3)),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_176, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk1_1(X3)),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,X3,X4,X1,esk2_1(X2)))|c_B(X3)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_154, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|p_r(X5,esk6_5(X2,X3,X4,X1,X5))|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_177, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|p_r(esk2_1(X3),esk6_5(X2,X3,X4,X1,esk2_1(X3)))|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_149, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)),lit_int_0)|dp_d(esk5_5(X2,esk2_1(X3),X4,X1,esk2_1(X2)),lit_int_0)|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+%%
+%tcf(i_0_174, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk6_5(X2,esk4_1(X3),X4,X1,X3),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,esk4_1(X3),X4,X1,esk2_1(X2)))|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+%%
+%tcf(i_0_87, plain, ![X2:obj, X3:obj, X6:obj, X5:obj, X1:dat, X4:obj]:((X2=X3|p_r(X6,esk5_5(X2,X3,X5,X1,X6))|p_r(X4,esk6_5(X2,X3,X5,X1,X4))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X6,X2)|~p_s(X4,X3)|~named(X5)|~named(X3)|~named(X2)))).
+%%
+%tcf(i_0_138, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk4_1(X2)=X3|dp_d(esk6_5(esk4_1(X2),X3,X4,X1,X5),lit_int_0)|dp_d(esk5_5(esk4_1(X2),X3,X4,X1,X2),lit_int_0)|~dp_d(esk4_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk4_1(X2))|~named(X4)|~named(X3)))).
+%%%
+%tcf(i_0_152, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk4_1(X2)=X3|dp_d(esk5_5(esk4_1(X2),X3,X4,X1,X2),lit_int_0)|p_r(X5,esk6_5(esk4_1(X2),X3,X4,X1,X5))|~dp_d(esk4_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk4_1(X2))|~named(X4)|~named(X3)))).
+%%%
+%tcf(i_0_170, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk4_1(X2)=X3|dp_d(esk6_5(esk4_1(X2),X3,X4,X1,X5),lit_int_0)|p_r(X2,esk5_5(esk4_1(X2),X3,X4,X1,X2))|~dp_d(esk4_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk4_1(X2))|~named(X4)|~named(X3)))).
+%%
+%tcf(i_0_172, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,X3,X4,X1,esk1_1(X2)))|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_139, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk2_1(X2)=X3|dp_d(esk5_5(esk2_1(X2),X3,X4,X1,esk3_1(X2)),lit_int_0)|dp_d(esk6_5(esk2_1(X2),X3,X4,X1,X5),lit_int_0)|~dp_d(esk2_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk2_1(X2))|~named(X4)|~named(X3)))).
+%
+%tcf(i_0_193, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk2_1(X3)),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,X3,X4,X1,esk1_1(X2)))|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%%
+%tcf(i_0_157, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk5_5(X2,esk2_1(X3),X4,X1,esk2_1(X2)),lit_int_0)|p_r(esk3_1(X3),esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)))|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+%%
+%tcf(i_0_168, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk1_1(X3)),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|c_B(X3)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_175, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,esk2_1(X3),X4,X1,esk2_1(X2)))|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+%%
+%tcf(i_0_153, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk2_1(X2)=X3|dp_d(esk5_5(esk2_1(X2),X3,X4,X1,esk3_1(X2)),lit_int_0)|p_r(X5,esk6_5(esk2_1(X2),X3,X4,X1,X5))|~dp_d(esk2_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk2_1(X2))|~named(X4)|~named(X3)))).
+%%%
+%tcf(i_0_166, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk5_5(X2,esk4_1(X3),X4,X1,esk1_1(X2)),lit_int_0)|dp_d(esk6_5(X2,esk4_1(X3),X4,X1,X3),lit_int_0)|c_B(X2)|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+%%%
+%tcf(i_0_178, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk5_5(X2,esk4_1(X3),X4,X1,esk1_1(X2)),lit_int_0)|p_r(X3,esk6_5(X2,esk4_1(X3),X4,X1,X3))|c_B(X2)|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+%%
+%tcf(i_0_180, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|p_r(esk1_1(X3),esk6_5(X2,X3,X4,X1,esk1_1(X3)))|c_B(X3)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%
+%tcf(i_0_196, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk1_1(X3)),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,X3,X4,X1,esk1_1(X2)))|c_B(X3)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+%%
+%tcf(i_0_171, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk2_1(X2)=X3|dp_d(esk6_5(esk2_1(X2),X3,X4,X1,X5),lit_int_0)|p_r(esk3_1(X2),esk5_5(esk2_1(X2),X3,X4,X1,esk3_1(X2)))|~dp_d(esk2_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk2_1(X2))|~named(X4)|~named(X3)))).
+%%
+%tcf(i_0_167, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)),lit_int_0)|dp_d(esk5_5(X2,esk2_1(X3),X4,X1,esk1_1(X2)),lit_int_0)|c_B(X2)|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+%
+%tcf(i_0_179, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk5_5(X2,esk2_1(X3),X4,X1,esk1_1(X2)),lit_int_0)|p_r(esk3_1(X3),esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)))|c_B(X2)|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+%
+%tcf(i_0_194, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk6_5(X2,esk4_1(X3),X4,X1,X3),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,esk4_1(X3),X4,X1,esk1_1(X2)))|c_B(X2)|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+%%%%
+%tcf(i_0_195, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,esk2_1(X3),X4,X1,esk1_1(X2)))|c_B(X2)|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+%%
+% No proof found!
+% SZS status Satisfiable
+% Processed positive unit clauses:
+tcf(i_0_42, plain, dt_string(d_str_1)).
+tcf(i_0_43, plain, dt_string(d_str_2)).
+tcf(i_0_44, plain, dt_string(d_str_3)).
+tcf(i_0_34, plain, dt_int_le0(lit_int_0)).
+tcf(i_0_35, plain, dt_int_le0(d_neg_1)).
+tcf(i_0_36, plain, dt_int_le0(d_neg_2)).
+tcf(i_0_37, plain, dt_int_le0(d_neg_3)).
+tcf(i_0_38, plain, dt_int_ge1(lit_int_1)).
+tcf(i_0_39, plain, dt_int_ge1(d_pos_2)).
+tcf(i_0_40, plain, dt_int_ge1(d_pos_3)).
+tcf(i_0_41, plain, dt_int_ge1(d_pos_4)).
+tcf(i_0_76, plain, ![X2:obj]:(c_A(esk3_1(X2)))).
+tcf(i_0_93, plain, named(i_a)).
+tcf(i_0_94, plain, named(i_b)).
+tcf(i_0_78, plain, ![X2:obj]:(p_s(esk2_1(X2),X2))).
+tcf(i_0_77, plain, ![X2:obj]:(p_r(esk2_1(X2),esk3_1(X2)))).
+tcf(i_0_112, plain, ![X2:obj]:(p_r(X2,esk2_1(X2)))).
+tcf(i_0_111, plain, ![X2:obj]:(p_s(esk3_1(X2),esk2_1(X2)))).
+tcf(i_0_118, plain, ![X2:obj]:(p_s(X2,esk4_1(X2)))).
+tcf(i_0_120, plain, ![X2:obj]:(p_r(esk4_1(X2),X2))).
+tcf(i_0_131, plain, ![X2:obj]:(esk4_1(esk2_1(X2))=X2)).
+tcf(i_0_135, plain, ![X2:obj]:(esk4_1(esk3_1(X2))=esk2_1(X2))).
+
+% Processed negative unit clauses:
+tcf(i_0_51, plain, d_neg_1!=lit_int_0).
+tcf(i_0_52, plain, d_neg_2!=lit_int_0).
+tcf(i_0_54, plain, d_neg_2!=d_neg_1).
+tcf(i_0_53, plain, d_neg_3!=lit_int_0).
+tcf(i_0_55, plain, d_neg_3!=d_neg_1).
+tcf(i_0_56, plain, d_neg_3!=d_neg_2).
+tcf(i_0_57, plain, d_pos_2!=lit_int_1).
+tcf(i_0_58, plain, d_pos_3!=lit_int_1).
+tcf(i_0_60, plain, d_pos_3!=d_pos_2).
+tcf(i_0_59, plain, d_pos_4!=lit_int_1).
+tcf(i_0_61, plain, d_pos_4!=d_pos_2).
+tcf(i_0_62, plain, d_pos_4!=d_pos_3).
+tcf(i_0_63, plain, d_str_1!=d_str_2).
+tcf(i_0_64, plain, d_str_1!=d_str_3).
+tcf(i_0_65, plain, d_str_3!=d_str_2).
+tcf(i_0_66, plain, d_oth_1!=d_oth_2).
+tcf(i_0_67, plain, d_oth_3!=d_oth_1).
+tcf(i_0_68, plain, d_oth_3!=d_oth_2).
+tcf(i_0_88, plain, ~c_A(i_b)).
+tcf(i_0_46, plain, ~dt_integer(d_oth_1)).
+tcf(i_0_48, plain, ~dt_integer(d_oth_2)).
+tcf(i_0_50, plain, ~dt_integer(d_oth_3)).
+tcf(i_0_45, plain, ~dt_string(d_oth_1)).
+tcf(i_0_47, plain, ~dt_string(d_oth_2)).
+tcf(i_0_49, plain, ~dt_string(d_oth_3)).
+tcf(i_0_89, plain, ~dt_int_le0(lit_int_1)).
+tcf(i_0_90, plain, ~dt_int_le0(d_pos_2)).
+tcf(i_0_91, plain, ~dt_int_le0(d_pos_3)).
+tcf(i_0_92, plain, ~dt_int_le0(d_pos_4)).
+tcf(i_0_96, plain, ~dt_int_le0(d_oth_1)).
+tcf(i_0_97, plain, ~dt_int_le0(d_oth_2)).
+tcf(i_0_98, plain, ~dt_int_le0(d_oth_3)).
+tcf(i_0_99, plain, ~dt_string(lit_int_0)).
+tcf(i_0_100, plain, ~dt_string(d_neg_1)).
+tcf(i_0_101, plain, ~dt_string(d_neg_2)).
+tcf(i_0_102, plain, ~dt_string(d_neg_3)).
+tcf(i_0_104, plain, ~dt_int_ge1(d_oth_1)).
+tcf(i_0_105, plain, ~dt_int_ge1(d_oth_2)).
+tcf(i_0_106, plain, ~dt_int_ge1(d_oth_3)).
+tcf(i_0_107, plain, ~dt_string(lit_int_1)).
+tcf(i_0_108, plain, ~dt_string(d_pos_2)).
+tcf(i_0_109, plain, ~dt_string(d_pos_3)).
+tcf(i_0_110, plain, ~dt_string(d_pos_4)).
+
+% Processed non-unit clauses:
+tcf(i_0_33, plain, ![X1:dat]:((~dt_string(X1)|~dt_integer(X1)))).
+tcf(i_0_32, plain, ![X1:dat]:((~dt_int_ge1(X1)|~dt_int_le0(X1)))).
+tcf(i_0_70, plain, ![X2:obj]:((named(X2)|X2!=i_a))).
+tcf(i_0_69, plain, ![X2:obj]:((named(X2)|X2!=i_b))).
+tcf(i_0_30, plain, ![X1:dat]:((dt_integer(X1)|~dt_int_le0(X1)))).
+tcf(i_0_95, plain, ![X1:dat]:((~dt_int_le0(X1)|~dt_string(X1)))).
+tcf(i_0_29, plain, ![X1:dat]:((dt_integer(X1)|~dt_int_ge1(X1)))).
+tcf(i_0_103, plain, ![X1:dat]:((~dt_int_ge1(X1)|~dt_string(X1)))).
+tcf(i_0_71, plain, ![X2:obj]:((X2=i_a|X2=i_b|~named(X2)))).
+tcf(i_0_74, plain, ![X2:obj, X3:obj]:((p_s(X2,X3)|~p_r(X3,X2)))).
+tcf(i_0_75, plain, ![X2:obj, X3:obj]:((p_r(X2,X3)|~p_s(X3,X2)))).
+tcf(i_0_31, plain, ![X1:dat]:((dt_int_ge1(X1)|dt_int_le0(X1)|~dt_integer(X1)))).
+tcf(i_0_73, plain, ![X2:obj]:((p_r(X2,esk1_1(X2))|c_B(X2)))).
+tcf(i_0_117, plain, ![X2:obj]:((p_s(esk1_1(X2),X2)|c_B(X2)))).
+tcf(i_0_79, plain, ![X2:obj, X3:obj, X4:obj, X5:obj]:((~dp_d(X2,lit_int_1)|~p_s(X3,X2)|~p_r(X4,X5)))).
+tcf(i_0_123, plain, ![X2:obj, X3:obj, X4:obj]:((X2=X3|~p_s(X4,X3)|~p_s(X4,X2)))).
+tcf(i_0_127, plain, ![X2:obj, X3:obj]:((X2=X3|~p_s(esk2_1(X3),X2)))).
+tcf(i_0_128, plain, ![X2:obj, X3:obj]:((X2=esk4_1(X3)|~p_s(X3,X2)))).
+tcf(i_0_84, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj, X6:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,X5),lit_int_0)|dp_d(esk6_5(X2,X3,X4,X1,X6),lit_int_0)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X2)|~p_s(X6,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_129, plain, ![X2:obj, X3:obj]:((X2=esk2_1(X3)|~p_s(esk3_1(X3),X2)))).
+tcf(i_0_136, plain, ![X2:obj]:((esk4_1(esk1_1(X2))=X2|c_B(X2)))).
+tcf(i_0_130, plain, ![X2:obj, X3:obj]:((X2=X3|c_B(X3)|~p_s(esk1_1(X3),X2)))).
+tcf(i_0_137, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_147, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk2_1(X3)),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_150, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk1_1(X3)),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|c_B(X3)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_85, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj, X6:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(X6,esk6_5(X2,X3,X4,X1,X6))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X2)|~p_s(X6,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_151, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|p_r(X5,esk6_5(X2,X3,X4,X1,X5))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_155, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|p_r(esk2_1(X3),esk6_5(X2,X3,X4,X1,esk2_1(X3)))|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_148, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk5_5(X2,esk4_1(X3),X4,X1,esk2_1(X2)),lit_int_0)|dp_d(esk6_5(X2,esk4_1(X3),X4,X1,X3),lit_int_0)|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_156, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk5_5(X2,esk4_1(X3),X4,X1,esk2_1(X2)),lit_int_0)|p_r(X3,esk6_5(X2,esk4_1(X3),X4,X1,X3))|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_158, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk2_1(X2)),lit_int_0)|p_r(esk1_1(X3),esk6_5(X2,X3,X4,X1,esk1_1(X3)))|c_B(X3)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_140, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_86, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj, X6:obj]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(X6,esk5_5(X2,X3,X4,X1,X6))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X6,X2)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_169, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,X3,X4,X1,esk2_1(X2)))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_173, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk2_1(X3)),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,X3,X4,X1,esk2_1(X2)))|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_165, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk2_1(X3)),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_176, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk1_1(X3)),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,X3,X4,X1,esk2_1(X2)))|c_B(X3)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_154, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|p_r(X5,esk6_5(X2,X3,X4,X1,X5))|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_177, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|p_r(esk2_1(X3),esk6_5(X2,X3,X4,X1,esk2_1(X3)))|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_149, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)),lit_int_0)|dp_d(esk5_5(X2,esk2_1(X3),X4,X1,esk2_1(X2)),lit_int_0)|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_174, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk6_5(X2,esk4_1(X3),X4,X1,X3),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,esk4_1(X3),X4,X1,esk2_1(X2)))|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_87, plain, ![X2:obj, X3:obj, X4:obj, X5:obj, X1:dat, X6:obj]:((X2=X3|p_r(X4,esk5_5(X2,X3,X5,X1,X4))|p_r(X6,esk6_5(X2,X3,X5,X1,X6))|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X4,X2)|~p_s(X6,X3)|~named(X5)|~named(X3)|~named(X2)))).
+tcf(i_0_138, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk4_1(X2)=X3|dp_d(esk6_5(esk4_1(X2),X3,X4,X1,X5),lit_int_0)|dp_d(esk5_5(esk4_1(X2),X3,X4,X1,X2),lit_int_0)|~dp_d(esk4_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk4_1(X2))|~named(X4)|~named(X3)))).
+tcf(i_0_152, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk4_1(X2)=X3|dp_d(esk5_5(esk4_1(X2),X3,X4,X1,X2),lit_int_0)|p_r(X5,esk6_5(esk4_1(X2),X3,X4,X1,X5))|~dp_d(esk4_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk4_1(X2))|~named(X4)|~named(X3)))).
+tcf(i_0_170, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk4_1(X2)=X3|dp_d(esk6_5(esk4_1(X2),X3,X4,X1,X5),lit_int_0)|p_r(X2,esk5_5(esk4_1(X2),X3,X4,X1,X2))|~dp_d(esk4_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk4_1(X2))|~named(X4)|~named(X3)))).
+tcf(i_0_172, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,X5),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,X3,X4,X1,esk1_1(X2)))|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~p_s(X5,X3)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_139, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk2_1(X2)=X3|dp_d(esk5_5(esk2_1(X2),X3,X4,X1,esk3_1(X2)),lit_int_0)|dp_d(esk6_5(esk2_1(X2),X3,X4,X1,X5),lit_int_0)|~dp_d(esk2_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk2_1(X2))|~named(X4)|~named(X3)))).
+tcf(i_0_193, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk2_1(X3)),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,X3,X4,X1,esk1_1(X2)))|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_157, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk5_5(X2,esk2_1(X3),X4,X1,esk2_1(X2)),lit_int_0)|p_r(esk3_1(X3),esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)))|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_168, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk1_1(X3)),lit_int_0)|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|c_B(X3)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_175, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)),lit_int_0)|p_r(esk2_1(X2),esk5_5(X2,esk2_1(X3),X4,X1,esk2_1(X2)))|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_153, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk2_1(X2)=X3|dp_d(esk5_5(esk2_1(X2),X3,X4,X1,esk3_1(X2)),lit_int_0)|p_r(X5,esk6_5(esk2_1(X2),X3,X4,X1,X5))|~dp_d(esk2_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk2_1(X2))|~named(X4)|~named(X3)))).
+tcf(i_0_166, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk5_5(X2,esk4_1(X3),X4,X1,esk1_1(X2)),lit_int_0)|dp_d(esk6_5(X2,esk4_1(X3),X4,X1,X3),lit_int_0)|c_B(X2)|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_178, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk5_5(X2,esk4_1(X3),X4,X1,esk1_1(X2)),lit_int_0)|p_r(X3,esk6_5(X2,esk4_1(X3),X4,X1,X3))|c_B(X2)|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_180, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk5_5(X2,X3,X4,X1,esk1_1(X2)),lit_int_0)|p_r(esk1_1(X3),esk6_5(X2,X3,X4,X1,esk1_1(X3)))|c_B(X3)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_196, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=X3|dp_d(esk6_5(X2,X3,X4,X1,esk1_1(X3)),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,X3,X4,X1,esk1_1(X2)))|c_B(X3)|c_B(X2)|~dp_d(X3,X1)|~dp_d(X2,X1)|~named(X4)|~named(X3)|~named(X2)))).
+tcf(i_0_171, plain, ![X2:obj, X3:obj, X4:obj, X1:dat, X5:obj]:((esk2_1(X2)=X3|dp_d(esk6_5(esk2_1(X2),X3,X4,X1,X5),lit_int_0)|p_r(esk3_1(X2),esk5_5(esk2_1(X2),X3,X4,X1,esk3_1(X2)))|~dp_d(esk2_1(X2),X1)|~dp_d(X3,X1)|~p_s(X5,X3)|~named(esk2_1(X2))|~named(X4)|~named(X3)))).
+tcf(i_0_167, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)),lit_int_0)|dp_d(esk5_5(X2,esk2_1(X3),X4,X1,esk1_1(X2)),lit_int_0)|c_B(X2)|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_179, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk5_5(X2,esk2_1(X3),X4,X1,esk1_1(X2)),lit_int_0)|p_r(esk3_1(X3),esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)))|c_B(X2)|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_194, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk4_1(X3)|dp_d(esk6_5(X2,esk4_1(X3),X4,X1,X3),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,esk4_1(X3),X4,X1,esk1_1(X2)))|c_B(X2)|~dp_d(esk4_1(X3),X1)|~dp_d(X2,X1)|~named(esk4_1(X3))|~named(X4)|~named(X2)))).
+tcf(i_0_195, plain, ![X2:obj, X3:obj, X4:obj, X1:dat]:((X2=esk2_1(X3)|dp_d(esk6_5(X2,esk2_1(X3),X4,X1,esk3_1(X3)),lit_int_0)|p_r(esk1_1(X2),esk5_5(X2,esk2_1(X3),X4,X1,esk1_1(X2)))|c_B(X2)|~dp_d(esk2_1(X3),X1)|~dp_d(X2,X1)|~named(esk2_1(X3))|~named(X4)|~named(X2)))).
+
+% Unprocessed positive unit clauses:
+
+% Unprocessed negative unit clauses:
+
+% Unprocessed non-unit clauses:
+
+

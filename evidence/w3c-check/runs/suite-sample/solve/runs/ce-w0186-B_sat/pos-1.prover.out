@@ -1,0 +1,24 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for pos-1
+% SZS output start Proof for pos-1
+2. ! [X0] : ~ (((X0 = i_a) | (X0 = i_b)) & ? [X1] : ($true & c_B(X1))) [input ax_2 "suite-sample/problems/ce-w0186-B_sat/pos-1.p"]
+3. c_B(i_urn_w3c_check_witness1) & ~ $false [input ax_3 "suite-sample/problems/ce-w0186-B_sat/pos-1.p"]
+5. ! [X0] : ~ (((X0 = i_a) | (X0 = i_b)) & ? [X1] : c_B(X1)) [true_and_false_elimination 2]
+6. c_B(i_urn_w3c_check_witness1) [true_and_false_elimination 3]
+7. ! [X0] : (((i_a != X0) & (i_b != X0)) | ! [X1] : ~c_B(X1)) [ennf_transformation 5]
+8. i_b != X0 | ~c_B(X1) [cnf_transformation 7]
+10. c_B(i_urn_w3c_check_witness1) [cnf_transformation 6]
+12. ~c_B(X1) [equality_resolution 8]
+13. $false [resolution 12,10]
+% SZS output end Proof for pos-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 15 MB
+% Instructions burned: 37 (million)
+% ------------------------------
+% ------------------------------

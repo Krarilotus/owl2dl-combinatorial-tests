@@ -1,0 +1,257 @@
+key	test_type	w3c	prover	evidence	outcome	sources	names
+Bnode2somevaluesfrom	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=premise	renamed
+Bnode2somevaluesfrom	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=premise	renamed
+Chain2trans	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+Chain2trans	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+DisjointClasses-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=w3c-fs;anon=none	renamed
+DisjointClasses-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+DisjointClasses-2D002	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=w3c-fs;anon=none	renamed
+DisjointClasses-2D003	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=w3c-fs;anon=none	full-iri
+DisjointClasses-2D003	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+FS2RDF-2Ddifferent-2Dindividuals-2D2-2Dar	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=w3c-fs;anon=none	renamed
+FS2RDF-2Ddifferent-2Dindividuals-2D3-2Dar	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=w3c-fs;anon=none	full-iri
+FS2RDF-2Dno-2Dbuiltin-2Dprefixes-2Dar	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=w3c-fs;anon=none	full-iri
+FS2RDF-2Dsame-2Dindividual-2D2-2Dar	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=w3c-fs;anon=none	renamed
+Inconsistent_datatypes	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DAsymmetricProperty-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DBottomDataProperty-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DBottomObjectProperty-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DDisjointObjectProperties-2D001	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointObjectProperties-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointObjectProperties-2D002	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointObjectProperties-2D002	PositiveEntailmentTest	entailed	entailed	3 proofs	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointUnion-2D001	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DDisjointUnion-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DIrreflexiveProperty-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DNegativeObjectPropertyAssertion-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DObjectPropertyChain-2D001	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectPropertyChain-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D003	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D004	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+New-2DFeature-2DObjectPropertyChain-2DBJP-2D004	NegativeEntailmentTest	not entailed	not entailed	model unchecked	agree	premise=owlapi;nonconclusion=owlapi;anon=none	full-iri
+New-2DFeature-2DObjectQCR-2D001	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectQCR-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectQCR-2D002	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=w3c-fs;anon=none	full-iri
+New-2DFeature-2DObjectQCR-2D002	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	full-iri
+New-2DFeature-2DReflexiveProperty-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DReflexiveProperty-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+New-2DFeature-2DSelfRestriction-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DSelfRestriction-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+New-2DFeature-2DSelfRestriction-2D002	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=w3c-fs;anon=none	renamed
+New-2DFeature-2DSelfRestriction-2D002	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+New-2DFeature-2DTopObjectProperty-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=w3c-fs;anon=none	renamed
+Owl2-2Drl-2Danonymous-2Dindividual	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=premise	renamed
+Owl2-2Drl-2Dinvalid-2Dleftside-2Dallvaluesfrom	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Dleftside-2Dmaxcard	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Dmincard	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Doneof	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Drightside-2Dsomevaluesfrom	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dinvalid-2Drightside-2Dunionof	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+Owl2-2Drl-2Dinvalid-2Dunionof	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+Owl2-2Drl-2Drules-2Dfp-2DdifferentFrom	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+Owl2-2Drl-2Drules-2Dfp-2DdifferentFrom	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+Owl2-2Drl-2Drules-2Difp-2DdifferentFrom	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+Owl2-2Drl-2Drules-2Difp-2DdifferentFrom	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+Owl2-2Drl-2Dvalid-2Doneof	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+Owl2-2Drl-2Dvalid-2Drightside-2Dallvaluesfrom	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+Plus-2Dand-2Dminus-2D0-2Dintegers	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=w3c-fs;anon=none	renamed
+Somevaluesfrom2bnode	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI4.5-2D001	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI4.5-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI4.5-2D002	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI4.6-2D004	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI4.6-2D004	NegativeEntailmentTest	not entailed	not entailed	model unchecked	agree	premise=owlapi;nonconclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.2-2D002	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.2-2D002	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.2-2D003	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D004	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D004	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D005	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D006	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.2-2D006	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.24-2D003	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.24-2D003	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.24-2D004	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.24-2D004	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.26-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=premise	renamed
+TestCase-3AWebOnt-2DI5.26-2D002	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=premise	renamed
+TestCase-3AWebOnt-2DI5.26-2D003	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.26-2D004	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.26-2D005	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DI5.26-2D009	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.26-2D010	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.3-2D006	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=premise	renamed
+TestCase-3AWebOnt-2DI5.3-2D010	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2DI5.5-2D005	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DI5.8-2D011	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DNothing-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	renamed
+TestCase-3AWebOnt-2DOntology-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DOntology-2D001	PositiveEntailmentTest	entailed	entailed	4 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DRestriction-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DRestriction-2D002	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DSymmetricProperty-2D002	PositiveEntailmentTest	entailed	entailed	6 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DThing-2D003	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DThing-2D004	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DTransitiveProperty-2D002	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DTransitiveProperty-2D002	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DallValuesFrom-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DallValuesFrom-2D001	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DallValuesFrom-2D002	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D001	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D002	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D002	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D003	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D003	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D004	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dcardinality-2D004	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D002	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D003	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D004	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D005	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D006	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D007	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D008	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D009	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D010	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D011	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D012	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D013	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D014	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D015	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D016	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D017	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D018	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D019	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D020	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D021	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D022	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D023	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D024	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D025	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D026	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D027	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D028	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D029	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D030	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D031	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D032	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D033	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D034	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D040	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D101	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D102	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D103	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D104	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D105	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D106	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D107	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D108	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D109	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D110	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D111	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D201	PositiveEntailmentTest	entailed	entailed	9 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D205	PositiveEntailmentTest	entailed	entailed	9 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D207	PositiveEntailmentTest	entailed	entailed	4 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D208	PositiveEntailmentTest	entailed	entailed	45 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D209	NegativeEntailmentTest	not entailed	not entailed	model unchecked	agree	premise=owlapi;nonconclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D501	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D502	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D503	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D504	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D601	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D602	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D603	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D604	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D605	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D606	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D608	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D609	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D610	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D611	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D612	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D613	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D614	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D615	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D616	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D617	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D623	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D624	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D625	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D626	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D627	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D628	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D629	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D630	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D631	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D633	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D634	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D641	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D642	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D643	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D644	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D646	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D650	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=premise	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D661	PositiveEntailmentTest	entailed	entailed	9 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D665	PositiveEntailmentTest	entailed	entailed	9 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D667	PositiveEntailmentTest	entailed	entailed	4 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D901	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D901	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D902	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D902	NegativeEntailmentTest	not entailed	not entailed	model unchecked	agree	premise=owlapi;nonconclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D905	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Ddescription-2Dlogic-2D908	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdifferentFrom-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DdifferentFrom-2D001	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DdisjointWith-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DdisjointWith-2D001	PositiveEntailmentTest	entailed	entailed	3 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DdisjointWith-2D003	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D004	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D005	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D006	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D007	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D008	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DdisjointWith-2D009	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DequivalentClass-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D001	PositiveEntailmentTest	entailed	entailed	4 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D002	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D002	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D003	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D003	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D004	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D004	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D005	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D005	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=owlapi;nonconclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D006	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D006	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentClass-2D009	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DequivalentProperty-2D001	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D001	PositiveEntailmentTest	entailed	entailed	3 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D002	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D002	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D003	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D003	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D004	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DequivalentProperty-2D004	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DmaxCardinality-2D001	InconsistencyTest	inconsistent	inconsistent	proof	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2Dmiscellaneous-2D102	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dmiscellaneous-2D103	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2Dmiscellaneous-2D303	ConsistencyTest	consistent	no answer	cons-1:no-answer	no answer	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DoneOf-2D001	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DsomeValuesFrom-2D003	ConsistencyTest	consistent	consistent	model confirmed	agree	premise=owlapi;anon=none	renamed
+TestCase-3AWebOnt-2DunionOf-2D003	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DunionOf-2D003	PositiveEntailmentTest	entailed	entailed	2 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DunionOf-2D004	ConsistencyTest	consistent	consistent	model unchecked	agree	premise=owlapi;anon=none	full-iri
+TestCase-3AWebOnt-2DunionOf-2D004	PositiveEntailmentTest	entailed	entailed	4 proofs	agree	premise=owlapi;conclusion=owlapi;anon=none	full-iri

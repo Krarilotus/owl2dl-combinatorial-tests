@@ -1,0 +1,116 @@
+$ /work/Konclude/Release/Konclude owllinkfile -w 1 -i /work/c/ce-w0034-Top_sub_A-request.xml -o /out/seven-head/owllink/ce-w0034-Top_sub_A-a2-response.xml
+{info} 01:36:55:358 >> Starting Konclude ... 
+{info} 01:36:55:358 >> Konclude - Uni Ulm Parallel Reasoner
+{info} 01:36:55:358 >> Reasoner for the SROIQV(D) Description Logic, 64-bit, Version v0.7.0-1139 - 867b65da (Dec 16 2026)
+
+{info} 01:36:55:358 >> glibc malloc tuned: trim threshold 1024 MB, top pad 256 MB, mmap threshold 32 MB
+{info} 01:36:55:360 >> Processing OWLlink request from file '/work/c/ce-w0034-Top_sub_A-request.xml'.
+{info} 01:36:55:360 >> Initializing reasoner. Creating calculation context.
+{info} 01:36:55:362 >> Reasoner initialized with 1 processing unit(s).
+{info} 01:36:55:365 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:366 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:369 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:369 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:370 >> Finished preprocessing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:372 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{warning} 01:36:55:372 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:372 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:372 >> Query 'UnnamedConsistencyQuery' processed in '0' ms.
+{info} 01:36:55:374 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:375 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:375 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:375 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:376 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'No'.
+
+{info} 01:36:55:376 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:36:55:376 >> Up to now calculation computing time: 1 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:377 >> Finished preprocessing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:378 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:379 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:380 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:381 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:381 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:382 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'No'.
+
+{info} 01:36:55:382 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:36:55:382 >> Up to now calculation computing time: 2 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:383 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:384 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:385 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:386 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:386 >> Finished precomputing in 2 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:386 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:387 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:36:55:387 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:36:55:387 >> Up to now calculation computing time: 3 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:388 >> Finished preprocessing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:389 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:390 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:391 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:392 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:392 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:392 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:36:55:392 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '0' ms.
+{info} 01:36:55:393 >> Up to now calculation computing time: 4 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:393 >> Finished preprocessing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:394 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:395 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:397 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:397 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:397 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:397 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:36:55:398 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:36:55:398 >> Up to now calculation computing time: 5 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:399 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:399 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:401 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:402 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:402 >> Finished precomputing in 2 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:402 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:403 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'SubClassOf'-axiom entailed?' answered with 'No'.
+
+{info} 01:36:55:403 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:36:55:403 >> Up to now calculation computing time: 5 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:404 >> Finished preprocessing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:405 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:406 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:407 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:408 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:408 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:408 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'ClassAssertion'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:36:55:408 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '0' ms.
+{info} 01:36:55:409 >> Up to now calculation computing time: 6 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:410 >> Finished preprocessing in 4 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:411 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:412 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:413 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:413 >> Finished precomputing in 2 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:414 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:414 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'ClassAssertion'-axiom entailed?' answered with 'No'.
+
+{info} 01:36:55:414 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '1' ms.
+{info} 01:36:55:414 >> Up to now calculation computing time: 7 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:415 >> Finished preprocessing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:416 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{info} 01:36:55:418 >> Preprocessing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{warning} 01:36:55:418 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:419 >> Finished precomputing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:419 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:419 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'ClassAssertion'-axiom entailed?' answered with 'Yes'.
+
+{info} 01:36:55:419 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '0' ms.
+{info} 01:36:55:419 >> Up to now calculation computing time: 8 ms, calculation memory consumption: 260 KByte.
+{info} 01:36:55:421 >> Finished preprocessing in 3 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:422 >> Precomputing ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A', expressiveness 'SOI'.
+{warning} 01:36:55:423 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:424 >> Finished precomputing in 2 ms for ontology 'http://konclude.test/kb/ce-w0034-Top_sub_A'.
+{info} 01:36:55:424 >> Processing Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query'.
+{info} 01:36:55:424 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed. Question 'Is 'ClassAssertion'-axiom entailed?' answered with 'No'.
+
+{info} 01:36:55:424 >> Query 'http://konclude.test/kb/ce-w0034-Top_sub_A KB-Query' processed in '0' ms.
+{info} 01:36:55:424 >> Up to now calculation computing time: 9 ms, calculation memory consumption: 260 KByte.
+rc=0

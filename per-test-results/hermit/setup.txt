@@ -1,0 +1,79 @@
+### hermit-0/hermit-0.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/hermit-0/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar hermit {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/hermit-0/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/hermit-0/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar hermit {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/hermit-0/coverage
+
+### hermit-0/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### hermit-0/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### hermit-0/cgroup-memory-max.txt
+19327352832
+
+### hermit-0/nproc.txt
+16
+
+### hermit-0/source-sha256.txt
+7620b78a53ac148eb5ac181eb9eccd72aef88ee0ec6fabaf7ea9ee71b77a2356  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### hermit-0/hermit-0.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 8354 tests on 1239 ontologies
+/suite/manifests/gold-coverage.ofn: kept 13981 tests on 1676 ontologies
+
+### hermit-0/container.txt
+2026-12-13T03:38:10Z apt-python3 exit 0
+2026-12-13T03:38:11Z sha256sum-check exit 0
+2026-12-13T03:38:31Z mvn-package exit 0
+2026-12-13T03:52:45Z arm hermit-0/counterexample exit 0 seconds 854
+2026-12-13T04:20:39Z arm hermit-0/coverage exit 0 seconds 1674
+2026-12-13T04:20:39Z DONE
+
+### hermit-0/wall-times.tsv
+hermit-0/counterexample	0	854
+hermit-0/coverage	0	1674
+
+### hermit-1/hermit-1.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/hermit-1/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar hermit {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/hermit-1/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/hermit-1/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar hermit {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/hermit-1/coverage
+
+### hermit-1/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### hermit-1/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### hermit-1/cgroup-memory-max.txt
+19327352832
+
+### hermit-1/nproc.txt
+32
+
+### hermit-1/source-sha256.txt
+9df865159894709d8b93ccf344745c387916ac46103c643d0106252a137c88de  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### hermit-1/hermit-1.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 8360 tests on 1245 ontologies
+/suite/manifests/gold-coverage.ofn: kept 13974 tests on 1675 ontologies
+
+### hermit-1/container.txt
+2026-12-13T03:54:49Z apt-python3 exit 0
+2026-12-13T03:54:50Z sha256sum-check exit 0
+2026-12-13T03:55:10Z mvn-package exit 0
+2026-12-13T04:10:40Z arm hermit-1/counterexample exit 0 seconds 930
+2026-12-13T04:41:34Z arm hermit-1/coverage exit 0 seconds 1854
+2026-12-13T04:41:34Z DONE
+
+### hermit-1/wall-times.tsv
+hermit-1/counterexample	0	930
+hermit-1/coverage	0	1854

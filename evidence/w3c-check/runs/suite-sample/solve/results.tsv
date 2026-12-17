@@ -1,0 +1,323 @@
+key	problem	verdict	evidence	prover_rc	prover_szs	prover_secs	prover_maxrss_kb	prover_stopped	fmb_rc	fmb_szs	fmb_secs	fmb_maxrss_kb	fmb_stopped	fmb2_rc	fmb2_szs	fmb2_secs	fmb2_maxrss_kb	fmb2_stopped
+cov-c2250-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14632		0	Unsatisfiable	0.05	14760						
+cov-c3098-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14632		0	Unsatisfiable	0.05	14632						
+cov-c2171-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1058-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0602-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0105-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1401-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2308-A_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1564-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0098-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1261-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1739-Top_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2464-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0089-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1543-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2055-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0974-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1261-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0995-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0329-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2080-B_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0361-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0995-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1064-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		1	GaveUp	0.05	14760						
+cov-c0438-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2199-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1856-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1728-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1259-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1795-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0960-A_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0217-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0536-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2944-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1739-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1974-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0884-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0205-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0814-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2055-Top_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0098-A_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0098-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1259-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2508-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2643-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1424-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		1	GaveUp	0.05	14760						
+cov-c0393-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2276-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1791-B_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0827-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1866-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0813-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0382-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0365-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0974-A_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1019-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2159-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c2719-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1058-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c1019-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		0	Unsatisfiable	0.05	14760						
+cov-c0890-B_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14760		-9		0.05	14760	stopped					
+cov-c1188-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c2080-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c0000-b_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c0105-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c0910-a_in_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c0382-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c1606-A_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c0417-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c1719-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	14888		0	Unsatisfiable	0.05	14888						
+cov-c1056-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	14888		0	Satisfiable	0.15	22888						
+cov-c1387-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	14888		0	Satisfiable	0.05	14888						
+cov-c2066-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.45	57816						
+cov-c1704-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0967-B_sat	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2833-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2358-b_in_B	neg-1	consistent	model	-9		0.05	16104	stopped	0	Satisfiable	0.05	15016						
+cov-c3309-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c1866-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c1277-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2392-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c3016-B_sub_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0550-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0877-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0032-a_in_B	neg-1	consistent	model	-9		0.15	25960	stopped	0	Satisfiable	0.15	17768						
+cov-c1434-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.1	16232						
+cov-c1072-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2258-b_in_A	neg-1	consistent	model	-9		0.1	16024	stopped	0	Satisfiable	0.1	15016						
+cov-c2183-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0331-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0672-Top_sub_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2175-Top_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2341-B_sat	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2157-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0582-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.2	24552						
+cov-c1085-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2724-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0571-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0868-B_sat	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c1246-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2112-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2695-Top_sub_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.5	15016						
+cov-c0998-Top_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c1920-B_sub_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c1855-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.1	15720						
+cov-c2762-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c0360-A_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c1126-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2848-A_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c3118-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c3332-b_in_B	neg-1	consistent	model	0	Satisfiable	0.1	17700		0	Satisfiable	0.65	55720						
+cov-c3153-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2785-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15016		0	Satisfiable	0.05	15016						
+cov-c2506-A_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c2252-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c0955-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c3119-B_sub_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c2444-B_sub_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c1661-A_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c3207-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c0334-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c2680-A_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c3345-a_in_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+cov-c2684-Top_sub_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c1219-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.1	17896						
+cov-c2813-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c3159-b_in_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+cov-c0697-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c3294-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c2082-Top_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c0834-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.1	15656						
+cov-c1230-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c3018-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c2142-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c3014-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c1920-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c1688-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+cov-c1413-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.1	15656						
+ce-w0932-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1779-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0656-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w2114-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1098-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w2115-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1870-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0619-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1103-A_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0547-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0481-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1547-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w2000-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1734-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0406-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1391-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1647-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1172-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1024-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1095-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1852-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0436-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0349-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0107-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1373-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0344-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0154-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1163-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0054-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0142-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0024-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1104-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0395-B_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0395-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1171-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w2285-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1485-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0899-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1829-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1341-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0620-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0970-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0451-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0485-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		-9		0.05	15656	stopped					
+ce-w1644-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0517-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1168-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0023-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0745-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1492-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0024-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1111-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1990-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0396-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0130-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0667-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0186-B_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0812-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1111-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1549-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w2043-A_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0105-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1373-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1486-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1022-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1391-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1610-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0185-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0928-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1749-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0206-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0317-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1774-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0122-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		-9		0.05	15656	stopped					
+ce-w0455-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0515-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0740-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0414-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0578-A_sat	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1173-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1275-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1519-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0450-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0037-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1058-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0516-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0047-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0145-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0020-A_sub_B	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0816-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0380-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1205-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0070-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0810-Top_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1702-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1052-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0120-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1676-B_sub_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w1992-a_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0145-b_in_A	pos-1	inconsistent	proof	0	Unsatisfiable	0.05	15656		0	Unsatisfiable	0.05	15656						
+ce-w0581-Top_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0243-a_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1951-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0914-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0070-A_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1507-A_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0203-B_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0718-B_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1825-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0828-Top_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0621-a_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0904-A_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0659-B_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0013-b_in_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1358-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0563-b_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0200-B_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w2157-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1698-B_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0217-A_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0231-b_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0214-a_in_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1430-B_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0616-Top_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1076-Top_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0748-A_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0096-B_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1114-A_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w2145-A_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1010-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0131-B_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1798-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1525-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0179-B_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0773-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1361-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0226-Top_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0857-a_in_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0785-a_in_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1990-a_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1658-b_in_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0641-B_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1564-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0646-a_in_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1004-Top_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1866-a_in_A	neg-1	consistent	model	-9		0.05	15656	stopped	0	Satisfiable	0.05	15656						
+ce-w0573-b_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0968-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0915-b_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1616-A_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1626-Top_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1175-Top_sub_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0153-B_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1886-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0759-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0648-A_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0506-b_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0692-A_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1477-B_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0659-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0150-Top_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1520-B_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0178-a_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0758-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1897-B_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0466-a_in_A	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1663-B_sat	neg-1	consistent	model	-9		0.05	15656	stopped	0	Satisfiable	0.05	15656						
+ce-w1504-b_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0969-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w0203-A_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1490-b_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1658-A_sat	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0428-Top_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0021-Top_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0097-b_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1880-A_sub_B	neg-1	consistent	model	-9		0.05	15656	stopped	0	Satisfiable	0.05	15656						
+ce-w0810-a_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1075-B_sub_A	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0377-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w2048-A_sat	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1194-a_in_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w0828-A_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	
+ce-w1067-a_in_B	neg-1	consistent	model	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656						
+ce-w1032-A_sub_B	neg-1	consistent	model2	0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656		0	Satisfiable	0.05	15656	

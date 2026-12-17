@@ -1,0 +1,321 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for neg-1
+% SZS output start Saturation.
+cnf(u209,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK1(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK1(sK4(X0)) = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u130,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = sK1(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK1(sK4(X0)) = X1 | sK6(sK4(X0)) = X1)).
+
+cnf(u37,axiom,
+    (~p_r(X0,X1) | p_r(X0,sK6(X0)) | sK4(X1) = X0 | sP0(sK4(X1)))).
+
+cnf(u114,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = sK1(sK4(X0)) | sK1(sK4(X0)) = X1 | sK6(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u51,axiom,
+    (sP0(sK4(sK2(X0))) | p_r(X0,sK5(X0)) | sK4(sK2(X0)) = X0 | ~sP0(X0))).
+
+cnf(u269,axiom,
+    (p_r(X0,sK7(X0)) | sK4(sK2(X0)) = X0 | ~sP0(X0))).
+
+cnf(u22,axiom,
+    (~p_r(X6,X0) | ~p_r(X5,X0) | p_r(X5,sK6(X5)) | X5 = X6 | sP0(X6))).
+
+cnf(u128,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = X0 | sP0(sK4(sK1(sK4(X0)))) | X0 = X1 | sK6(sK4(X0)) = X1)).
+
+cnf(u100,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK2(sK4(X0))) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = X0 | sP0(sK4(sK2(sK4(X0)))) | X0 = X1 | sK6(sK4(X0)) = X1)).
+
+cnf(u264,axiom,
+    (p_r(X0,sK5(X0)) | sK4(sK3(X0)) = X0 | ~sP0(X0))).
+
+cnf(u27,axiom,
+    (~p_r(sK4(X0),X4) | X2 = X4 | X3 = X4 | ~p_r(sK4(X0),X2) | ~p_r(sK4(X0),X3) | X2 = X3)).
+
+cnf(u71,axiom,
+    (~p_r(sK4(X1),X2) | X1 = X2 | ~p_r(sK4(X1),X0) | X0 = X1 | X0 = X2)).
+
+cnf(u112,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK1(sK4(X0)) | sK1(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u45,axiom,
+    (~p_r(X0,X1) | p_r(X0,sK5(X0)) | sK4(X1) = X0 | sP0(sK4(X1)))).
+
+cnf(u73,axiom,
+    (~p_r(sK4(X1),X2) | sK2(sK4(X1)) = X2 | ~p_r(sK4(X1),X0) | sK2(sK4(X1)) = X0 | X0 = X2 | ~sP0(sK4(X1)))).
+
+cnf(u194,axiom,
+    (~p_r(sK4(X0),X2) | sK4(X0) = sK4(sK2(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = X1 | sK5(sK4(X0)) = X2 | ~p_r(sK4(X0),X1) | sP0(sK4(sK2(sK4(X0)))) | X1 = X2)).
+
+cnf(u146,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = sK2(sK4(X0)) | sK2(sK4(X0)) = X1 | sK6(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK4(X0) = sK4(sK1(sK4(X0))))).
+
+cnf(u101,axiom,
+    (~p_r(sK4(X0),X2) | sK4(X0) = sK4(sK2(sK4(X0))) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = X1 | sK6(sK4(X0)) = X2 | ~p_r(sK4(X0),X1) | sP0(sK4(sK2(sK4(X0)))) | X1 = X2)).
+
+cnf(u129,axiom,
+    (~p_r(sK4(X0),X2) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = X1 | sK6(sK4(X0)) = X2 | ~p_r(sK4(X0),X1) | sP0(sK4(sK1(sK4(X0)))) | X1 = X2)).
+
+cnf(u178,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = sK3(sK4(X0)) | sK3(sK4(X0)) = X1 | sK6(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u111,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK1(sK4(X0)) | sK1(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u24,axiom,
+    (sK6(X5) != sK7(X5) | ~p_r(X5,X0) | X5 = X6 | ~p_r(X6,X0) | sP0(X6))).
+
+cnf(u113,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK1(sK4(X0)) | sK1(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK4(X0) = sK4(sK1(sK4(X0))))).
+
+cnf(u34,axiom,
+    (sP0(sK4(sK3(X0))) | p_r(X0,sK7(X0)) | sK4(sK3(X0)) = X0 | ~sP0(X0))).
+
+cnf(u197,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK2(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK3(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK3(sK4(X0)) = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u272,axiom,
+    (p_r(X0,sK7(X0)) | sK4(sK1(X0)) = X0 | ~sP0(X0))).
+
+cnf(u227,axiom,
+    (sP0(sK4(sK1(sK4(X0)))) | sK7(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK7(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK1(sK4(X0))))).
+
+cnf(u174,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK3(sK4(X0)) | sK3(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u91,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = X0 | X0 = X1 | sK7(sK4(X0)) = X1 | sP0(sK4(sK2(sK4(X0)))) | sK4(X0) = sK4(sK2(sK4(X0))) | ~sP0(sK4(X0)))).
+
+cnf(u20,axiom,
+    (sK1(X0) != sK2(X0) | ~sP0(X0))).
+
+cnf(u176,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK3(sK4(X0)) | sK3(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK4(X0) = sK4(sK1(sK4(X0))))).
+
+cnf(u230,axiom,
+    (sP0(sK4(sK1(sK4(X0)))) | sK6(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK1(sK4(X0))))).
+
+cnf(u76,axiom,
+    (~p_r(sK4(X1),X2) | sK7(sK4(X1)) = X2 | ~p_r(sK4(X1),X0) | sK7(sK4(X1)) = X0 | X0 = X2 | sP0(sK4(sK2(sK4(X1)))) | sK4(X1) = sK4(sK2(sK4(X1))) | ~sP0(sK4(X1)))).
+
+cnf(u232,axiom,
+    (sP0(sK4(sK2(sK4(X0)))) | sK5(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u42,axiom,
+    (sP0(sK4(sK3(X0))) | p_r(X0,sK6(X0)) | sK4(sK3(X0)) = X0 | ~sP0(X0))).
+
+cnf(u193,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK2(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = X0 | sP0(sK4(sK2(sK4(X0)))) | X0 = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u175,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK3(sK4(X0)) | sK3(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u88,axiom,
+    (~p_r(sK4(X0),X1) | sK3(sK4(X0)) = X0 | X0 = X1 | sK3(sK4(X0)) = X1 | ~sP0(sK4(X0)))).
+
+cnf(u21,axiom,
+    (~p_r(X6,X0) | ~p_r(X5,X0) | p_r(X5,sK7(X5)) | X5 = X6 | sP0(X6))).
+
+cnf(u212,axiom,
+    (~sP0(sK4(X0)) | sK3(sK4(X0)) = X0 | sK1(sK4(X0)) = X0)).
+
+cnf(u207,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = X0 | sP0(sK4(sK1(sK4(X0)))) | X0 = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u265,axiom,
+    (p_r(X0,sK6(X0)) | sK4(sK3(X0)) = X0 | ~sP0(X0))).
+
+cnf(u238,axiom,
+    (~sP0(sK4(X0)))).
+
+cnf(u84,axiom,
+    (~p_r(sK4(X0),X2) | sK4(X0) = sK4(sK3(sK4(X0))) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = X1 | sK6(sK4(X0)) = X2 | ~p_r(sK4(X0),X1) | sP0(sK4(sK3(sK4(X0)))) | X1 = X2)).
+
+cnf(u44,axiom,
+    (sP0(sK4(sK1(X0))) | p_r(X0,sK6(X0)) | sK4(sK1(X0)) = X0 | ~sP0(X0))).
+
+cnf(u29,axiom,
+    (~p_r(X0,X1) | p_r(X0,sK7(X0)) | sK4(X1) = X0 | sP0(sK4(X1)))).
+
+cnf(u229,axiom,
+    (sP0(sK4(sK2(sK4(X0)))) | sK6(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u150,axiom,
+    (~p_r(sK4(X0),X1) | sK2(sK4(X0)) = X1 | sK3(sK4(X0)) = X1 | ~sP0(sK4(X0)))).
+
+cnf(u196,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK2(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK2(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK2(sK4(X0)) = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u271,axiom,
+    (p_r(X0,sK6(X0)) | sK4(sK1(X0)) = X0 | ~sP0(X0))).
+
+cnf(u162,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK3(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK2(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK2(sK4(X0)) = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u180,axiom,
+    (~p_r(sK4(X0),X1) | sK5(sK4(X0)) = sK3(sK4(X0)) | sK3(sK4(X0)) = X1 | sK5(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u18,axiom,
+    (sK2(X0) != sK3(X0) | ~sP0(X0))).
+
+cnf(u266,axiom,
+    (p_r(X0,sK7(X0)) | sK4(sK3(X0)) = X0 | ~sP0(X0))).
+
+cnf(u268,axiom,
+    (p_r(X0,sK6(X0)) | sK4(sK2(X0)) = X0 | ~sP0(X0))).
+
+cnf(u75,axiom,
+    (~p_r(sK4(X1),X2) | sK7(sK4(X1)) = X2 | ~p_r(sK4(X1),X0) | sK7(sK4(X1)) = X0 | X0 = X2 | sP0(sK4(sK1(sK4(X1)))) | sK4(X1) = sK4(sK1(sK4(X1))) | ~sP0(sK4(X1)))).
+
+cnf(u160,axiom,
+    (~p_r(sK4(X0),X2) | sK4(X0) = sK4(sK3(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = X1 | sK5(sK4(X0)) = X2 | ~p_r(sK4(X0),X1) | sP0(sK4(sK3(sK4(X0)))) | X1 = X2)).
+
+cnf(u17,axiom,
+    (p_r(X0,sK1(X0)) | ~sP0(X0))).
+
+cnf(u16,axiom,
+    (p_r(X0,sK2(X0)) | ~sP0(X0))).
+
+cnf(u211,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK3(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK3(sK4(X0)) = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u26,axiom,
+    (sK5(X5) != sK6(X5) | ~p_r(X5,X0) | X5 = X6 | ~p_r(X6,X0) | sP0(X6))).
+
+cnf(u226,axiom,
+    (sP0(sK4(sK2(sK4(X0)))) | sK7(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK7(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u159,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK3(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = X0 | sP0(sK4(sK3(sK4(X0)))) | X0 = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u72,axiom,
+    (~p_r(sK4(X1),X2) | sK1(sK4(X1)) = X2 | ~p_r(sK4(X1),X0) | sK1(sK4(X1)) = X0 | X0 = X2 | ~sP0(sK4(X1)))).
+
+cnf(u161,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK3(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK1(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK1(sK4(X0)) = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u15,axiom,
+    (p_r(X0,sK3(X0)) | ~sP0(X0))).
+
+cnf(u177,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = sK3(sK4(X0)) | sK3(sK4(X0)) = X1 | sK6(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u23,axiom,
+    (~p_r(X6,X0) | ~p_r(X5,X0) | p_r(X5,sK5(X5)) | X5 = X6 | sP0(X6))).
+
+cnf(u115,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = sK1(sK4(X0)) | sK1(sK4(X0)) = X1 | sK6(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u52,axiom,
+    (sP0(sK4(sK1(X0))) | p_r(X0,sK5(X0)) | sK4(sK1(X0)) = X0 | ~sP0(X0))).
+
+cnf(u195,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK2(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK1(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK1(sK4(X0)) = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u90,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = X0 | X0 = X1 | sK7(sK4(X0)) = X1 | sP0(sK4(sK1(sK4(X0)))) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)))).
+
+cnf(u270,axiom,
+    (p_r(X0,sK5(X0)) | sK4(sK1(X0)) = X0 | ~sP0(X0))).
+
+cnf(u179,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = sK3(sK4(X0)) | sK3(sK4(X0)) = X1 | sK6(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK4(X0) = sK4(sK1(sK4(X0))))).
+
+cnf(u25,axiom,
+    (sK5(X5) != sK7(X5) | ~p_r(X5,X0) | X5 = X6 | ~p_r(X6,X0) | sP0(X6))).
+
+cnf(u225,axiom,
+    (sP0(sK4(sK3(sK4(X0)))) | sK7(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK7(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u35,axiom,
+    (sP0(sK4(sK2(X0))) | p_r(X0,sK7(X0)) | sK4(sK2(X0)) = X0 | ~sP0(X0))).
+
+cnf(u120,axiom,
+    (~p_r(sK4(X0),X1) | sK1(sK4(X0)) = X1 | sK2(sK4(X0)) = X1 | ~sP0(sK4(X0)))).
+
+cnf(u267,axiom,
+    (p_r(X0,sK5(X0)) | sK4(sK2(X0)) = X0 | ~sP0(X0))).
+
+cnf(u28,axiom,
+    (p_r(sK4(X0),X0))).
+
+cnf(u119,axiom,
+    (~p_r(sK4(X0),X1) | sK1(sK4(X0)) = X1 | sK3(sK4(X0)) = X1 | ~sP0(sK4(X0)))).
+
+cnf(u142,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK2(sK4(X0)) | sK2(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u231,axiom,
+    (sP0(sK4(sK3(sK4(X0)))) | sK5(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u144,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = sK2(sK4(X0)) | sK2(sK4(X0)) = X1 | sK6(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u77,axiom,
+    (~p_r(sK4(X1),X2) | sK7(sK4(X1)) = X2 | ~p_r(sK4(X1),X0) | sK7(sK4(X1)) = X0 | X0 = X2 | sP0(sK4(sK3(sK4(X1)))) | sK4(X1) = sK4(sK3(sK4(X1))) | ~sP0(sK4(X1)))).
+
+cnf(u233,axiom,
+    (sP0(sK4(sK1(sK4(X0)))) | sK5(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK1(sK4(X0))))).
+
+cnf(u43,axiom,
+    (sP0(sK4(sK2(X0))) | p_r(X0,sK6(X0)) | sK4(sK2(X0)) = X0 | ~sP0(X0))).
+
+cnf(u87,axiom,
+    (~p_r(sK4(X0),X1) | sK2(sK4(X0)) = X0 | X0 = X1 | sK2(sK4(X0)) = X1 | ~sP0(sK4(X0)))).
+
+cnf(u89,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = X0 | X0 = X1 | sK6(sK4(X0)) = X1 | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))) | ~sP0(sK4(X0)))).
+
+cnf(u210,axiom,
+    (~p_r(sK4(X0),X1) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = sK2(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK2(sK4(X0)) = X1 | sK5(sK4(X0)) = X1)).
+
+cnf(u143,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK2(sK4(X0)) | sK2(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK1(sK4(X0)))) | sK4(X0) = sK4(sK1(sK4(X0))))).
+
+cnf(u228,axiom,
+    (sP0(sK4(sK3(sK4(X0)))) | sK6(sK4(X0)) = sK3(sK4(X0)) | ~sP0(sK4(X0)) | sK6(sK4(X0)) = sK1(sK4(X0)) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u145,axiom,
+    (~p_r(sK4(X0),X1) | sK6(sK4(X0)) = sK2(sK4(X0)) | sK2(sK4(X0)) = X1 | sK6(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK2(sK4(X0)))) | sK4(X0) = sK4(sK2(sK4(X0))))).
+
+cnf(u50,axiom,
+    (sP0(sK4(sK3(X0))) | p_r(X0,sK5(X0)) | sK4(sK3(X0)) = X0 | ~sP0(X0))).
+
+cnf(u19,axiom,
+    (sK1(X0) != sK3(X0) | ~sP0(X0))).
+
+cnf(u86,axiom,
+    (~p_r(sK4(X0),X1) | sK1(sK4(X0)) = X0 | X0 = X1 | sK1(sK4(X0)) = X1 | ~sP0(sK4(X0)))).
+
+cnf(u208,axiom,
+    (~p_r(sK4(X0),X2) | sK4(X0) = sK4(sK1(sK4(X0))) | ~sP0(sK4(X0)) | sK5(sK4(X0)) = X1 | sK5(sK4(X0)) = X2 | ~p_r(sK4(X0),X1) | sP0(sK4(sK1(sK4(X0)))) | X1 = X2)).
+
+cnf(u141,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = sK2(sK4(X0)) | sK2(sK4(X0)) = X1 | sK7(sK4(X0)) = X1 | ~sP0(sK4(X0)) | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))))).
+
+cnf(u36,axiom,
+    (sP0(sK4(sK1(X0))) | p_r(X0,sK7(X0)) | sK4(sK1(X0)) = X0 | ~sP0(X0))).
+
+cnf(u74,axiom,
+    (~p_r(sK4(X1),X2) | sK3(sK4(X1)) = X2 | ~p_r(sK4(X1),X0) | sK3(sK4(X1)) = X0 | X0 = X2 | ~sP0(sK4(X1)))).
+
+cnf(u92,axiom,
+    (~p_r(sK4(X0),X1) | sK7(sK4(X0)) = X0 | X0 = X1 | sK7(sK4(X0)) = X1 | sP0(sK4(sK3(sK4(X0)))) | sK4(X0) = sK4(sK3(sK4(X0))) | ~sP0(sK4(X0)))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define c_A(X0) := $false
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.011 s
+% Peak memory usage: 15 MB
+% Instructions burned: 88 (million)
+% ------------------------------
+% ------------------------------

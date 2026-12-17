@@ -1,0 +1,6 @@
+apt exit 0
+clone exit 0
+checkout exit 0
+qmake exit 0
+make exit 0
+done exit 0

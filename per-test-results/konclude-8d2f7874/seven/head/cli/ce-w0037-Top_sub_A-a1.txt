@@ -1,0 +1,20 @@
+$ /work/Konclude/Release/Konclude classification -w 1 -i /work/c/ce-w0037-Top_sub_A.ofn -o /out/seven-head/cli/ce-w0037-Top_sub_A-a1.xml
+{info} 01:36:55:603 >> Starting Konclude ... 
+{info} 01:36:55:603 >> Konclude - Uni Ulm Parallel Reasoner
+{info} 01:36:55:603 >> Reasoner for the SROIQV(D) Description Logic, 64-bit, Version v0.7.0-1139 - 867b65da (Dec 16 2026)
+
+{info} 01:36:55:603 >> glibc malloc tuned: trim threshold 1024 MB, top pad 256 MB, mmap threshold 32 MB
+{info} 01:36:55:605 >> Starting classification for '/work/c/ce-w0037-Top_sub_A.ofn'.
+{info} 01:36:55:605 >> Initializing reasoner. Creating calculation context.
+{info} 01:36:55:606 >> Reasoner initialized with 1 processing unit(s).
+{info} 01:36:55:610 >> Preprocessing ontology 'http://konclude.com/test/kb'.
+{info} 01:36:55:612 >> Finished preprocessing in 2 ms for ontology 'http://konclude.com/test/kb'.
+{info} 01:36:55:612 >> Precomputing ontology 'http://konclude.com/test/kb', expressiveness 'SOI'.
+{warning} 01:36:55:614 >> Representative cache has incompletely processed individuals although individual computation finished and ontology is consistent.
+{info} 01:36:55:615 >> Finished precomputing in 3 ms for ontology 'http://konclude.com/test/kb'.
+{info} 01:36:55:615 >> Classifying ontology 'http://konclude.com/test/kb', expressiveness 'SOI'.
+{info} 01:36:55:615 >> Ontology 'http://konclude.com/test/kb' is deterministic, using satisfiable tests for classification.
+{info} 01:36:55:616 >> Finished class classification in 1 ms for ontology 'http://konclude.com/test/kb'.
+{info} 01:36:55:616 >> Query 'UnnamedClassifyQuery' processed in '0' ms.
+{info} 01:36:55:618 >> Query 'UnnamedWriteClassHierarchyQuery' processed in '1' ms.
+rc=0

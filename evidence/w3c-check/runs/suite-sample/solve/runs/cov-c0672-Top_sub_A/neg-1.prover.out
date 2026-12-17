@@ -1,0 +1,905 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for neg-1
+% SZS output start Saturation.
+tcf(u187,axiom,
+    (p_s(sK3(i_b),i_b))).
+
+tcf(u207,axiom,
+    (p_s(sK2(i_b),i_b))).
+
+tcf(u405,axiom,
+    (dp_d(sK2(i_b),sK4(sK2(i_b))))).
+
+tcf(u552,axiom,
+    (dp_d(sK3(i_b),sK4(sK3(i_b))))).
+
+tcf(u580,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(X0)) | sK10(X0) = sK9(sK10(X0)) | sK10(X0) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u521,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(sK9(X0),X1) | dp_d(sK2(sK9(X0)),sK5(sK2(sK9(X0)))) | dp_d(sK3(sK9(X0)),sK4(sK3(sK9(X0)))) | ~sP0(X0))).
+
+tcf(u75,axiom,
+    ![X0 : dat] : (~dt_string(X0) | ~dt_integer(X0))).
+
+tcf(u534,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK9(X0)),sK4(sK3(sK9(X0)))) | dp_d(sK2(sK9(X0)),sK5(sK2(sK9(X0)))) | ~sP0(X0))).
+
+tcf(u471,axiom,
+    ![X0 : obj,X1 : dat] : (~dp_d(sK3(X0),X1) | dp_d(sK2(X0),sK4(sK2(X0))) | sK5(sK3(X0)) = X1)).
+
+tcf(u135,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X1,X0) | sP1(sK10(X0)))).
+
+tcf(u616,axiom,
+    ![X0 : obj,X1 : dat] : (~dp_d(sK3(X0),X1) | dp_d(sK2(X0),sK5(sK2(X0))) | sK4(sK3(X0)) = X1)).
+
+tcf(u825,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(X0)) | sK11(X0) = sK9(sK11(X0)) | sK11(X0) = sK6(sK11(X0)) | sK6(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u647,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(sK10(X0))) | sK7(sK10(X0)) = X1 | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK10(sK10(X0)) = X1 | sK10(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u659,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(X0)) | sK6(sK10(X0)) = X1 | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK10(X0) = X1 | sK10(X0) = sK6(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u94,axiom,
+    (lit_int_0 != d_neg_2)).
+
+tcf(u652,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK10(X0)) | sK7(sK10(X0)) = X1 | ~p_r(i_b,X1) | sK9(sK10(X0)) = X1 | sK9(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u138,axiom,
+    ![X0 : obj,X1 : dat,X2 : dat] : (~dp_d(X0,X2) | ~dp_d(X0,X1) | X1 = X2)).
+
+tcf(u257,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK10(X1)) | sK10(X1) = X2 | ~p_r(X0,sK10(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK10(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK10(X1) = X0 | ~p_r(X3,X1))).
+
+tcf(u502,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(X2,sK10(X0)) | sK7(sK10(X0)) = X1 | ~p_r(i_b,X2) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | X1 = X2 | sK7(sK10(X0)) = X2 | ~p_r(X3,X0))).
+
+tcf(u81,axiom,
+    (dt_int_ge1(d_pos_2))).
+
+tcf(u109,axiom,
+    (d_oth_1 != d_oth_3)).
+
+tcf(u153,axiom,
+    (~dt_integer(d_str_3))).
+
+tcf(u213,axiom,
+    ![X0 : obj] : (p_r(sK11(sK6(X0)),sK6(X0)) | ~sP1(X0))).
+
+tcf(u112,axiom,
+    ![X0 : obj,X1 : obj,X5 : obj] : (~p_s(sK3(X0),X5) | ~p_s(i_a,X5) | ~p_r(X0,X1))).
+
+tcf(u172,axiom,
+    ![X0 : obj] : (p_s(sK3(X0),X0))).
+
+tcf(u624,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(sK11(X0))) | sK8(sK11(X0)) = X1 | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK10(sK11(X0)) = X1 | sK10(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u156,axiom,
+    ![X0 : obj] : (sP0(sK11(sK7(X0))) | ~sP1(X0))).
+
+tcf(u216,axiom,
+    ![X0 : obj] : (p_r(sK11(sK9(X0)),sK9(X0)) | ~sP0(X0))).
+
+tcf(u392,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(sK7(X0))),sK5(sK3(sK10(sK7(X0))))) | dp_d(sK2(sK10(sK7(X0))),sK4(sK2(sK10(sK7(X0))))) | ~sP1(X0))).
+
+tcf(u872,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK11(X0))) | sK11(sK11(X0)) = sK8(sK11(X0)) | sK11(sK11(X0)) = sK6(sK11(X0)) | sK6(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u452,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(X0)) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK9(sK10(X0)) = X1 | sK10(X0) = sK9(sK10(X0)) | sK10(X0) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u387,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK9(X0)),sK5(sK3(sK9(X0)))) | dp_d(sK2(sK9(X0)),sK4(sK2(sK9(X0)))) | ~sP0(X0))).
+
+tcf(u179,axiom,
+    ![X0 : obj] : (p_s(sK3(sK8(X0)),sK8(X0)) | ~sP0(X0))).
+
+tcf(u531,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK6(X0)),sK4(sK3(sK6(X0)))) | dp_d(sK2(sK6(X0)),sK5(sK2(sK6(X0)))) | ~sP1(X0))).
+
+tcf(u459,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(sK10(X0))) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK9(sK10(X0)) = X1 | sK10(sK10(X0)) = sK9(sK10(X0)) | sK10(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u251,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK10(sK11(X1))) | sK10(sK11(X1)) = X2 | ~p_r(X0,sK11(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK11(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK10(sK11(X1)) = X0 | ~p_r(X3,X1))).
+
+tcf(u930,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(X0)) | sK10(X0) = sK6(sK10(X0)) | sK10(X0) = sK8(sK10(X0)) | sK6(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u374,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(sK9(X0),X1) | dp_d(sK3(sK9(X0)),sK5(sK3(sK9(X0)))) | dp_d(sK2(sK9(X0)),sK4(sK2(sK9(X0)))) | ~sP0(X0))).
+
+tcf(u242,axiom,
+    ![X0 : obj,X1 : obj] : (~p_s(i_a,X0) | ~p_r(X0,X1))).
+
+tcf(u142,axiom,
+    (dt_integer(d_pos_4))).
+
+tcf(u977,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK10(X0))) | sK11(sK10(X0)) = sK7(sK10(X0)) | sK11(sK10(X0)) = sK6(sK10(X0)) | sK6(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0))).
+
+tcf(u421,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(sK11(X0))) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK7(sK11(X0)) = X1 | sK10(sK11(X0)) = sK7(sK11(X0)) | sK10(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u85,axiom,
+    (dt_string(d_str_2))).
+
+tcf(u129,axiom,
+    ![X0 : obj] : (p_r(sK8(X0),X0) | ~sP0(X0))).
+
+tcf(u157,axiom,
+    ![X0 : obj] : (sP0(sK11(sK8(X0))) | ~sP0(X0))).
+
+tcf(u640,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(X0)) | sK7(sK10(X0)) = X1 | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK10(X0) = X1 | sK10(X0) = sK7(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u400,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(sK8(X0))),sK5(sK3(sK11(sK8(X0))))) | dp_d(sK2(sK11(sK8(X0))),sK4(sK2(sK11(sK8(X0))))) | ~sP0(X0))).
+
+tcf(u201,axiom,
+    ![X0 : obj] : (p_s(sK2(sK7(X0)),sK7(X0)) | ~sP1(X0))).
+
+tcf(u88,axiom,
+    (~dt_integer(d_oth_1))).
+
+tcf(u116,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_s(X3,X0) | ~p_s(X2,X0) | dp_d(X2,sK4(X2)) | X2 = X3 | dp_d(X3,sK5(X3)) | ~p_r(X0,X1))).
+
+tcf(u568,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK11(X0))) | sK10(sK11(X0)) = sK7(sK11(X0)) | sK10(sK11(X0)) = sK6(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u148,axiom,
+    (~dt_int_le0(d_pos_2))).
+
+tcf(u160,axiom,
+    ![X0 : obj] : (sP0(sK11(X0)) | ~sP1(X0))).
+
+tcf(u804,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(X0)) | sK11(X0) = sK9(sK11(X0)) | sK11(X0) = sK7(sK11(X0)) | sK7(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u220,axiom,
+    ![X0 : obj] : (p_r(sK11(X0),X0) | ~sP0(X0))).
+
+tcf(u672,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK10(X0)) | sK6(sK10(X0)) = X1 | ~p_r(i_b,X1) | sK8(sK10(X0)) = X1 | sK6(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u111,axiom,
+    ![X0 : obj,X1 : obj] : (sK2(X0) != sK3(X0) | ~p_r(X0,X1))).
+
+tcf(u123,axiom,
+    ![X0 : obj] : (p_r(i_b,sK6(X0)) | ~sP1(X0))).
+
+tcf(u391,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(sK6(X0))),sK5(sK3(sK10(sK6(X0))))) | dp_d(sK2(sK10(sK6(X0))),sK4(sK2(sK10(sK6(X0))))) | ~sP1(X0))).
+
+tcf(u227,axiom,
+    ![X0 : obj] : (p_r(sK10(X0),X0) | ~sP1(X0))).
+
+tcf(u785,axiom,
+    ![X0 : obj,X1 : obj] : (~sP0(sK10(X0)) | sK7(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | sK9(sK10(X0)) = sK7(sK10(X0)))).
+
+tcf(u579,axiom,
+    ![X0 : dat] : (~dp_d(sK3(i_b),X0) | sK4(sK3(i_b)) = X0)).
+
+tcf(u906,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK10(X0))) | sK11(sK10(X0)) = sK7(sK10(X0)) | sK11(sK10(X0)) = sK8(sK10(X0)) | sK7(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u158,axiom,
+    ![X0 : obj] : (sP0(sK11(sK9(X0))) | ~sP0(X0))).
+
+tcf(u966,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK10(X0)) | sK7(sK10(X0)) = X1 | ~p_r(i_b,X1) | sK6(sK10(X0)) = X1 | sK6(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u246,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK11(X1)) | sK11(X1) = X2 | ~p_r(X0,sK11(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK11(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK11(X1) = X0 | ~p_r(X3,X1))).
+
+tcf(u653,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK10(X0)) | sK7(sK10(X0)) = X1 | ~p_r(i_b,X1) | sK8(sK10(X0)) = X1 | sK7(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u110,axiom,
+    (d_oth_2 != d_oth_3)).
+
+tcf(u212,axiom,
+    ![X0 : obj] : (p_r(sK11(X0),X0))).
+
+tcf(u73,axiom,
+    ![X0 : dat] : (~dt_int_le0(X0) | dt_integer(X0))).
+
+tcf(u923,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK10(X0))) | sK11(sK10(X0)) = sK6(sK10(X0)) | sK11(sK10(X0)) = sK9(sK10(X0)) | sK9(sK10(X0)) = sK6(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u469,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK6(sK10(X0))) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK9(sK10(X0)) = X1 | sK9(sK10(X0)) = sK6(sK10(X0)) | sK6(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u133,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X1,X0) | p_r(sK11(X0),X0))).
+
+tcf(u929,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK7(sK10(X0))) | sK6(sK10(X0)) = sK7(sK10(X0)) | sK9(sK10(X0)) = sK7(sK10(X0)) | sK9(sK10(X0)) = sK6(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u852,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK11(X0))) | sK10(sK11(X0)) = sK8(sK11(X0)) | sK10(sK11(X0)) = sK7(sK11(X0)) | sK7(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u92,axiom,
+    (~dt_integer(d_oth_3))).
+
+tcf(u544,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(X0)),sK4(sK3(sK11(X0)))) | dp_d(sK2(sK11(X0)),sK5(sK2(sK11(X0)))))).
+
+tcf(u548,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(sK9(X0))),sK4(sK3(sK11(sK9(X0))))) | dp_d(sK2(sK11(sK9(X0))),sK5(sK2(sK11(sK9(X0))))) | ~sP0(X0))).
+
+tcf(u136,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X1,X0) | p_r(sK10(X0),X0))).
+
+tcf(u263,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK11(sK10(X1))) | sK11(sK10(X1)) = X2 | ~p_r(X0,sK10(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK10(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK11(sK10(X1)) = X0 | ~p_r(X3,X1))).
+
+tcf(u869,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK11(X0))) | sK10(sK11(X0)) = sK8(sK11(X0)) | sK10(sK11(X0)) = sK6(sK11(X0)) | sK6(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u99,axiom,
+    (lit_int_1 != d_pos_2)).
+
+tcf(u787,axiom,
+    ![X0 : obj,X1 : obj] : (~sP0(sK10(X0)) | sK6(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | sK9(sK10(X0)) = sK6(sK10(X0)))).
+
+tcf(u507,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(X2,sK10(X0)) | sK6(sK10(X0)) = X1 | ~p_r(i_b,X2) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | X1 = X2 | sK6(sK10(X0)) = X2 | ~p_r(X3,X0))).
+
+tcf(u171,axiom,
+    ![X0 : obj] : (sP1(sK10(X0)) | ~sP0(X0))).
+
+tcf(u630,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK11(X0)) | sK8(sK11(X0)) = X1 | ~p_r(i_b,X1) | sK7(sK11(X0)) = X1 | sK7(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u203,axiom,
+    ![X0 : obj] : (p_s(sK2(sK9(X0)),sK9(X0)) | ~sP0(X0))).
+
+tcf(u118,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~dt_int_le0(sK4(X2)) | ~p_s(X2,X0) | ~dt_integer(sK4(X2)) | X2 = X3 | ~p_s(X3,X0) | dp_d(X3,sK5(X3)) | ~p_r(X0,X1))).
+
+tcf(u963,axiom,
+    ![X0 : obj,X1 : obj] : (~sP1(sK11(X0)) | sK6(sK11(X0)) = sK8(sK11(X0)) | sK8(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | sK6(sK11(X0)) = sK9(sK11(X0)))).
+
+tcf(u162,axiom,
+    ![X0 : obj] : (sP0(sK11(X0)) | ~sP0(X0))).
+
+tcf(u617,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(X0)) | sK8(sK11(X0)) = X1 | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK11(X0) = X1 | sK11(X0) = sK8(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u398,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(sK6(X0))),sK5(sK3(sK11(sK6(X0))))) | dp_d(sK2(sK11(sK6(X0))),sK4(sK2(sK11(sK6(X0))))) | ~sP1(X0))).
+
+tcf(u913,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(X0)) | sK10(X0) = sK6(sK10(X0)) | sK10(X0) = sK9(sK10(X0)) | sK9(sK10(X0)) = sK6(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u433,axiom,
+    ![X0 : dat] : (~dp_d(sK2(i_b),X0) | sK4(sK2(i_b)) = X0)).
+
+tcf(u470,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK9(sK10(X0)) = X1 | sK8(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u177,axiom,
+    ![X0 : obj] : (p_s(sK3(sK6(X0)),sK6(X0)) | ~sP1(X0))).
+
+tcf(u77,axiom,
+    (dt_int_le0(d_neg_1))).
+
+tcf(u879,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(X0)) | sK10(X0) = sK7(sK10(X0)) | sK10(X0) = sK9(sK10(X0)) | sK9(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u613,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK11(X0)) | sK9(sK11(X0)) = X1 | ~p_r(i_b,X1) | sK6(sK11(X0)) = X1 | sK6(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u80,axiom,
+    (dt_int_ge1(lit_int_1))).
+
+tcf(u256,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(X2,sK11(X1)) | sK6(sK11(X1)) = X2 | ~p_r(X0,sK11(X1)) | ~p_r(i_b,X0) | sK6(sK11(X1)) = X0 | ~p_r(i_b,X2) | X0 = X2 | ~p_r(X3,X1) | ~sP1(sK11(X1)))).
+
+tcf(u541,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(sK9(X0))),sK4(sK3(sK10(sK9(X0))))) | dp_d(sK2(sK10(sK9(X0))),sK5(sK2(sK10(sK9(X0))))) | ~sP0(X0))).
+
+tcf(u140,axiom,
+    (dt_integer(d_pos_2))).
+
+tcf(u444,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(sK11(X0))) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK6(sK11(X0)) = X1 | sK11(sK11(X0)) = sK6(sK11(X0)) | sK11(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u379,axiom,
+    ![X0 : obj] : (dp_d(sK3(X0),sK5(sK3(X0))) | dp_d(sK2(X0),sK4(sK2(X0))))).
+
+tcf(u488,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK6(sK10(X0))) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK8(sK10(X0)) = X1 | sK6(sK10(X0)) = sK8(sK10(X0)) | sK6(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u956,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK11(X0))) | sK10(sK11(X0)) = sK9(sK11(X0)) | sK10(sK11(X0)) = sK8(sK11(X0)) | sK8(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0))).
+
+tcf(u103,axiom,
+    (d_pos_2 != d_pos_4)).
+
+tcf(u546,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(sK7(X0))),sK4(sK3(sK11(sK7(X0))))) | dp_d(sK2(sK11(sK7(X0))),sK5(sK2(sK11(sK7(X0))))) | ~sP1(X0))).
+
+tcf(u147,axiom,
+    (~dt_int_le0(lit_int_1))).
+
+tcf(u606,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(sK11(X0))) | sK9(sK11(X0)) = X1 | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK10(sK11(X0)) = X1 | sK10(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u627,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(sK11(X0))) | sK8(sK11(X0)) = X1 | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK11(sK11(X0)) = X1 | sK11(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u650,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(sK10(X0))) | sK7(sK10(X0)) = X1 | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK11(sK10(X0)) = X1 | sK11(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u106,axiom,
+    (d_str_1 != d_str_3)).
+
+tcf(u561,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(X0)) | sK11(X0) = sK7(sK11(X0)) | sK11(X0) = sK6(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u166,axiom,
+    ![X0 : obj] : (sP1(sK10(sK8(X0))) | ~sP0(X0))).
+
+tcf(u841,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK8(sK11(X0))) | sK8(sK11(X0)) = sK9(sK11(X0)) | sK6(sK11(X0)) = sK8(sK11(X0)) | sK6(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u981,axiom,
+    ![X0 : obj,X1 : obj] : (~sP0(sK10(X0)) | sK6(sK10(X0)) = sK8(sK10(X0)) | sK6(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0) | sK7(sK10(X0)) = sK8(sK10(X0)))).
+
+tcf(u430,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK8(sK11(X0))) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK7(sK11(X0)) = X1 | sK7(sK11(X0)) = sK8(sK11(X0)) | sK8(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u386,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK8(X0)),sK5(sK3(sK8(X0)))) | dp_d(sK2(sK8(X0)),sK4(sK2(sK8(X0)))) | ~sP0(X0))).
+
+tcf(u121,axiom,
+    ![X0 : obj] : (p_r(i_b,sK7(X0)) | ~sP1(X0))).
+
+tcf(u399,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(sK7(X0))),sK5(sK3(sK11(sK7(X0))))) | dp_d(sK2(sK11(sK7(X0))),sK4(sK2(sK11(sK7(X0))))) | ~sP1(X0))).
+
+tcf(u401,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(sK9(X0))),sK5(sK3(sK11(sK9(X0))))) | dp_d(sK2(sK11(sK9(X0))),sK4(sK2(sK11(sK9(X0))))) | ~sP0(X0))).
+
+tcf(u225,axiom,
+    ![X0 : obj] : (p_r(sK10(sK9(X0)),sK9(X0)) | ~sP0(X0))).
+
+tcf(u253,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK9(sK11(X1))) | sK9(sK11(X1)) = X2 | ~p_r(X0,sK11(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK11(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK9(sK11(X1)) = X0 | ~p_r(X3,X1))).
+
+tcf(u522,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(sK8(X0),X1) | dp_d(sK2(sK8(X0)),sK5(sK2(sK8(X0)))) | dp_d(sK3(sK8(X0)),sK4(sK3(sK8(X0)))) | ~sP0(X0))).
+
+tcf(u84,axiom,
+    (dt_string(d_str_1))).
+
+tcf(u244,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_s(X0,X1) | dp_d(X0,sK4(X0)) | sK3(X1) = X0 | dp_d(sK3(X1),sK5(sK3(X1))) | ~p_r(X1,X2))).
+
+tcf(u128,axiom,
+    ![X0 : obj] : (p_r(i_b,sK8(X0)) | ~sP0(X0))).
+
+tcf(u596,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK6(sK10(X0))) | sK9(sK10(X0)) = sK6(sK10(X0)) | sK6(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u492,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(X2,sK11(X0)) | sK9(sK11(X0)) = X1 | ~p_r(i_b,X2) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | X1 = X2 | sK9(sK11(X0)) = X2 | ~p_r(X3,X0))).
+
+tcf(u79,axiom,
+    (dt_int_le0(d_neg_3))).
+
+tcf(u91,axiom,
+    (~dt_string(d_oth_3))).
+
+tcf(u980,axiom,
+    ![X0 : obj,X1 : obj] : (~sP0(sK10(X0)) | sK9(sK10(X0)) = sK6(sK10(X0)) | sK6(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0) | sK9(sK10(X0)) = sK7(sK10(X0)))).
+
+tcf(u487,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK7(sK10(X0))) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK8(sK10(X0)) = X1 | sK7(sK10(X0)) = sK8(sK10(X0)) | sK7(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u151,axiom,
+    (~dt_integer(d_str_1))).
+
+tcf(u886,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK10(X0))) | sK10(sK10(X0)) = sK7(sK10(X0)) | sK10(sK10(X0)) = sK9(sK10(X0)) | sK9(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u195,axiom,
+    ![X0 : obj] : (p_s(sK2(X0),X0))).
+
+tcf(u654,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK6(sK10(X0))) | sK7(sK10(X0)) = X1 | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK6(sK10(X0)) = X1 | sK6(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u82,axiom,
+    (dt_int_ge1(d_pos_3))).
+
+tcf(u537,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(X0)),sK4(sK3(sK10(X0)))) | dp_d(sK2(sK10(X0)),sK5(sK2(sK10(X0)))))).
+
+tcf(u861,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK9(sK11(X0))) | sK8(sK11(X0)) = sK9(sK11(X0)) | sK7(sK11(X0)) = sK9(sK11(X0)) | sK7(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u154,axiom,
+    ![X0 : obj] : (sP0(sK11(X0)))).
+
+tcf(u609,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(sK11(X0))) | sK9(sK11(X0)) = X1 | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK11(sK11(X0)) = X1 | sK11(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u214,axiom,
+    ![X0 : obj] : (p_r(sK11(sK7(X0)),sK7(X0)) | ~sP1(X0))).
+
+tcf(u390,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(X0)),sK5(sK3(sK10(X0)))) | dp_d(sK2(sK10(X0)),sK4(sK2(sK10(X0)))))).
+
+tcf(u97,axiom,
+    (d_neg_1 != d_neg_3)).
+
+tcf(u125,axiom,
+    ![X0 : obj] : (sK8(X0) != sK9(X0) | ~sP0(X0))).
+
+tcf(u169,axiom,
+    ![X0 : obj] : (sP1(sK10(X0)) | ~sP1(X0))).
+
+tcf(u229,axiom,
+    ![X0 : obj] : (p_r(sK10(X0),X0) | ~sP0(X0))).
+
+tcf(u540,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(sK8(X0))),sK4(sK3(sK10(sK8(X0))))) | dp_d(sK2(sK10(sK8(X0))),sK5(sK2(sK10(sK8(X0))))) | ~sP0(X0))).
+
+tcf(u811,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK11(X0))) | sK10(sK11(X0)) = sK9(sK11(X0)) | sK10(sK11(X0)) = sK7(sK11(X0)) | sK7(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u468,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK7(sK10(X0))) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK9(sK10(X0)) = X1 | sK9(sK10(X0)) = sK7(sK10(X0)) | sK7(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u920,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK10(X0))) | sK10(sK10(X0)) = sK6(sK10(X0)) | sK10(sK10(X0)) = sK9(sK10(X0)) | sK9(sK10(X0)) = sK6(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u948,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK11(X0)) | sK9(sK11(X0)) = X1 | ~p_r(i_b,X1) | sK8(sK11(X0)) = X1 | sK8(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u526,axiom,
+    ![X0 : obj] : (dp_d(sK3(X0),sK4(sK3(X0))) | dp_d(sK2(X0),sK5(sK2(X0))))).
+
+tcf(u547,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(sK8(X0))),sK4(sK3(sK11(sK8(X0))))) | dp_d(sK2(sK11(sK8(X0))),sK5(sK2(sK11(sK8(X0))))) | ~sP0(X0))).
+
+tcf(u255,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(X2,sK11(X1)) | sK7(sK11(X1)) = X2 | ~p_r(X0,sK11(X1)) | ~p_r(i_b,X0) | sK7(sK11(X1)) = X0 | ~p_r(i_b,X2) | X0 = X2 | ~p_r(X3,X1) | ~sP1(sK11(X1)))).
+
+tcf(u139,axiom,
+    (dt_integer(lit_int_1))).
+
+tcf(u862,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(X0)) | sK11(X0) = sK8(sK11(X0)) | sK11(X0) = sK6(sK11(X0)) | sK6(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u86,axiom,
+    (dt_string(d_str_3))).
+
+tcf(u262,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK10(sK10(X1))) | sK10(sK10(X1)) = X2 | ~p_r(X0,sK10(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK10(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK10(sK10(X1)) = X0 | ~p_r(X3,X1))).
+
+tcf(u814,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK11(X0))) | sK11(sK11(X0)) = sK9(sK11(X0)) | sK11(sK11(X0)) = sK7(sK11(X0)) | sK7(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u130,axiom,
+    ![X0 : obj,X1 : obj] : (sK10(X0) != sK11(X0) | ~p_r(X1,X0))).
+
+tcf(u434,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(X0)) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK6(sK11(X0)) = X1 | sK11(X0) = sK6(sK11(X0)) | sK11(X0) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u377,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(sK6(X0),X1) | dp_d(sK3(sK6(X0)),sK5(sK3(sK6(X0)))) | dp_d(sK2(sK6(X0)),sK4(sK2(sK6(X0)))) | ~sP1(X0))).
+
+tcf(u202,axiom,
+    ![X0 : obj] : (p_s(sK2(sK8(X0)),sK8(X0)) | ~sP0(X0))).
+
+tcf(u101,axiom,
+    (lit_int_1 != d_pos_4)).
+
+tcf(u145,axiom,
+    (dt_integer(d_neg_2))).
+
+tcf(u104,axiom,
+    (d_pos_3 != d_pos_4)).
+
+tcf(u832,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK11(X0))) | sK10(sK11(X0)) = sK9(sK11(X0)) | sK10(sK11(X0)) = sK6(sK11(X0)) | sK6(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u164,axiom,
+    ![X0 : obj] : (sP1(sK10(sK6(X0))) | ~sP1(X0))).
+
+tcf(u820,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK8(sK11(X0))) | sK8(sK11(X0)) = sK9(sK11(X0)) | sK7(sK11(X0)) = sK8(sK11(X0)) | sK7(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u384,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK6(X0)),sK5(sK3(sK6(X0)))) | dp_d(sK2(sK6(X0)),sK4(sK2(sK6(X0)))) | ~sP1(X0))).
+
+tcf(u127,axiom,
+    ![X0 : obj] : (p_r(sK9(X0),X0) | ~sP0(X0))).
+
+tcf(u523,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(sK7(X0),X1) | dp_d(sK2(sK7(X0)),sK5(sK2(sK7(X0)))) | dp_d(sK3(sK7(X0)),sK4(sK3(sK7(X0)))) | ~sP1(X0))).
+
+tcf(u449,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK9(sK11(X0))) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK6(sK11(X0)) = X1 | sK6(sK11(X0)) = sK9(sK11(X0)) | sK9(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u100,axiom,
+    (lit_int_1 != d_pos_3)).
+
+tcf(u673,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK7(sK10(X0))) | sK6(sK10(X0)) = X1 | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK7(sK10(X0)) = X1 | sK6(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u74,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | ~dt_int_le0(X0))).
+
+tcf(u378,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X0,X1) | dp_d(sK3(X0),sK5(sK3(X0))) | dp_d(sK2(X0),sK4(sK2(X0))))).
+
+tcf(u134,axiom,
+    ![X0 : obj,X1 : obj,X4 : obj,X5 : obj,X6 : obj] : (~p_r(X6,sK10(X0)) | X4 = X6 | X5 = X6 | ~p_r(X4,sK10(X0)) | ~p_r(i_b,X4) | ~p_r(X5,sK10(X0)) | ~p_r(i_b,X5) | X4 = X5 | ~p_r(i_b,X6) | ~p_r(X1,X0))).
+
+tcf(u937,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK10(X0))) | sK10(sK10(X0)) = sK6(sK10(X0)) | sK10(sK10(X0)) = sK8(sK10(X0)) | sK6(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u482,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(sK10(X0))) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK8(sK10(X0)) = X1 | sK11(sK10(X0)) = sK8(sK10(X0)) | sK11(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u89,axiom,
+    (~dt_string(d_oth_2))).
+
+tcf(u599,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(X0)) | sK9(sK11(X0)) = X1 | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK11(X0) = X1 | sK11(X0) = sK9(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u149,axiom,
+    (~dt_int_le0(d_pos_3))).
+
+tcf(u221,axiom,
+    ![X0 : obj] : (p_r(sK10(X0),X0))).
+
+tcf(u108,axiom,
+    (d_oth_1 != d_oth_2)).
+
+tcf(u152,axiom,
+    (~dt_integer(d_str_2))).
+
+tcf(u497,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(X2,sK11(X0)) | sK8(sK11(X0)) = X1 | ~p_r(i_b,X2) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | X1 = X2 | sK8(sK11(X0)) = X2 | ~p_r(X3,X0))).
+
+tcf(u224,axiom,
+    ![X0 : obj] : (p_r(sK10(sK8(X0)),sK8(X0)) | ~sP0(X0))).
+
+tcf(u115,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X0,X1) | p_s(sK2(X0),X0))).
+
+tcf(u264,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(X2,sK10(X1)) | sK9(sK10(X1)) = X2 | ~p_r(X0,sK10(X1)) | ~p_r(i_b,X0) | sK9(sK10(X1)) = X0 | ~p_r(i_b,X2) | X0 = X2 | ~p_r(X3,X1) | ~sP0(sK10(X1)))).
+
+tcf(u912,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK6(sK10(X0))) | sK6(sK10(X0)) = sK7(sK10(X0)) | sK6(sK10(X0)) = sK8(sK10(X0)) | sK7(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u946,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK7(sK10(X0))) | sK6(sK10(X0)) = sK7(sK10(X0)) | sK7(sK10(X0)) = sK8(sK10(X0)) | sK6(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u949,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(X0)) | sK11(X0) = sK9(sK11(X0)) | sK11(X0) = sK8(sK11(X0)) | sK8(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0))).
+
+tcf(u895,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK6(sK10(X0))) | sK6(sK10(X0)) = sK7(sK10(X0)) | sK9(sK10(X0)) = sK6(sK10(X0)) | sK9(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u967,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(X0)) | sK10(X0) = sK7(sK10(X0)) | sK10(X0) = sK6(sK10(X0)) | sK6(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0))).
+
+tcf(u178,axiom,
+    ![X0 : obj] : (p_s(sK3(sK7(X0)),sK7(X0)) | ~sP1(X0))).
+
+tcf(u78,axiom,
+    (dt_int_le0(d_neg_2))).
+
+tcf(u533,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK8(X0)),sK4(sK3(sK8(X0)))) | dp_d(sK2(sK8(X0)),sK5(sK2(sK8(X0)))) | ~sP0(X0))).
+
+tcf(u165,axiom,
+    ![X0 : obj] : (sP1(sK10(sK7(X0))) | ~sP1(X0))).
+
+tcf(u414,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(X0)) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK7(sK11(X0)) = X1 | sK11(X0) = sK7(sK11(X0)) | sK11(X0) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u577,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK8(sK11(X0))) | sK7(sK11(X0)) = sK8(sK11(X0)) | sK6(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u429,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK9(sK11(X0))) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK7(sK11(X0)) = X1 | sK7(sK11(X0)) = sK9(sK11(X0)) | sK9(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u93,axiom,
+    (lit_int_0 != d_neg_1)).
+
+tcf(u137,axiom,
+    ![X0 : obj] : (p_r(X0,X0))).
+
+tcf(u96,axiom,
+    (d_neg_1 != d_neg_2)).
+
+tcf(u835,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK11(X0))) | sK11(sK11(X0)) = sK9(sK11(X0)) | sK11(sK11(X0)) = sK6(sK11(X0)) | sK6(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u432,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK7(sK11(X0)) = X1 | sK6(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u267,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK6(sK10(X1))) | sK6(sK10(X1)) = X2 | ~p_r(X0,sK10(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK10(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK6(sK10(X1)) = X0 | ~p_r(X3,X1))).
+
+tcf(u200,axiom,
+    ![X0 : obj] : (p_s(sK2(sK6(X0)),sK6(X0)) | ~sP1(X0))).
+
+tcf(u119,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~dt_int_le0(sK5(X3)) | ~p_s(X2,X0) | ~dt_integer(sK4(X2)) | ~dt_int_le0(sK4(X2)) | ~p_s(X3,X0) | ~dt_integer(sK5(X3)) | X2 = X3 | ~p_r(X0,X1))).
+
+tcf(u571,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK11(X0))) | sK11(sK11(X0)) = sK7(sK11(X0)) | sK11(sK11(X0)) = sK6(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u629,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK9(sK11(X0))) | sK8(sK11(X0)) = X1 | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK9(sK11(X0)) = X1 | sK8(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u163,axiom,
+    ![X0 : obj] : (sP1(sK10(X0)))).
+
+tcf(u631,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK11(X0)) | sK8(sK11(X0)) = X1 | ~p_r(i_b,X1) | sK6(sK11(X0)) = X1 | sK6(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u223,axiom,
+    ![X0 : obj] : (p_r(sK10(sK7(X0)),sK7(X0)) | ~sP1(X0))).
+
+tcf(u666,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(sK10(X0))) | sK6(sK10(X0)) = X1 | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK10(sK10(X0)) = X1 | sK10(sK10(X0)) = sK6(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u703,axiom,
+    ![X0 : obj,X1 : dat] : (~dp_d(sK2(X0),X1) | sK4(sK3(X0)) = sK5(sK3(X0)) | dp_d(sK2(X0),sK4(sK2(X0))) | sK5(sK2(X0)) = X1)).
+
+tcf(u122,axiom,
+    ![X0 : obj] : (p_r(sK7(X0),X0) | ~sP1(X0))).
+
+tcf(u538,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(sK6(X0))),sK4(sK3(sK10(sK6(X0))))) | dp_d(sK2(sK10(sK6(X0))),sK5(sK2(sK10(sK6(X0))))) | ~sP1(X0))).
+
+tcf(u845,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(X0)) | sK11(X0) = sK8(sK11(X0)) | sK11(X0) = sK7(sK11(X0)) | sK7(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u114,axiom,
+    ![X0 : obj,X1 : obj,X4 : obj] : (~p_s(sK2(X0),X4) | ~p_s(i_a,X4) | ~p_r(X0,X1))).
+
+tcf(u254,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK8(sK11(X1))) | sK8(sK11(X1)) = X2 | ~p_r(X0,sK11(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK11(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK8(sK11(X1)) = X0 | ~p_r(X3,X1))).
+
+tcf(u462,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(sK10(X0))) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK9(sK10(X0)) = X1 | sK11(sK10(X0)) = sK9(sK10(X0)) | sK11(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u545,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(sK6(X0))),sK4(sK3(sK11(sK6(X0))))) | dp_d(sK2(sK11(sK6(X0))),sK5(sK2(sK11(sK6(X0))))) | ~sP1(X0))).
+
+tcf(u889,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK10(X0))) | sK11(sK10(X0)) = sK7(sK10(X0)) | sK11(sK10(X0)) = sK9(sK10(X0)) | sK9(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u141,axiom,
+    (dt_integer(d_pos_3))).
+
+tcf(u72,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | dt_integer(X0))).
+
+tcf(u376,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(sK7(X0),X1) | dp_d(sK3(sK7(X0)),sK5(sK3(sK7(X0)))) | dp_d(sK2(sK7(X0)),sK4(sK2(sK7(X0)))) | ~sP1(X0))).
+
+tcf(u132,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X1,X0) | sP0(sK11(X0)))).
+
+tcf(u144,axiom,
+    (dt_integer(d_neg_1))).
+
+tcf(u612,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK11(X0)) | sK9(sK11(X0)) = X1 | ~p_r(i_b,X1) | sK7(sK11(X0)) = X1 | sK7(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u95,axiom,
+    (lit_int_0 != d_neg_3)).
+
+tcf(u107,axiom,
+    (d_str_2 != d_str_3)).
+
+tcf(u167,axiom,
+    ![X0 : obj] : (sP1(sK10(sK9(X0))) | ~sP0(X0))).
+
+tcf(u855,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK11(X0))) | sK11(sK11(X0)) = sK8(sK11(X0)) | sK11(sK11(X0)) = sK7(sK11(X0)) | sK7(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u98,axiom,
+    (d_neg_2 != d_neg_3)).
+
+tcf(u126,axiom,
+    ![X0 : obj] : (p_r(i_b,sK9(X0)) | ~sP0(X0))).
+
+tcf(u669,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(sK10(X0))) | sK6(sK10(X0)) = X1 | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK11(sK10(X0)) = X1 | sK11(sK10(X0)) = sK6(sK10(X0)) | ~p_r(X2,X0))).
+
+tcf(u962,axiom,
+    ![X0 : obj,X1 : obj] : (~sP1(sK11(X0)) | sK7(sK11(X0)) = sK8(sK11(X0)) | sK8(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | sK7(sK11(X0)) = sK9(sK11(X0)))).
+
+tcf(u113,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X0,X1) | p_s(sK3(X0),X0))).
+
+tcf(u450,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK8(sK11(X0))) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK6(sK11(X0)) = X1 | sK6(sK11(X0)) = sK8(sK11(X0)) | sK8(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u393,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(sK8(X0))),sK5(sK3(sK10(sK8(X0))))) | dp_d(sK2(sK10(sK8(X0))),sK4(sK2(sK10(sK8(X0))))) | ~sP0(X0))).
+
+tcf(u245,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_s(X0,X1) | dp_d(X0,sK4(X0)) | sK2(X1) = X0 | dp_d(sK2(X1),sK5(sK2(X1))) | ~p_r(X1,X2))).
+
+tcf(u878,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK9(sK11(X0))) | sK8(sK11(X0)) = sK9(sK11(X0)) | sK6(sK11(X0)) = sK9(sK11(X0)) | sK6(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u76,axiom,
+    (dt_int_le0(lit_int_0))).
+
+tcf(u424,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK11(sK11(X0))) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK7(sK11(X0)) = X1 | sK11(sK11(X0)) = sK7(sK11(X0)) | sK11(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u375,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(sK8(X0),X1) | dp_d(sK3(sK8(X0)),sK5(sK3(sK8(X0)))) | dp_d(sK2(sK8(X0)),sK4(sK2(sK8(X0)))) | ~sP0(X0))).
+
+tcf(u83,axiom,
+    (dt_int_ge1(d_pos_4))).
+
+tcf(u479,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(sK10(X0))) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK8(sK10(X0)) = X1 | sK10(sK10(X0)) = sK8(sK10(X0)) | sK10(sK10(X0)) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u143,axiom,
+    (dt_integer(lit_int_0))).
+
+tcf(u155,axiom,
+    ![X0 : obj] : (sP0(sK11(sK6(X0))) | ~sP1(X0))).
+
+tcf(u614,axiom,
+    ![X0 : obj] : (dp_d(sK2(X0),sK5(sK2(X0))) | dp_d(sK2(X0),sK4(sK2(X0))) | sK4(sK3(X0)) = sK5(sK3(X0)))).
+
+tcf(u587,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK10(X0))) | sK10(sK10(X0)) = sK9(sK10(X0)) | sK10(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u215,axiom,
+    ![X0 : obj] : (p_r(sK11(sK8(X0)),sK8(X0)) | ~sP0(X0))).
+
+tcf(u903,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK10(X0))) | sK10(sK10(X0)) = sK7(sK10(X0)) | sK10(sK10(X0)) = sK8(sK10(X0)) | sK7(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u102,axiom,
+    (d_pos_2 != d_pos_3)).
+
+tcf(u539,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(sK7(X0))),sK4(sK3(sK10(sK7(X0))))) | dp_d(sK2(sK10(sK7(X0))),sK5(sK2(sK10(sK7(X0))))) | ~sP1(X0))).
+
+tcf(u146,axiom,
+    (dt_integer(d_neg_3))).
+
+tcf(u265,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(X2,sK10(X1)) | sK8(sK10(X1)) = X2 | ~p_r(X0,sK10(X1)) | ~p_r(i_b,X0) | sK8(sK10(X1)) = X0 | ~p_r(i_b,X2) | X0 = X2 | ~p_r(X3,X1) | ~sP0(sK10(X1)))).
+
+tcf(u595,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK7(sK10(X0))) | sK9(sK10(X0)) = sK7(sK10(X0)) | sK7(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u218,axiom,
+    ![X0 : obj] : (p_r(sK11(X0),X0) | ~sP1(X0))).
+
+tcf(u394,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK10(sK9(X0))),sK5(sK3(sK10(sK9(X0))))) | dp_d(sK2(sK10(sK9(X0))),sK4(sK2(sK10(sK9(X0))))) | ~sP0(X0))).
+
+tcf(u117,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~dt_int_le0(sK5(X3)) | ~p_s(X2,X0) | dp_d(X2,sK4(X2)) | ~p_s(X3,X0) | ~dt_integer(sK5(X3)) | X2 = X3 | ~p_r(X0,X1))).
+
+tcf(u773,axiom,
+    ![X0 : obj,X1 : obj] : (~sP1(sK11(X0)) | sK6(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | sK7(sK11(X0)) = sK9(sK11(X0)))).
+
+tcf(u397,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK11(X0)),sK5(sK3(sK11(X0)))) | dp_d(sK2(sK11(X0)),sK4(sK2(sK11(X0)))))).
+
+tcf(u974,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(sK10(X0))) | sK10(sK10(X0)) = sK7(sK10(X0)) | sK10(sK10(X0)) = sK6(sK10(X0)) | sK6(sK10(X0)) = sK7(sK10(X0)) | ~p_r(X1,X0))).
+
+tcf(u120,axiom,
+    ![X0 : obj] : (sK6(X0) != sK7(X0) | ~sP1(X0))).
+
+tcf(u180,axiom,
+    ![X0 : obj] : (p_s(sK3(sK9(X0)),sK9(X0)) | ~sP0(X0))).
+
+tcf(u532,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK7(X0)),sK4(sK3(sK7(X0)))) | dp_d(sK2(sK7(X0)),sK5(sK2(sK7(X0)))) | ~sP1(X0))).
+
+tcf(u252,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK11(sK11(X1))) | sK11(sK11(X1)) = X2 | ~p_r(X0,sK11(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK11(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK11(sK11(X1)) = X0 | ~p_r(X3,X1))).
+
+tcf(u576,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK9(sK11(X0))) | sK7(sK11(X0)) = sK9(sK11(X0)) | sK6(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0) | ~sP1(sK11(X0)))).
+
+tcf(u524,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(sK6(X0),X1) | dp_d(sK2(sK6(X0)),sK5(sK2(sK6(X0)))) | dp_d(sK3(sK6(X0)),sK4(sK3(sK6(X0)))) | ~sP1(X0))).
+
+tcf(u472,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(X0)) | ~p_r(X1,sK10(X0)) | ~p_r(i_b,X1) | sK8(sK10(X0)) = X1 | sK10(X0) = sK8(sK10(X0)) | sK10(X0) = X1 | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u940,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK10(X0))) | sK11(sK10(X0)) = sK6(sK10(X0)) | sK11(sK10(X0)) = sK8(sK10(X0)) | sK6(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u87,axiom,
+    (~dt_string(d_oth_1))).
+
+tcf(u775,axiom,
+    ![X0 : obj,X1 : obj] : (~sP1(sK11(X0)) | sK6(sK11(X0)) = sK8(sK11(X0)) | ~p_r(X1,X0) | sK7(sK11(X0)) = sK8(sK11(X0)))).
+
+tcf(u131,axiom,
+    ![X0 : obj,X1 : obj,X7 : obj,X8 : obj,X9 : obj] : (~p_r(X9,sK11(X0)) | X7 = X9 | X8 = X9 | ~p_r(X7,sK11(X0)) | ~p_r(i_b,X7) | ~p_r(X8,sK11(X0)) | ~p_r(i_b,X8) | X7 = X8 | ~p_r(i_b,X9) | ~p_r(X1,X0))).
+
+tcf(u590,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK10(X0))) | sK11(sK10(X0)) = sK9(sK10(X0)) | sK11(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u611,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK8(sK11(X0))) | sK9(sK11(X0)) = X1 | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK8(sK11(X0)) = X1 | sK8(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X2,X0))).
+
+tcf(u671,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(X1,sK10(X0)) | sK6(sK10(X0)) = X1 | ~p_r(i_b,X1) | sK9(sK10(X0)) = X1 | sK9(sK10(X0)) = sK6(sK10(X0)) | ~p_r(X2,X0) | ~sP0(sK10(X0)))).
+
+tcf(u90,axiom,
+    (~dt_integer(d_oth_2))).
+
+tcf(u266,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj,X3 : obj] : (~p_r(i_b,sK7(sK10(X1))) | sK7(sK10(X1)) = X2 | ~p_r(X0,sK10(X1)) | ~p_r(i_b,X0) | ~p_r(X2,sK10(X1)) | ~p_r(i_b,X2) | X0 = X2 | sK7(sK10(X1)) = X0 | ~p_r(X3,X1))).
+
+tcf(u150,axiom,
+    (~dt_int_le0(d_pos_4))).
+
+tcf(u896,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK10(X0)) | sK10(X0) = sK7(sK10(X0)) | sK10(X0) = sK8(sK10(X0)) | sK7(sK10(X0)) = sK8(sK10(X0)) | ~p_r(X1,X0) | ~sP0(sK10(X0)))).
+
+tcf(u222,axiom,
+    ![X0 : obj] : (p_r(sK10(sK6(X0)),sK6(X0)) | ~sP1(X0))).
+
+tcf(u441,axiom,
+    ![X0 : obj,X1 : obj,X2 : obj] : (~p_r(i_b,sK10(sK11(X0))) | ~p_r(X1,sK11(X0)) | ~p_r(i_b,X1) | sK6(sK11(X0)) = X1 | sK10(sK11(X0)) = sK6(sK11(X0)) | sK10(sK11(X0)) = X1 | ~p_r(X2,X0) | ~sP1(sK11(X0)))).
+
+tcf(u105,axiom,
+    (d_str_1 != d_str_2)).
+
+tcf(u385,axiom,
+    ![X0 : obj] : (dp_d(sK3(sK7(X0)),sK5(sK3(sK7(X0)))) | dp_d(sK2(sK7(X0)),sK4(sK2(sK7(X0)))) | ~sP1(X0))).
+
+tcf(u959,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(i_b,sK11(sK11(X0))) | sK11(sK11(X0)) = sK9(sK11(X0)) | sK11(sK11(X0)) = sK8(sK11(X0)) | sK8(sK11(X0)) = sK9(sK11(X0)) | ~p_r(X1,X0))).
+
+tcf(u525,axiom,
+    ![X0 : obj,X1 : obj] : (~p_r(X0,X1) | dp_d(sK2(X0),sK5(sK2(X0))) | dp_d(sK3(X0),sK4(sK3(X0))))).
+
+tcf(u124,axiom,
+    ![X0 : obj] : (p_r(sK6(X0),X0) | ~sP1(X0))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define c_A(X0) := $false
+for all groundings,
+    whenever dt_int_le0(X0) | dt_int_ge1(X0) is false, set ~dt_integer(X0) to true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.014 s
+% Peak memory usage: 14 MB
+% Instructions burned: 90 (million)
+% ------------------------------
+% ------------------------------

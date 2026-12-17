@@ -1,0 +1,52 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for 693346__consistency
+% SZS output start Saturation.
+cnf(u13,axiom,
+    (c_A(sK1(X0)))).
+
+cnf(u23,axiom,
+    (~p_r(X2,X1) | sK0(X1) = X2 | ~p_r(X0,X1) | ~c_A(X0) | sK0(X1) = X0 | ~c_A(X2) | X0 = X2)).
+
+cnf(u12,axiom,
+    (sK0(X0) != sK1(X0))).
+
+cnf(u30,axiom,
+    (~p_r(X1,X0) | ~c_A(X1) | sK0(X0) = X1 | sK1(X0) = X1)).
+
+cnf(u15,axiom,
+    (c_A(sK0(X0)))).
+
+cnf(u17,axiom,
+    (~p_r(X0,X2) | ~p_r(X0,X1) | X1 = X2)).
+
+cnf(u14,axiom,
+    (p_r(sK1(X0),X0))).
+
+cnf(u16,axiom,
+    (p_r(sK0(X0),X0))).
+
+cnf(u19,axiom,
+    (~p_r(sK0(X0),X1) | X0 = X1)).
+
+cnf(u18,axiom,
+    (~p_r(sK1(X0),X1) | X0 = X1)).
+
+cnf(u24,axiom,
+    (~p_r(X2,X1) | sK1(X1) = X2 | ~p_r(X0,X1) | ~c_A(X0) | sK1(X1) = X0 | ~c_A(X2) | X0 = X2)).
+
+cnf(u11,axiom,
+    (~p_r(X5,X0) | X3 = X5 | X4 = X5 | ~p_r(X3,X0) | ~c_A(X3) | ~p_r(X4,X0) | ~c_A(X4) | X3 = X4 | ~c_A(X5))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.004 s
+% Peak memory usage: 14 MB
+% Instructions burned: 38 (million)
+% ------------------------------
+% ------------------------------

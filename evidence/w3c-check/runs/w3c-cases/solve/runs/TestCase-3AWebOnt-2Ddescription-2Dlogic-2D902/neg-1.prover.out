@@ -1,0 +1,208 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for neg-1
+% SZS output start Saturation.
+cnf(u60,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | sK1 = X2 | sK1 = X1 | X1 = X2 | sK1 = X0 | X0 = X2 | X0 = X1 | sK1 = X3 | X0 = X3 | sK4 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK4 = X3 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | X2 = X3 | sK4 = X2 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X1 = X3 | sK4 = X1)).
+
+cnf(u64,axiom,
+    (sK1 != sK3)).
+
+cnf(u68,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | sK1 = X2 | sK1 = X1 | X1 = X2 | sK1 = X0 | X0 = X2 | X0 = X1 | sK1 = X3 | X0 = X3 | sK3 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X3 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | X2 = X3 | sK3 = X2 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X1 = X3 | sK3 = X1)).
+
+cnf(u72,axiom,
+    (sK1 != sK2)).
+
+cnf(u76,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | sK1 = X2 | sK1 = X1 | X1 = X2 | sK1 = X0 | X0 = X2 | X0 = X1 | sK1 = X3 | X0 = X3 | sK2 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X3 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | X2 = X3 | sK2 = X2 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X1 = X3 | sK2 = X1)).
+
+cnf(u87,axiom,
+    (sK0 != sK4)).
+
+cnf(u91,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | sK0 = X2 | sK0 = X1 | X1 = X2 | sK0 = X0 | X0 = X2 | X0 = X1 | sK0 = X3 | X0 = X3 | sK4 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK4 = X3 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | X2 = X3 | sK4 = X2 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X1 = X3 | sK4 = X1)).
+
+cnf(u95,axiom,
+    (sK0 != sK3)).
+
+cnf(u99,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | sK0 = X2 | sK0 = X1 | X1 = X2 | sK0 = X0 | X0 = X2 | X0 = X1 | sK0 = X3 | X0 = X3 | sK3 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X3 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | X2 = X3 | sK3 = X2 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X1 = X3 | sK3 = X1)).
+
+cnf(u103,axiom,
+    (sK0 != sK2)).
+
+cnf(u107,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | sK0 = X2 | sK0 = X1 | X1 = X2 | sK0 = X0 | X0 = X2 | X0 = X1 | sK0 = X3 | X0 = X3 | sK2 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X3 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | X2 = X3 | sK2 = X2 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X1 = X3 | sK2 = X1)).
+
+cnf(u40,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_premises902_A(sK4))).
+
+cnf(u42,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_premises902_A(sK2))).
+
+cnf(u128,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X3 | sK3 = X0 | sK3 = X1 | sK3 = X2 | X0 = X3 | X1 = X3 | X2 = X3 | sK4 = X3 | X0 = X1 | X0 = X2 | sK4 = X0 | X1 = X2 | sK4 = X1 | sK4 = X2)).
+
+cnf(u205,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK1 = X1 | X0 = X1 | sK1 = X2 | X0 = X2 | X1 = X2 | sK0 = X2 | sK4 = X2 | sK1 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK0 = X0 | sK4 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK0 = X1 | sK4 = X1)).
+
+cnf(u30,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_premises902_A(sK1))).
+
+cnf(u44,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X4) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | X0 = X4 | X1 = X4 | X2 = X4 | X3 = X4 | sK0 = X4 | X0 = X1 | X0 = X2 | X0 = X3 | sK0 = X0 | X1 = X2 | X1 = X3 | sK0 = X1 | X2 = X3 | sK0 = X2 | sK0 = X3)).
+
+cnf(u203,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK1 = X1 | X0 = X1 | sK1 = X2 | X0 = X2 | X1 = X2 | sK3 = X2 | sK4 = X2 | sK1 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X0 | sK4 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK3 = X1 | sK4 = X1)).
+
+cnf(u46,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X4) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | X0 = X4 | X1 = X4 | X2 = X4 | X3 = X4 | sK3 = X4 | X0 = X1 | X0 = X2 | X0 = X3 | sK3 = X0 | X1 = X2 | X1 = X3 | sK3 = X1 | X2 = X3 | sK3 = X2 | sK3 = X3)).
+
+cnf(u295,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X0 = X1 | sK0 = X1 | sK0 = X0 | sK1 = X1 | sK1 = X0 | sK2 = X1 | sK4 = X1 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X0 | sK4 = X0)).
+
+cnf(u32,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_premises902_B(sK4))).
+
+cnf(u219,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X0 = X1 | sK0 = X1 | sK0 = X0 | sK1 = X1 | sK1 = X0 | sK3 = X1 | sK4 = X1 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X0 | sK4 = X0)).
+
+cnf(u24,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_q(i_urn_w3c_check_witness1,sK4))).
+
+cnf(u252,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK1 = X1 | X0 = X1 | sK1 = X2 | X0 = X2 | X1 = X2 | sK0 = X2 | sK2 = X2 | sK1 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK0 = X0 | sK2 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK0 = X1 | sK2 = X1)).
+
+cnf(u26,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_q(i_urn_w3c_check_witness1,sK2))).
+
+cnf(u36,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,sK0))).
+
+cnf(u18,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_q(X0,X1) | c_http_www_w3_org_2002_03owlt_description_logic_premises902_B(X1))).
+
+cnf(u28,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_p(i_urn_w3c_check_witness1,sK1))).
+
+cnf(u45,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X4) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | X0 = X4 | X1 = X4 | X2 = X4 | X3 = X4 | sK4 = X4 | X0 = X1 | X0 = X2 | X0 = X3 | sK4 = X0 | X1 = X2 | X1 = X3 | sK4 = X1 | X2 = X3 | sK4 = X2 | sK4 = X3)).
+
+cnf(u22,axiom,
+    (sK2 != sK4)).
+
+cnf(u16,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_p(X0,X1) | c_http_www_w3_org_2002_03owlt_description_logic_premises902_A(X1))).
+
+cnf(u230,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK1 = X1 | X0 = X1 | sK1 = X2 | X0 = X2 | X1 = X2 | sK0 = X2 | sK3 = X2 | sK1 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK0 = X0 | sK3 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK0 = X1 | sK3 = X1)).
+
+cnf(u20,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X10) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X6) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X7) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X8) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X9) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X5) | X5 = X6 | X5 = X7 | X5 = X8 | X5 = X9 | X5 = X10 | X6 = X7 | X6 = X8 | X6 = X9 | X6 = X10 | X7 = X8 | X7 = X9 | X7 = X10 | X8 = X9 | X8 = X10 | X9 = X10)).
+
+cnf(u129,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X3 | sK2 = X0 | sK2 = X1 | sK2 = X2 | X0 = X3 | X1 = X3 | X2 = X3 | sK4 = X3 | X0 = X1 | X0 = X2 | sK4 = X0 | X1 = X2 | sK4 = X1 | sK4 = X2)).
+
+cnf(u218,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X0 = X1 | sK2 = X1 | sK2 = X0 | sK1 = X1 | sK1 = X0 | sK3 = X1 | sK4 = X1 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X0 | sK4 = X0)).
+
+cnf(u47,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X4) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | X0 = X4 | X1 = X4 | X2 = X4 | X3 = X4 | sK2 = X4 | X0 = X1 | X0 = X2 | X0 = X3 | sK2 = X0 | X1 = X2 | X1 = X3 | sK2 = X1 | X2 = X3 | sK2 = X2 | sK2 = X3)).
+
+cnf(u41,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_premises902_A(sK3))).
+
+cnf(u43,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X4) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | X0 = X4 | X1 = X4 | X2 = X4 | X3 = X4 | sK1 = X4 | X0 = X1 | X0 = X2 | X0 = X3 | sK1 = X0 | X1 = X2 | X1 = X3 | sK1 = X1 | X2 = X3 | sK1 = X2 | sK1 = X3)).
+
+cnf(u348,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X0 = X1 | sK0 = X1 | sK0 = X0 | sK1 = X1 | sK1 = X0 | sK2 = X1 | sK3 = X1 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X0 | sK3 = X0)).
+
+cnf(u144,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X3 | sK2 = X0 | sK2 = X1 | sK2 = X2 | X0 = X3 | X1 = X3 | X2 = X3 | sK3 = X3 | X0 = X1 | X0 = X2 | sK3 = X0 | X1 = X2 | sK3 = X1 | sK3 = X2)).
+
+cnf(u35,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,sK1))).
+
+cnf(u78,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X3) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK0 = X3 | sK0 = X0 | sK0 = X1 | sK0 = X2 | X0 = X3 | X1 = X3 | X2 = X3 | sK1 = X3 | X0 = X1 | X0 = X2 | sK1 = X0 | X1 = X2 | sK1 = X1 | sK1 = X2)).
+
+cnf(u37,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,sK4))).
+
+cnf(u39,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,sK2))).
+
+cnf(u33,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_premises902_B(sK3))).
+
+cnf(u31,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_premises902_A(sK0))).
+
+cnf(u204,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK1 = X1 | X0 = X1 | sK1 = X2 | X0 = X2 | X1 = X2 | sK2 = X2 | sK4 = X2 | sK1 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X0 | sK4 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK2 = X1 | sK4 = X1)).
+
+cnf(u25,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_q(i_urn_w3c_check_witness1,sK3))).
+
+cnf(u398,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | X0 = X1 | sK2 = X1 | sK2 = X0 | sK0 = X1 | sK0 = X0 | sK3 = X1 | sK4 = X1 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X0 | sK4 = X0)).
+
+cnf(u27,axiom,
+    (sK0 != sK1)).
+
+cnf(u17,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_q(X0,X1) | p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(X0,X1))).
+
+cnf(u34,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_premises902_B(sK2))).
+
+cnf(u19,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_premises902_B(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_premises902_A(X0))).
+
+cnf(u29,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_p(i_urn_w3c_check_witness1,sK0))).
+
+cnf(u284,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK0 = X1 | X0 = X1 | sK0 = X2 | X0 = X2 | X1 = X2 | sK2 = X2 | sK4 = X2 | sK0 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X0 | sK4 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK2 = X1 | sK4 = X1)).
+
+cnf(u38,axiom,
+    (p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,sK3))).
+
+cnf(u21,axiom,
+    (sK3 != sK4)).
+
+cnf(u243,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X0 | sK1 = X0 | sK0 = X0 | sK3 = X0 | sK4 = X0)).
+
+cnf(u337,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X2 | sK3 = X0 | sK3 = X1 | sK2 = X2 | sK2 = X0 | sK2 = X1 | X0 = X2 | X1 = X2 | sK4 = X2 | X0 = X1 | sK4 = X0 | sK4 = X1)).
+
+cnf(u23,axiom,
+    (sK2 != sK3)).
+
+cnf(u15,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_p(X0,X1) | p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(X0,X1))).
+
+cnf(u229,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK1 = X1 | X0 = X1 | sK1 = X2 | X0 = X2 | X1 = X2 | sK2 = X2 | sK3 = X2 | sK1 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X0 | sK3 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK2 = X1 | sK3 = X1)).
+
+cnf(u304,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK0 = X1 | X0 = X1 | sK0 = X2 | X0 = X2 | X1 = X2 | sK2 = X2 | sK3 = X2 | sK0 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK2 = X0 | sK3 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK2 = X1 | sK3 = X1)).
+
+cnf(u283,axiom,
+    (~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X2) | sK0 = X1 | X0 = X1 | sK0 = X2 | X0 = X2 | X1 = X2 | sK3 = X2 | sK4 = X2 | sK0 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X0) | sK3 = X0 | sK4 = X0 | ~p_http_www_w3_org_2002_03owlt_description_logic_premises902_r(i_urn_w3c_check_witness1,X1) | sK3 = X1 | sK4 = X1)).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.038 s
+% Peak memory usage: 17 MB
+% Instructions burned: 457 (million)
+% ------------------------------
+% ------------------------------

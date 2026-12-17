@@ -1,0 +1,522 @@
+% Preprocessing class: FSMSSMSSSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN with 3600s (1) cores
+% G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN with pid 846575 completed with status 1
+% Result found by G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN
+% No SInE strategy applied
+% Search class: FGUSS-FFMF33-SFFFFFNN
+% Scheduled 6 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_301_C18_F1_URBAN_S5PRR_RG_S070I with 2130s (1) cores
+% G-E--_301_C18_F1_URBAN_S5PRR_RG_S070I with pid 846580 completed with status 8
+% Starting G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN with 361s (1) cores
+% G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN with pid 869121 completed with status 1
+% Result found by G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN
+% Initializing proof state
+% Scanning for AC axioms
+%
+%cnf(i_0_127, plain, (esk1_1(X1)!=esk2_1(X1))).
+%
+%cnf(i_0_131, plain, (p_r(esk1_1(X1),X1))).
+%
+%cnf(i_0_129, plain, (p_r(esk2_1(X1),X1))).
+%
+%cnf(i_0_130, plain, (X2=X3|~p_r(esk1_1(X1),X3)|~p_r(esk1_1(X1),X2))).
+%
+%cnf(i_0_128, plain, (X2=X3|~p_r(esk2_1(X1),X3)|~p_r(esk2_1(X1),X2))).
+%
+%cnf(i_0_126, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|p_r(X3,esk3_4(X2,X3,X4,X1))|p_r(X4,esk5_4(X2,X3,X4,X1))|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_22, plain, (X2=X3|X2=X4|X3=X4|p_r(X3,esk5_4(X1,X2,X3,X4))|esk4_4(X1,X2,X3,X4)!=esk3_4(X1,X2,X3,X4)|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_2, plain, (X2=X3|X2=X4|X3=X4|esk4_4(X1,X2,X3,X4)!=esk3_4(X1,X2,X3,X4)|esk6_4(X1,X2,X3,X4)!=esk5_4(X1,X2,X3,X4)|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_12, plain, (X2=X3|X2=X4|X3=X4|p_r(X3,esk6_4(X1,X2,X3,X4))|esk4_4(X1,X2,X3,X4)!=esk3_4(X1,X2,X3,X4)|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_102, plain, (X2=X3|X2=X4|X3=X4|p_r(X2,esk3_4(X1,X2,X3,X4))|esk6_4(X1,X2,X3,X4)!=esk5_4(X1,X2,X3,X4)|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_52, plain, (X2=X3|X2=X4|X3=X4|p_r(X2,esk4_4(X1,X2,X3,X4))|esk6_4(X1,X2,X3,X4)!=esk5_4(X1,X2,X3,X4)|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_6, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|esk4_4(X2,X3,X4,X1)!=esk3_4(X2,X3,X4,X1)|esk6_4(X2,X3,X4,X1)!=esk5_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_4, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|esk4_4(X2,X3,X4,X1)!=esk3_4(X2,X3,X4,X1)|esk6_4(X2,X3,X4,X1)!=esk5_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_122, plain, (X2=X3|X2=X4|X3=X4|p_r(X2,esk3_4(X1,X2,X3,X4))|p_r(X3,esk5_4(X1,X2,X3,X4))|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_72, plain, (X2=X3|X2=X4|X3=X4|p_r(X2,esk4_4(X1,X2,X3,X4))|p_r(X3,esk5_4(X1,X2,X3,X4))|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_112, plain, (X2=X3|X2=X4|X3=X4|p_r(X2,esk3_4(X1,X2,X3,X4))|p_r(X3,esk6_4(X1,X2,X3,X4))|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_124, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|p_r(X3,esk3_4(X2,X3,X4,X1))|p_r(X4,esk5_4(X2,X3,X4,X1))|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_62, plain, (X2=X3|X2=X4|X3=X4|p_r(X2,esk4_4(X1,X2,X3,X4))|p_r(X3,esk6_4(X1,X2,X3,X4))|esk8_4(X1,X2,X3,X4)!=esk7_4(X1,X2,X3,X4)|~p_r(X4,X1)|~p_r(X3,X1)|~p_r(X2,X1))).
+%
+%cnf(i_0_26, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|p_r(X4,esk5_4(X2,X3,X4,X1))|esk4_4(X2,X3,X4,X1)!=esk3_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_24, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|p_r(X4,esk5_4(X2,X3,X4,X1))|esk4_4(X2,X3,X4,X1)!=esk3_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_16, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|p_r(X4,esk6_4(X2,X3,X4,X1))|esk4_4(X2,X3,X4,X1)!=esk3_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_14, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|p_r(X4,esk6_4(X2,X3,X4,X1))|esk4_4(X2,X3,X4,X1)!=esk3_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_106, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|p_r(X3,esk3_4(X2,X3,X4,X1))|esk6_4(X2,X3,X4,X1)!=esk5_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_104, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|p_r(X3,esk3_4(X2,X3,X4,X1))|esk6_4(X2,X3,X4,X1)!=esk5_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_56, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|p_r(X3,esk4_4(X2,X3,X4,X1))|esk6_4(X2,X3,X4,X1)!=esk5_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_54, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|p_r(X3,esk4_4(X2,X3,X4,X1))|esk6_4(X2,X3,X4,X1)!=esk5_4(X2,X3,X4,X1)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_76, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|p_r(X3,esk4_4(X2,X3,X4,X1))|p_r(X4,esk5_4(X2,X3,X4,X1))|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_74, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|p_r(X3,esk4_4(X2,X3,X4,X1))|p_r(X4,esk5_4(X2,X3,X4,X1))|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_116, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|p_r(X3,esk3_4(X2,X3,X4,X1))|p_r(X4,esk6_4(X2,X3,X4,X1))|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_114, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|p_r(X3,esk3_4(X2,X3,X4,X1))|p_r(X4,esk6_4(X2,X3,X4,X1))|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_66, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk7_4(X2,X3,X4,X1))|p_r(X3,esk4_4(X2,X3,X4,X1))|p_r(X4,esk6_4(X2,X3,X4,X1))|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_64, plain, (X1=X3|X1=X4|X3=X4|p_r(X1,esk8_4(X2,X3,X4,X1))|p_r(X3,esk4_4(X2,X3,X4,X1))|p_r(X4,esk6_4(X2,X3,X4,X1))|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+% Presaturation interreduction done
+%
+%cnf(i_0_127, plain, (esk1_1(X1)!=esk2_1(X1))).
+%
+%cnf(i_0_131, plain, (p_r(esk1_1(X1),X1))).
+%
+%cnf(i_0_129, plain, (p_r(esk2_1(X1),X1))).
+%
+%cnf(i_0_130, plain, (X1=X2|~p_r(esk1_1(X3),X2)|~p_r(esk1_1(X3),X1))).
+%
+%cnf(i_0_132, plain, (X1=X2|~p_r(esk1_1(X2),X1))).
+%
+%cnf(i_0_128, plain, (X1=X2|~p_r(esk2_1(X3),X2)|~p_r(esk2_1(X3),X1))).
+%
+%cnf(i_0_126, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk5_4(X4,X2,X3,X1))|p_r(X2,esk3_4(X4,X2,X3,X1))|p_r(X1,esk7_4(X4,X2,X3,X1))|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_133, plain, (X1=X2|~p_r(esk2_1(X2),X1))).
+%
+%cnf(i_0_2, plain, (X2=X3|X1=X3|X1=X2|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_22, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk5_4(X4,X1,X2,X3))|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_12, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk6_4(X4,X1,X2,X3))|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_102, plain, (X2=X3|X1=X3|X1=X2|p_r(X1,esk3_4(X4,X1,X2,X3))|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_52, plain, (X2=X3|X1=X3|X1=X2|p_r(X1,esk4_4(X4,X1,X2,X3))|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_136, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|esk4_4(X2,X3,X1,esk2_1(X2))!=esk3_4(X2,X3,X1,esk2_1(X2))|esk6_4(X2,X3,X1,esk2_1(X2))!=esk5_4(X2,X3,X1,esk2_1(X2))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_146, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|esk4_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk3_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk6_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk5_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_137, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|esk4_4(X2,X3,X1,esk1_1(X2))!=esk3_4(X2,X3,X1,esk1_1(X2))|esk6_4(X2,X3,X1,esk1_1(X2))!=esk5_4(X2,X3,X1,esk1_1(X2))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_147, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|esk4_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk3_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk6_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk5_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_6, plain, (X2=X3|X1=X3|X1=X2|p_r(X1,esk7_4(X4,X2,X3,X1))|esk4_4(X4,X2,X3,X1)!=esk3_4(X4,X2,X3,X1)|esk6_4(X4,X2,X3,X1)!=esk5_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_134, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_4, plain, (X2=X3|X1=X3|X1=X2|p_r(X1,esk8_4(X4,X2,X3,X1))|esk4_4(X4,X2,X3,X1)!=esk3_4(X4,X2,X3,X1)|esk6_4(X4,X2,X3,X1)!=esk5_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_122, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk5_4(X4,X1,X2,X3))|p_r(X1,esk3_4(X4,X1,X2,X3))|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_72, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk5_4(X4,X1,X2,X3))|p_r(X1,esk4_4(X4,X1,X2,X3))|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_112, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk6_4(X4,X1,X2,X3))|p_r(X1,esk3_4(X4,X1,X2,X3))|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_62, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk6_4(X4,X1,X2,X3))|p_r(X1,esk4_4(X4,X1,X2,X3))|esk8_4(X4,X1,X2,X3)!=esk7_4(X4,X1,X2,X3)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_138, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X1,esk5_4(X2,X3,X1,esk2_1(X2)))|esk4_4(X2,X3,X1,esk2_1(X2))!=esk3_4(X2,X3,X1,esk2_1(X2))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_161, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk4_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk3_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_139, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X1,esk5_4(X2,X3,X1,esk1_1(X2)))|esk4_4(X2,X3,X1,esk1_1(X2))!=esk3_4(X2,X3,X1,esk1_1(X2))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_162, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk4_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk3_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_124, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk5_4(X4,X2,X3,X1))|p_r(X2,esk3_4(X4,X2,X3,X1))|p_r(X1,esk8_4(X4,X2,X3,X1))|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_150, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_26, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk5_4(X4,X2,X3,X1))|p_r(X1,esk7_4(X4,X2,X3,X1))|esk4_4(X4,X2,X3,X1)!=esk3_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_24, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk5_4(X4,X2,X3,X1))|p_r(X1,esk8_4(X4,X2,X3,X1))|esk4_4(X4,X2,X3,X1)!=esk3_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_16, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk6_4(X4,X2,X3,X1))|p_r(X1,esk7_4(X4,X2,X3,X1))|esk4_4(X4,X2,X3,X1)!=esk3_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_14, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk6_4(X4,X2,X3,X1))|p_r(X1,esk8_4(X4,X2,X3,X1))|esk4_4(X4,X2,X3,X1)!=esk3_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_106, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk3_4(X4,X2,X3,X1))|p_r(X1,esk7_4(X4,X2,X3,X1))|esk6_4(X4,X2,X3,X1)!=esk5_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_140, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X1,esk6_4(X2,X3,X1,esk2_1(X2)))|esk4_4(X2,X3,X1,esk2_1(X2))!=esk3_4(X2,X3,X1,esk2_1(X2))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_175, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk4_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk3_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_141, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X1,esk6_4(X2,X3,X1,esk1_1(X2)))|esk4_4(X2,X3,X1,esk1_1(X2))!=esk3_4(X2,X3,X1,esk1_1(X2))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_176, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk4_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk3_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_104, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk3_4(X4,X2,X3,X1))|p_r(X1,esk8_4(X4,X2,X3,X1))|esk6_4(X4,X2,X3,X1)!=esk5_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_135, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_56, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk4_4(X4,X2,X3,X1))|p_r(X1,esk7_4(X4,X2,X3,X1))|esk6_4(X4,X2,X3,X1)!=esk5_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_54, plain, (X2=X3|X1=X3|X1=X2|p_r(X2,esk4_4(X4,X2,X3,X1))|p_r(X1,esk8_4(X4,X2,X3,X1))|esk6_4(X4,X2,X3,X1)!=esk5_4(X4,X2,X3,X1)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_76, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk5_4(X4,X2,X3,X1))|p_r(X2,esk4_4(X4,X2,X3,X1))|p_r(X1,esk7_4(X4,X2,X3,X1))|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_74, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk5_4(X4,X2,X3,X1))|p_r(X2,esk4_4(X4,X2,X3,X1))|p_r(X1,esk8_4(X4,X2,X3,X1))|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_116, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk6_4(X4,X2,X3,X1))|p_r(X2,esk3_4(X4,X2,X3,X1))|p_r(X1,esk7_4(X4,X2,X3,X1))|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_142, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk3_4(X2,X3,X1,esk2_1(X2)))|esk6_4(X2,X3,X1,esk2_1(X2))!=esk5_4(X2,X3,X1,esk2_1(X2))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_190, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(X1,esk3_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk6_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk5_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_143, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk3_4(X2,X3,X1,esk1_1(X2)))|esk6_4(X2,X3,X1,esk1_1(X2))!=esk5_4(X2,X3,X1,esk1_1(X2))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_191, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(X1,esk3_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk6_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk5_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_114, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk6_4(X4,X2,X3,X1))|p_r(X2,esk3_4(X4,X2,X3,X1))|p_r(X1,esk8_4(X4,X2,X3,X1))|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_179, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_66, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk6_4(X4,X2,X3,X1))|p_r(X2,esk4_4(X4,X2,X3,X1))|p_r(X1,esk7_4(X4,X2,X3,X1))|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_64, plain, (X2=X3|X1=X3|X1=X2|p_r(X3,esk6_4(X4,X2,X3,X1))|p_r(X2,esk4_4(X4,X2,X3,X1))|p_r(X1,esk8_4(X4,X2,X3,X1))|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_144, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk4_4(X2,X3,X1,esk2_1(X2)))|esk6_4(X2,X3,X1,esk2_1(X2))!=esk5_4(X2,X3,X1,esk2_1(X2))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_198, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(X1,esk4_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk6_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk5_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_163, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_145, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk4_4(X2,X3,X1,esk1_1(X2)))|esk6_4(X2,X3,X1,esk1_1(X2))!=esk5_4(X2,X3,X1,esk1_1(X2))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_200, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(X1,esk4_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk6_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk5_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_148, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|esk4_4(X2,X1,esk2_1(X2),X3)!=esk3_4(X2,X1,esk2_1(X2),X3)|esk6_4(X2,X1,esk2_1(X2),X3)!=esk5_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_201, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_149, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|esk4_4(X2,X1,esk1_1(X2),X3)!=esk3_4(X2,X1,esk1_1(X2),X3)|esk6_4(X2,X1,esk1_1(X2),X3)!=esk5_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_199, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_202, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_151, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|esk4_4(X2,X1,esk2_1(X2),X3)!=esk3_4(X2,X1,esk2_1(X2),X3)|esk6_4(X2,X1,esk2_1(X2),X3)!=esk5_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_203, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_152, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|esk4_4(X2,X1,esk1_1(X2),X3)!=esk3_4(X2,X1,esk1_1(X2),X3)|esk6_4(X2,X1,esk1_1(X2),X3)!=esk5_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_164, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_204, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_153, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk3_4(X2,X3,X1,esk2_1(X2)))|p_r(X1,esk5_4(X2,X3,X1,esk2_1(X2)))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_206, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),esk2_1(X2)))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_154, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk3_4(X2,X3,X1,esk1_1(X2)))|p_r(X1,esk5_4(X2,X3,X1,esk1_1(X2)))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_155, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk4_4(X2,X3,X1,esk2_1(X2)))|p_r(X1,esk5_4(X2,X3,X1,esk2_1(X2)))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_205, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_156, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk4_4(X2,X3,X1,esk1_1(X2)))|p_r(X1,esk5_4(X2,X3,X1,esk1_1(X2)))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_157, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk3_4(X2,X3,X1,esk2_1(X2)))|p_r(X1,esk6_4(X2,X3,X1,esk2_1(X2)))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_158, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk3_4(X2,X3,X1,esk1_1(X2)))|p_r(X1,esk6_4(X2,X3,X1,esk1_1(X2)))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_159, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk4_4(X2,X3,X1,esk2_1(X2)))|p_r(X1,esk6_4(X2,X3,X1,esk2_1(X2)))|esk8_4(X2,X3,X1,esk2_1(X2))!=esk7_4(X2,X3,X1,esk2_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_207, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),esk1_1(X2)))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_208, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),esk2_1(X2)))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_209, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),esk1_1(X2)))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_210, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),esk2_1(X2)))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_211, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),esk1_1(X2)))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_160, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk4_4(X2,X3,X1,esk1_1(X2)))|p_r(X1,esk6_4(X2,X3,X1,esk1_1(X2)))|esk8_4(X2,X3,X1,esk1_1(X2))!=esk7_4(X2,X3,X1,esk1_1(X2))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_212, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),esk2_1(X2)))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_173, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),X3))|esk6_4(X2,X1,esk2_1(X2),X3)!=esk5_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_174, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),X3))|esk6_4(X2,X1,esk1_1(X2),X3)!=esk5_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_177, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),X3))|esk6_4(X2,X1,esk2_1(X2),X3)!=esk5_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_178, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),X3))|esk6_4(X2,X1,esk1_1(X2),X3)!=esk5_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_213, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),esk1_1(X2)))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+%
+%cnf(i_0_214, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_215, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_216, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_217, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_165, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|esk4_4(X2,X1,esk2_1(X2),X3)!=esk3_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_218, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_180, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),X3))|esk6_4(X2,X1,esk2_1(X2),X3)!=esk5_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_181, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),X3))|esk6_4(X2,X1,esk1_1(X2),X3)!=esk5_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_182, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),X3))|esk6_4(X2,X1,esk2_1(X2),X3)!=esk5_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_183, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),X3))|esk6_4(X2,X1,esk1_1(X2),X3)!=esk5_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_219, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_220, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_221, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_222, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_166, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|esk4_4(X2,X1,esk1_1(X2),X3)!=esk3_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_167, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|esk4_4(X2,X1,esk2_1(X2),X3)!=esk3_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_223, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_224, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_168, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|esk4_4(X2,X1,esk1_1(X2),X3)!=esk3_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_225, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_169, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|esk4_4(X2,X1,esk2_1(X2),X3)!=esk3_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_226, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_170, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|esk4_4(X2,X1,esk1_1(X2),X3)!=esk3_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_227, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_171, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|esk4_4(X2,X1,esk2_1(X2),X3)!=esk3_4(X2,X1,esk2_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_228, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_172, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|esk4_4(X2,X1,esk1_1(X2),X3)!=esk3_4(X2,X1,esk1_1(X2),X3)|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_229, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+%
+%cnf(i_0_184, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_185, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_186, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_187, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_230, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_231, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_232, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_233, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_188, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_189, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_234, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_192, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_193, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_194, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_195, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk7_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_235, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_236, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_237, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_238, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_239, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_196, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk2_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_240, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+%
+%cnf(i_0_197, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),X3))|p_r(X3,esk8_4(X2,X1,esk1_1(X2),X3))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),X3))|~p_r(X1,X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_241, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+
+% No proof found!
+% SZS status Satisfiable
+% Processed positive unit clauses:
+cnf(i_0_131, plain, (p_r(esk1_1(X1),X1))).
+cnf(i_0_129, plain, (p_r(esk2_1(X1),X1))).
+
+% Processed negative unit clauses:
+cnf(i_0_127, plain, (esk1_1(X1)!=esk2_1(X1))).
+
+% Processed non-unit clauses:
+cnf(i_0_130, plain, (X1=X2|~p_r(esk1_1(X3),X2)|~p_r(esk1_1(X3),X1))).
+cnf(i_0_132, plain, (X1=X2|~p_r(esk1_1(X2),X1))).
+cnf(i_0_128, plain, (X1=X2|~p_r(esk2_1(X3),X2)|~p_r(esk2_1(X3),X1))).
+cnf(i_0_126, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk5_4(X4,X1,X2,X3))|p_r(X1,esk3_4(X4,X1,X2,X3))|p_r(X3,esk7_4(X4,X1,X2,X3))|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_133, plain, (X1=X2|~p_r(esk2_1(X2),X1))).
+cnf(i_0_2, plain, (X1=X2|X3=X2|X3=X1|esk4_4(X4,X3,X1,X2)!=esk3_4(X4,X3,X1,X2)|esk6_4(X4,X3,X1,X2)!=esk5_4(X4,X3,X1,X2)|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_22, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk5_4(X4,X3,X1,X2))|esk4_4(X4,X3,X1,X2)!=esk3_4(X4,X3,X1,X2)|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_12, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk6_4(X4,X3,X1,X2))|esk4_4(X4,X3,X1,X2)!=esk3_4(X4,X3,X1,X2)|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_102, plain, (X1=X2|X3=X2|X3=X1|p_r(X3,esk3_4(X4,X3,X1,X2))|esk6_4(X4,X3,X1,X2)!=esk5_4(X4,X3,X1,X2)|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_52, plain, (X1=X2|X3=X2|X3=X1|p_r(X3,esk4_4(X4,X3,X1,X2))|esk6_4(X4,X3,X1,X2)!=esk5_4(X4,X3,X1,X2)|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_136, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|esk4_4(X2,X1,X3,esk2_1(X2))!=esk3_4(X2,X1,X3,esk2_1(X2))|esk6_4(X2,X1,X3,esk2_1(X2))!=esk5_4(X2,X1,X3,esk2_1(X2))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_146, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|esk4_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk3_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk6_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk5_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_137, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|esk4_4(X2,X1,X3,esk1_1(X2))!=esk3_4(X2,X1,X3,esk1_1(X2))|esk6_4(X2,X1,X3,esk1_1(X2))!=esk5_4(X2,X1,X3,esk1_1(X2))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_147, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|esk4_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk3_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk6_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk5_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_6, plain, (X1=X2|X3=X2|X3=X1|p_r(X3,esk7_4(X4,X1,X2,X3))|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_134, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk5_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk2_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_4, plain, (X1=X2|X3=X2|X3=X1|p_r(X3,esk8_4(X4,X1,X2,X3))|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_122, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk5_4(X4,X3,X1,X2))|p_r(X3,esk3_4(X4,X3,X1,X2))|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_72, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk5_4(X4,X3,X1,X2))|p_r(X3,esk4_4(X4,X3,X1,X2))|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_112, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk6_4(X4,X3,X1,X2))|p_r(X3,esk3_4(X4,X3,X1,X2))|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_62, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk6_4(X4,X3,X1,X2))|p_r(X3,esk4_4(X4,X3,X1,X2))|esk8_4(X4,X3,X1,X2)!=esk7_4(X4,X3,X1,X2)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_138, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X3,esk5_4(X2,X1,X3,esk2_1(X2)))|esk4_4(X2,X1,X3,esk2_1(X2))!=esk3_4(X2,X1,X3,esk2_1(X2))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_161, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk4_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk3_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_139, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X3,esk5_4(X2,X1,X3,esk1_1(X2)))|esk4_4(X2,X1,X3,esk1_1(X2))!=esk3_4(X2,X1,X3,esk1_1(X2))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_162, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk4_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk3_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_124, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk5_4(X4,X1,X2,X3))|p_r(X1,esk3_4(X4,X1,X2,X3))|p_r(X3,esk8_4(X4,X1,X2,X3))|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_150, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_26, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk5_4(X4,X1,X2,X3))|p_r(X3,esk7_4(X4,X1,X2,X3))|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_24, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk5_4(X4,X1,X2,X3))|p_r(X3,esk8_4(X4,X1,X2,X3))|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_16, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk6_4(X4,X1,X2,X3))|p_r(X3,esk7_4(X4,X1,X2,X3))|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_14, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk6_4(X4,X1,X2,X3))|p_r(X3,esk8_4(X4,X1,X2,X3))|esk4_4(X4,X1,X2,X3)!=esk3_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_106, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk3_4(X4,X1,X2,X3))|p_r(X3,esk7_4(X4,X1,X2,X3))|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_140, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X3,esk6_4(X2,X1,X3,esk2_1(X2)))|esk4_4(X2,X1,X3,esk2_1(X2))!=esk3_4(X2,X1,X3,esk2_1(X2))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_175, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk4_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk3_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_141, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X3,esk6_4(X2,X1,X3,esk1_1(X2)))|esk4_4(X2,X1,X3,esk1_1(X2))!=esk3_4(X2,X1,X3,esk1_1(X2))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_176, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk4_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk3_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_104, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk3_4(X4,X1,X2,X3))|p_r(X3,esk8_4(X4,X1,X2,X3))|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_135, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk5_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk1_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_56, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk4_4(X4,X1,X2,X3))|p_r(X3,esk7_4(X4,X1,X2,X3))|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_54, plain, (X1=X2|X3=X2|X3=X1|p_r(X1,esk4_4(X4,X1,X2,X3))|p_r(X3,esk8_4(X4,X1,X2,X3))|esk6_4(X4,X1,X2,X3)!=esk5_4(X4,X1,X2,X3)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_76, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk5_4(X4,X1,X2,X3))|p_r(X1,esk4_4(X4,X1,X2,X3))|p_r(X3,esk7_4(X4,X1,X2,X3))|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_74, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk5_4(X4,X1,X2,X3))|p_r(X1,esk4_4(X4,X1,X2,X3))|p_r(X3,esk8_4(X4,X1,X2,X3))|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_116, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk6_4(X4,X1,X2,X3))|p_r(X1,esk3_4(X4,X1,X2,X3))|p_r(X3,esk7_4(X4,X1,X2,X3))|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_142, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk3_4(X2,X1,X3,esk2_1(X2)))|esk6_4(X2,X1,X3,esk2_1(X2))!=esk5_4(X2,X1,X3,esk2_1(X2))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_190, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(X1,esk3_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk6_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk5_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_143, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk3_4(X2,X1,X3,esk1_1(X2)))|esk6_4(X2,X1,X3,esk1_1(X2))!=esk5_4(X2,X1,X3,esk1_1(X2))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_191, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(X1,esk3_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk6_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk5_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_114, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk6_4(X4,X1,X2,X3))|p_r(X1,esk3_4(X4,X1,X2,X3))|p_r(X3,esk8_4(X4,X1,X2,X3))|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_179, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_66, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk6_4(X4,X1,X2,X3))|p_r(X1,esk4_4(X4,X1,X2,X3))|p_r(X3,esk7_4(X4,X1,X2,X3))|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_64, plain, (X1=X2|X3=X2|X3=X1|p_r(X2,esk6_4(X4,X1,X2,X3))|p_r(X1,esk4_4(X4,X1,X2,X3))|p_r(X3,esk8_4(X4,X1,X2,X3))|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_144, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk4_4(X2,X1,X3,esk2_1(X2)))|esk6_4(X2,X1,X3,esk2_1(X2))!=esk5_4(X2,X1,X3,esk2_1(X2))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_198, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(X1,esk4_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk6_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk5_4(X2,X1,esk1_1(X2),esk2_1(X2))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_163, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk5_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk2_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_145, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk4_4(X2,X1,X3,esk1_1(X2)))|esk6_4(X2,X1,X3,esk1_1(X2))!=esk5_4(X2,X1,X3,esk1_1(X2))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_200, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(X1,esk4_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk6_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk5_4(X2,X1,esk2_1(X2),esk1_1(X2))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_148, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|esk4_4(X2,X3,esk2_1(X2),X1)!=esk3_4(X2,X3,esk2_1(X2),X1)|esk6_4(X2,X3,esk2_1(X2),X1)!=esk5_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_201, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_149, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|esk4_4(X2,X3,esk1_1(X2),X1)!=esk3_4(X2,X3,esk1_1(X2),X1)|esk6_4(X2,X3,esk1_1(X2),X1)!=esk5_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_199, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_202, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_151, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|esk4_4(X2,X3,esk2_1(X2),X1)!=esk3_4(X2,X3,esk2_1(X2),X1)|esk6_4(X2,X3,esk2_1(X2),X1)!=esk5_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_203, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_152, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|esk4_4(X2,X3,esk1_1(X2),X1)!=esk3_4(X2,X3,esk1_1(X2),X1)|esk6_4(X2,X3,esk1_1(X2),X1)!=esk5_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_164, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk5_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk1_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_204, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_153, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk3_4(X2,X1,X3,esk2_1(X2)))|p_r(X3,esk5_4(X2,X1,X3,esk2_1(X2)))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_206, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),esk2_1(X2)))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_154, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk3_4(X2,X1,X3,esk1_1(X2)))|p_r(X3,esk5_4(X2,X1,X3,esk1_1(X2)))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_155, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk4_4(X2,X1,X3,esk2_1(X2)))|p_r(X3,esk5_4(X2,X1,X3,esk2_1(X2)))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_205, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_156, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk4_4(X2,X1,X3,esk1_1(X2)))|p_r(X3,esk5_4(X2,X1,X3,esk1_1(X2)))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_157, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk3_4(X2,X1,X3,esk2_1(X2)))|p_r(X3,esk6_4(X2,X1,X3,esk2_1(X2)))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_158, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk3_4(X2,X1,X3,esk1_1(X2)))|p_r(X3,esk6_4(X2,X1,X3,esk1_1(X2)))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_159, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk4_4(X2,X1,X3,esk2_1(X2)))|p_r(X3,esk6_4(X2,X1,X3,esk2_1(X2)))|esk8_4(X2,X1,X3,esk2_1(X2))!=esk7_4(X2,X1,X3,esk2_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_207, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),esk1_1(X2)))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_208, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk5_4(X2,X1,esk1_1(X2),esk2_1(X2)))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_209, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk5_4(X2,X1,esk2_1(X2),esk1_1(X2)))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_210, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),esk2_1(X2)))|p_r(X1,esk3_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_211, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),esk1_1(X2)))|p_r(X1,esk3_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_160, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk4_4(X2,X1,X3,esk1_1(X2)))|p_r(X3,esk6_4(X2,X1,X3,esk1_1(X2)))|esk8_4(X2,X1,X3,esk1_1(X2))!=esk7_4(X2,X1,X3,esk1_1(X2))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_212, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk6_4(X2,X1,esk1_1(X2),esk2_1(X2)))|p_r(X1,esk4_4(X2,X1,esk1_1(X2),esk2_1(X2)))|esk8_4(X2,X1,esk1_1(X2),esk2_1(X2))!=esk7_4(X2,X1,esk1_1(X2),esk2_1(X2))|~p_r(X1,X2))).
+cnf(i_0_173, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk2_1(X2),X1))|esk6_4(X2,X3,esk2_1(X2),X1)!=esk5_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_174, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk1_1(X2),X1))|esk6_4(X2,X3,esk1_1(X2),X1)!=esk5_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_177, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk2_1(X2),X1))|esk6_4(X2,X3,esk2_1(X2),X1)!=esk5_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_178, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk1_1(X2),X1))|esk6_4(X2,X3,esk1_1(X2),X1)!=esk5_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_213, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk6_4(X2,X1,esk2_1(X2),esk1_1(X2)))|p_r(X1,esk4_4(X2,X1,esk2_1(X2),esk1_1(X2)))|esk8_4(X2,X1,esk2_1(X2),esk1_1(X2))!=esk7_4(X2,X1,esk2_1(X2),esk1_1(X2))|~p_r(X1,X2))).
+cnf(i_0_214, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_215, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_216, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_217, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_165, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk5_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|esk4_4(X2,X3,esk2_1(X2),X1)!=esk3_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_218, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_180, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk2_1(X2),X1))|esk6_4(X2,X3,esk2_1(X2),X1)!=esk5_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_181, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk1_1(X2),X1))|esk6_4(X2,X3,esk1_1(X2),X1)!=esk5_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_182, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk2_1(X2),X1))|esk6_4(X2,X3,esk2_1(X2),X1)!=esk5_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_183, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk1_1(X2),X1))|esk6_4(X2,X3,esk1_1(X2),X1)!=esk5_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_219, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_220, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_221, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk6_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk5_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_222, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk6_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk5_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_166, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk5_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|esk4_4(X2,X3,esk1_1(X2),X1)!=esk3_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_167, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk5_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|esk4_4(X2,X3,esk2_1(X2),X1)!=esk3_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_223, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_224, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_168, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk5_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|esk4_4(X2,X3,esk1_1(X2),X1)!=esk3_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_225, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_169, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk6_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|esk4_4(X2,X3,esk2_1(X2),X1)!=esk3_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_226, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_170, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk6_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|esk4_4(X2,X3,esk1_1(X2),X1)!=esk3_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_227, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_171, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk6_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|esk4_4(X2,X3,esk2_1(X2),X1)!=esk3_4(X2,X3,esk2_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_228, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|esk4_4(X2,esk1_1(X2),esk2_1(X2),X1)!=esk3_4(X2,esk1_1(X2),esk2_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_172, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk6_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|esk4_4(X2,X3,esk1_1(X2),X1)!=esk3_4(X2,X3,esk1_1(X2),X1)|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_229, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|esk4_4(X2,esk2_1(X2),esk1_1(X2),X1)!=esk3_4(X2,esk2_1(X2),esk1_1(X2),X1)|~p_r(X1,X2))).
+cnf(i_0_184, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk5_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk2_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_185, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk5_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk1_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_186, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk5_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk2_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_187, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk5_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk1_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_230, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_231, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_232, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk5_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_233, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk5_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_188, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk6_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk2_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_189, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk6_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk1_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_234, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_192, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk6_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk2_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_193, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk6_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk3_4(X2,X3,esk1_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_194, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk6_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk2_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_195, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk6_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk7_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk1_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_235, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_236, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk3_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_237, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk3_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_238, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk7_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_239, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk7_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_196, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|p_r(esk2_1(X2),esk6_4(X2,X3,esk2_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk2_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk2_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_240, plain, (X1=esk1_1(X2)|X1=esk2_1(X2)|p_r(esk1_1(X2),esk4_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(esk2_1(X2),esk6_4(X2,esk1_1(X2),esk2_1(X2),X1))|p_r(X1,esk8_4(X2,esk1_1(X2),esk2_1(X2),X1))|~p_r(X1,X2))).
+cnf(i_0_197, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|p_r(esk1_1(X2),esk6_4(X2,X3,esk1_1(X2),X1))|p_r(X1,esk8_4(X2,X3,esk1_1(X2),X1))|p_r(X3,esk4_4(X2,X3,esk1_1(X2),X1))|~p_r(X3,X2)|~p_r(X1,X2))).
+cnf(i_0_241, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|p_r(esk2_1(X2),esk4_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(esk1_1(X2),esk6_4(X2,esk2_1(X2),esk1_1(X2),X1))|p_r(X1,esk8_4(X2,esk2_1(X2),esk1_1(X2),X1))|~p_r(X1,X2))).
+
+% Unprocessed positive unit clauses:
+
+% Unprocessed negative unit clauses:
+
+% Unprocessed non-unit clauses:
+
+

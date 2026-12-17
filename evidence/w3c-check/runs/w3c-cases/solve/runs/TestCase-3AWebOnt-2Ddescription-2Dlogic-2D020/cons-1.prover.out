@@ -1,0 +1,964 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for cons-1
+% SZS output start Saturation.
+cnf(u2145,axiom,
+    (sK15(i_genid821) != sK13(i_genid821))).
+
+cnf(u2149,axiom,
+    (sK15(i_genid821) != sK12(i_genid821))).
+
+cnf(u2154,axiom,
+    (sK16(i_genid821) = sK12(i_genid821))).
+
+cnf(u2157,axiom,
+    (sK13(i_genid821) != sK12(i_genid821))).
+
+cnf(u2161,axiom,
+    (sK14(i_genid821) != sK12(i_genid821))).
+
+cnf(u2165,axiom,
+    (sK15(i_genid821) != sK14(i_genid821))).
+
+cnf(u2169,axiom,
+    (sK16(i_genid821) != sK13(i_genid821))).
+
+cnf(u2173,axiom,
+    (sK16(i_genid821) != sK14(i_genid821))).
+
+cnf(u2177,axiom,
+    (sK13(i_genid821) != sK14(i_genid821))).
+
+cnf(u2181,axiom,
+    (sK15(i_genid821) != sK16(i_genid821))).
+
+cnf(u2191,axiom,
+    (sK16(i_genid821) != sK11(i_genid821))).
+
+cnf(u2195,axiom,
+    (sK13(i_genid821) != sK11(i_genid821))).
+
+cnf(u2199,axiom,
+    (sK14(i_genid821) != sK11(i_genid821))).
+
+cnf(u2203,axiom,
+    (sK12(i_genid821) != sK11(i_genid821))).
+
+cnf(u2232,axiom,
+    (sK15(i_genid821) != sK10(i_genid821))).
+
+cnf(u2236,axiom,
+    (sK13(i_genid821) != sK10(i_genid821))).
+
+cnf(u2241,axiom,
+    (sK14(i_genid821) = sK10(i_genid821))).
+
+cnf(u2244,axiom,
+    (sK12(i_genid821) != sK10(i_genid821))).
+
+cnf(u2250,axiom,
+    (sK15(i_genid821) = sK11(i_genid821))).
+
+cnf(u2283,axiom,
+    (sK11(i_genid821) != sK10(i_genid821))).
+
+cnf(u2554,axiom,
+    (sK16(i_genid821) != sK10(i_genid821))).
+
+cnf(u2559,axiom,
+    (sK15(i_genid821) != sK9(i_genid821))).
+
+cnf(u2563,axiom,
+    (sK16(i_genid821) != sK9(i_genid821))).
+
+cnf(u2567,axiom,
+    (sK11(i_genid821) != sK9(i_genid821))).
+
+cnf(u2571,axiom,
+    (sK12(i_genid821) != sK9(i_genid821))).
+
+cnf(u2576,axiom,
+    (sK10(i_genid821) != sK9(i_genid821))).
+
+cnf(u2666,axiom,
+    (sK14(i_genid821) != sK9(i_genid821))).
+
+cnf(u2671,axiom,
+    (sK13(i_genid821) = sK9(i_genid821))).
+
+cnf(u98,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK11(X0)) | ~sP5(X0))).
+
+cnf(u97,axiom,
+    (~c_http_oiled_man_example_net_test_p2(sK11(X0)) | ~sP5(X0))).
+
+cnf(u379,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK10(X0) | sK10(X0) = X2 | sK10(X0) = sK15(X0) | sK9(X0) = X2 | sK9(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK10(X0) = X1 | ~sP8(X0))).
+
+cnf(u3999,axiom,
+    (c_http_oiled_man_example_net_test_p3(sK11(i_genid821)))).
+
+cnf(u56,axiom,
+    (~sP8(X0) | sP1(X0))).
+
+cnf(u100,axiom,
+    (~c_http_oiled_man_example_net_test_p2(sK12(X0)) | ~sP4(X0))).
+
+cnf(u63,axiom,
+    (c_http_oiled_man_example_net_test_p1(sK9(X0)) | ~sP7(X0))).
+
+cnf(u340,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK12(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK15(X0) | sK12(X0) = X2 | sK12(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u853,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK12(X0) = sK14(X0) | sK12(X0) = X1 | sK10(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u682,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK11(X0) = sK14(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u4002,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK11(i_genid821)))).
+
+cnf(u681,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK11(X0) = sK14(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1155,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK12(X0) | sK12(X0) = sK13(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK13(X0) | sK9(X0) = sK13(X0) | sK10(X0) = sK12(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK13(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u1143,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK12(X0) | sK12(X0) = sK13(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK13(X0) | sK9(X0) = sK13(X0) | sK11(X0) = sK12(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK13(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u744,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK10(X0) = sK13(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u588,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK13(X0) = X1 | sK11(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u1085,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK14(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK12(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK14(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u903,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK10(X0) = X1 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u506,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK12(X0) | sK10(X0) = X2 | sK10(X0) = sK12(X0) | sK12(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK12(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u4490,axiom,
+    (c_http_oiled_man_example_net_test_p1(sK9(i_genid821)))).
+
+cnf(u731,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u1742,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK14(X0))).
+
+cnf(u1259,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK13(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK11(X0) = sK14(X0) | sK11(X0) = sK13(X0) | sK11(X0) = sK16(X0) | sK11(X0) = sK15(X0) | sK13(X0) = sK15(X0))).
+
+cnf(u1714,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK12(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK10(X0) = sK13(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK15(X0) | sK10(X0) = sK14(X0) | sK12(X0) = sK14(X0))).
+
+cnf(u1713,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK12(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK11(X0) = sK13(X0) | sK11(X0) = sK12(X0) | sK11(X0) = sK15(X0) | sK11(X0) = sK14(X0) | sK12(X0) = sK14(X0))).
+
+cnf(u139,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK16(X2) = X0 | sK9(X2) = X3 | sK9(X2) = X1 | sK16(X2) = sK9(X2) | X1 = X3 | sK16(X2) = X3 | sK16(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK9(X2) = X0 | ~sP8(X2))).
+
+cnf(u952,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK15(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u904,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK9(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u135,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK16(X2) = X0 | sK13(X2) = X3 | sK13(X2) = X1 | sK16(X2) = sK13(X2) | X1 = X3 | sK16(X2) = X3 | sK16(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK13(X2) = X0 | ~sP8(X2))).
+
+cnf(u326,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK12(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK15(X0) | sK12(X0) = X2 | sK12(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u250,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK13(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK16(X0) | sK13(X0) = X2 | sK13(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK13(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u91,axiom,
+    (sP3(i_genid821))).
+
+cnf(u415,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK14(X0) | sK10(X0) = X2 | sK10(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u94,axiom,
+    (sP6(i_genid821))).
+
+cnf(u252,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK16(X0) | sK11(X0) = X2 | sK11(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u93,axiom,
+    (sP5(i_genid821))).
+
+cnf(u401,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK14(X0) | sK11(X0) = X2 | sK11(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u668,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK12(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u87,axiom,
+    (sP8(i_genid821))).
+
+cnf(u74,axiom,
+    (p_http_oiled_man_example_net_test_r(X0,sK14(X0)) | ~sP2(X0))).
+
+cnf(u73,axiom,
+    (c_http_oiled_man_example_net_test_p2(sK14(X0)) | ~sP2(X0))).
+
+cnf(u239,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK15(X0) | sK15(X0) = X2 | sK15(X0) = sK16(X0) | sK9(X0) = X2 | sK9(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u76,axiom,
+    (p_http_oiled_man_example_net_test_r(X0,sK15(X0)) | ~sP1(X0))).
+
+cnf(u67,axiom,
+    (c_http_oiled_man_example_net_test_p3(sK11(X0)) | ~sP5(X0))).
+
+cnf(u4000,axiom,
+    (p_http_oiled_man_example_net_test_r(i_genid821,sK11(i_genid821)))).
+
+cnf(u416,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK14(X0) | sK9(X0) = X2 | sK9(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u400,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK12(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK14(X0) | sK12(X0) = X2 | sK12(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u69,axiom,
+    (c_http_oiled_man_example_net_test_p4(sK12(X0)) | ~sP4(X0))).
+
+cnf(u2044,axiom,
+    (~sP8(X0) | sK12(X0) = sK14(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK14(X0) | sK10(X0) = sK14(X0) | sK11(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK14(X0) | sK9(X0) = sK12(X0) | sK10(X0) = sK12(X0))).
+
+cnf(u1344,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK11(X0) = sK15(X0))).
+
+cnf(u1728,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK10(X0) = sK13(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK15(X0) | sK10(X0) = sK14(X0) | sK11(X0) = sK14(X0))).
+
+cnf(u178,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK13(X2) = X0 | sK12(X2) = X3 | sK12(X2) = X1 | sK12(X2) = sK13(X2) | X1 = X3 | sK13(X2) = X3 | sK13(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK12(X2) = X0 | ~sP8(X2))).
+
+cnf(u629,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK10(X0) = sK15(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u1844,axiom,
+    (~sP8(X0) | sK13(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK13(X0) | sK11(X0) = sK13(X0))).
+
+cnf(u180,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK13(X2) = X0 | sK10(X2) = X3 | sK10(X2) = X1 | sK10(X2) = sK13(X2) | X1 = X3 | sK13(X2) = X3 | sK13(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK10(X2) = X0 | ~sP8(X2))).
+
+cnf(u1261,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK13(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK13(X0) = sK15(X0))).
+
+cnf(u654,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK10(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK13(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u329,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK15(X0) | sK9(X0) = X2 | sK9(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u653,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK13(X0) = X1 | sK11(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u3635,axiom,
+    (p_http_oiled_man_example_net_test_r(i_genid821,sK10(i_genid821)))).
+
+cnf(u1969,axiom,
+    (~sP8(X0) | sK13(X0) = sK14(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK11(X0) = sK14(X0) | sK12(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK11(X0) = sK13(X0))).
+
+cnf(u838,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK13(X0) = X1 | sK11(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1290,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK11(X0) = sK15(X0))).
+
+cnf(u1627,axiom,
+    (~sP8(X0) | sK13(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK13(X0) | sK10(X0) = sK13(X0))).
+
+cnf(u281,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK16(X0) | sK9(X0) = X2 | sK9(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u1588,axiom,
+    (~sP8(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK13(X0) | sK11(X0) = sK13(X0))).
+
+cnf(u1037,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK14(X0) | sK9(X0) = sK14(X0) | sK11(X0) = sK13(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u1919,axiom,
+    (~sP8(X0) | sK12(X0) = sK15(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK12(X0) | sK10(X0) = sK12(X0))).
+
+cnf(u106,axiom,
+    (~c_http_oiled_man_example_net_test_p2(sK16(X0)) | ~sP0(X0))).
+
+cnf(u852,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK12(X0) = sK14(X0) | sK12(X0) = X1 | sK11(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u460,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK13(X0) | sK11(X0) = X2 | sK11(X0) = sK13(X0) | sK13(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK13(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u1982,axiom,
+    (~sP8(X0) | sK13(X0) = sK14(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK10(X0) = sK14(X0) | sK12(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK10(X0) = sK13(X0))).
+
+cnf(u99,axiom,
+    (~c_http_oiled_man_example_net_test_p3(sK12(X0)) | ~sP4(X0))).
+
+cnf(u1142,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK12(X0) | sK12(X0) = sK13(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK13(X0) | sK10(X0) = sK13(X0) | sK11(X0) = sK12(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK13(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u236,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK12(X0) = sK15(X0) | sK15(X0) = X2 | sK15(X0) = sK16(X0) | sK12(X0) = X2 | sK12(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u572,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK14(X0) = X1 | sK12(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u368,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK15(X0) | sK9(X0) = X2 | sK9(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u2266,axiom,
+    (p_http_oiled_man_example_net_test_r(i_genid821,sK12(i_genid821)))).
+
+cnf(u866,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK14(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1303,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK10(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK10(X0) = sK15(X0))).
+
+cnf(u587,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK13(X0) = X1 | sK12(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u204,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK11(X2) = X0 | sK9(X2) = X3 | sK9(X2) = X1 | sK9(X2) = sK11(X2) | X1 = X3 | sK11(X2) = X3 | sK11(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK9(X2) = X0 | ~sP8(X2))).
+
+cnf(u2268,axiom,
+    (~c_http_oiled_man_example_net_test_p2(sK12(i_genid821)))).
+
+cnf(u1512,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK14(X0) | sK11(X0) = sK14(X0))).
+
+cnf(u1289,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK14(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK15(X0))).
+
+cnf(u867,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK11(X0) = sK14(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u780,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK10(X0) = sK12(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u167,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK14(X2) = X0 | sK10(X2) = X3 | sK10(X2) = X1 | sK10(X2) = sK14(X2) | X1 = X3 | sK14(X2) = X3 | sK14(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK10(X2) = X0 | ~sP8(X2))).
+
+cnf(u58,axiom,
+    (~sP8(X0) | sP3(X0))).
+
+cnf(u154,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK15(X2) = X0 | sK9(X2) = X3 | sK9(X2) = X1 | sK9(X2) = sK15(X2) | X1 = X3 | sK15(X2) = X3 | sK15(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK9(X2) = X0 | ~sP8(X2))).
+
+cnf(u123,axiom,
+    (~p_http_oiled_man_example_net_test_r(X3,X4) | X0 = X2 | sK9(X3) = X0 | X1 = X4 | X2 = X4 | sK9(X3) = X4 | X1 = X2 | sK9(X3) = X1 | sK9(X3) = X2 | ~p_http_oiled_man_example_net_test_r(X3,X0) | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X3,X1) | ~p_http_oiled_man_example_net_test_r(X3,X2) | X0 = X4 | ~sP8(X3))).
+
+cnf(u153,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK15(X2) = X0 | sK10(X2) = X3 | sK10(X2) = X1 | sK10(X2) = sK15(X2) | X1 = X3 | sK15(X2) = X3 | sK15(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK10(X2) = X0 | ~sP8(X2))).
+
+cnf(u539,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK10(X0) | sK10(X0) = X2 | sK10(X0) = sK11(X0) | sK9(X0) = X2 | sK9(X0) = sK11(X0) | sK11(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK11(X0) = X1 | sK10(X0) = X1 | ~sP8(X0))).
+
+cnf(u150,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK15(X2) = X0 | sK13(X2) = X3 | sK13(X2) = X1 | sK13(X2) = sK15(X2) | X1 = X3 | sK15(X2) = X3 | sK15(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK13(X2) = X0 | ~sP8(X2))).
+
+cnf(u4491,axiom,
+    (p_http_oiled_man_example_net_test_r(i_genid821,sK9(i_genid821)))).
+
+cnf(u119,axiom,
+    (~p_http_oiled_man_example_net_test_r(X3,X4) | X0 = X2 | sK13(X3) = X0 | X1 = X4 | X2 = X4 | sK13(X3) = X4 | X1 = X2 | sK13(X3) = X1 | sK13(X3) = X2 | ~p_http_oiled_man_example_net_test_r(X3,X0) | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X3,X1) | ~p_http_oiled_man_example_net_test_r(X3,X2) | X0 = X4 | ~sP8(X3))).
+
+cnf(u149,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK15(X2) = X0 | sK14(X2) = X3 | sK14(X2) = X1 | sK14(X2) = sK15(X2) | X1 = X3 | sK15(X2) = X3 | sK15(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK14(X2) = X0 | ~sP8(X2))).
+
+cnf(u136,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK16(X2) = X0 | sK12(X2) = X3 | sK12(X2) = X1 | sK16(X2) = sK12(X2) | X1 = X3 | sK16(X2) = X3 | sK16(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK12(X2) = X0 | ~sP8(X2))).
+
+cnf(u105,axiom,
+    (~c_http_oiled_man_example_net_test_p3(sK16(X0)) | ~sP0(X0))).
+
+cnf(u1968,axiom,
+    (~sP8(X0) | sK13(X0) = sK14(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK11(X0) = sK14(X0) | sK12(X0) = sK13(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK14(X0) | sK10(X0) = sK13(X0) | sK11(X0) = sK13(X0))).
+
+cnf(u102,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK14(X0)) | ~sP2(X0))).
+
+cnf(u101,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK12(X0)) | ~sP4(X0))).
+
+cnf(u292,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK16(X0) | sK10(X0) = X2 | sK10(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u88,axiom,
+    (sP0(i_genid821))).
+
+cnf(u57,axiom,
+    (~sP8(X0) | sP2(X0))).
+
+cnf(u95,axiom,
+    (sP7(i_genid821))).
+
+cnf(u1526,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK14(X0))).
+
+cnf(u60,axiom,
+    (~sP8(X0) | sP5(X0))).
+
+cnf(u403,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK14(X0) | sK9(X0) = X2 | sK9(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u82,axiom,
+    (~c_http_oiled_man_example_net_test_p2(X0) | ~c_http_oiled_man_example_net_test_p1(X0))).
+
+cnf(u1767,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK12(X0) = sK14(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK15(X0) | sK10(X0) = sK14(X0) | sK11(X0) = sK14(X0))).
+
+cnf(u81,axiom,
+    (~c_http_oiled_man_example_net_test_p3(X0) | ~c_http_oiled_man_example_net_test_p1(X0))).
+
+cnf(u54,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X5) | X1 = X3 | X1 = X4 | X1 = X5 | X2 = X3 | X2 = X4 | X2 = X5 | X3 = X4 | X3 = X5 | X4 = X5 | ~p_http_oiled_man_example_net_test_r(X0,X1) | ~p_http_oiled_man_example_net_test_r(X0,X2) | ~p_http_oiled_man_example_net_test_r(X0,X3) | ~p_http_oiled_man_example_net_test_r(X0,X4) | X1 = X2 | ~sP8(X0))).
+
+cnf(u1328,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK11(X0) = sK13(X0) | sK11(X0) = sK12(X0) | sK11(X0) = sK16(X0) | sK11(X0) = sK15(X0) | sK12(X0) = sK15(X0))).
+
+cnf(u355,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK15(X0) | sK10(X0) = X2 | sK10(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u837,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK12(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK13(X0) = X1 | sK12(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1276,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK12(X0) = sK15(X0))).
+
+cnf(u1460,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK14(X0) | sK12(X0) = sK14(X0))).
+
+cnf(u138,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK16(X2) = X0 | sK10(X2) = X3 | sK10(X2) = X1 | sK16(X2) = sK10(X2) | X1 = X3 | sK16(X2) = X3 | sK16(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK10(X2) = X0 | ~sP8(X2))).
+
+cnf(u1421,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK11(X0) = sK15(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK10(X0) = sK15(X0))).
+
+cnf(u617,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK11(X0) = sK15(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u2269,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK12(i_genid821)))).
+
+cnf(u1072,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK14(X0) | sK10(X0) = sK14(X0) | sK11(X0) = sK12(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK14(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u839,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK13(X0) = X1 | sK10(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u133,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK16(X2) = X0 | sK15(X2) = X3 | sK15(X2) = X1 | sK16(X2) = sK15(X2) | X1 = X3 | sK16(X2) = X3 | sK16(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK15(X2) = X0 | ~sP8(X2))).
+
+cnf(u251,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK12(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK16(X0) | sK12(X0) = X2 | sK12(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1383,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK15(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK11(X0) = sK15(X0))).
+
+cnf(u254,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK16(X0) | sK9(X0) = X2 | sK9(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u667,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK12(X0) = X1 | sK11(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1882,axiom,
+    (~sP8(X0) | sK13(X0) = sK15(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK13(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK13(X0) | sK10(X0) = sK13(X0))).
+
+cnf(u253,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK16(X0) | sK10(X0) = X2 | sK10(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u84,axiom,
+    (~c_http_oiled_man_example_net_test_p3(X0) | ~c_http_oiled_man_example_net_test_p2(X0))).
+
+cnf(u234,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK14(X0) = sK15(X0) | sK15(X0) = X2 | sK15(X0) = sK16(X0) | sK14(X0) = X2 | sK14(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK14(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u75,axiom,
+    (c_http_oiled_man_example_net_test_p3(sK15(X0)) | ~sP1(X0))).
+
+cnf(u2265,axiom,
+    (c_http_oiled_man_example_net_test_p4(sK12(i_genid821)))).
+
+cnf(u266,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK16(X0) | sK11(X0) = X2 | sK11(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u78,axiom,
+    (p_http_oiled_man_example_net_test_r(X0,sK16(X0)) | ~sP0(X0))).
+
+cnf(u462,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK13(X0) | sK9(X0) = X2 | sK9(X0) = sK13(X0) | sK13(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK13(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u77,axiom,
+    (c_http_oiled_man_example_net_test_p4(sK16(X0)) | ~sP0(X0))).
+
+cnf(u268,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK16(X0) | sK9(X0) = X2 | sK9(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u64,axiom,
+    (p_http_oiled_man_example_net_test_r(X0,sK9(X0)) | ~sP7(X0))).
+
+cnf(u3634,axiom,
+    (c_http_oiled_man_example_net_test_p2(sK10(i_genid821)))).
+
+cnf(u71,axiom,
+    (c_http_oiled_man_example_net_test_p1(sK13(X0)) | ~sP3(X0))).
+
+cnf(u507,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK12(X0) | sK9(X0) = X2 | sK9(X0) = sK12(X0) | sK12(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK12(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u1022,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK13(X0) | sK13(X0) = sK14(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK11(X0) = sK14(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK11(X0) = X1 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u571,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK13(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK13(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK14(X0) = X1 | sK13(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u414,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK14(X0) | sK11(X0) = X2 | sK11(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u2093,axiom,
+    (~sP8(X0) | sK12(X0) = sK13(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK13(X0) | sK10(X0) = sK13(X0) | sK11(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK10(X0) = sK12(X0))).
+
+cnf(u179,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK13(X2) = X0 | sK11(X2) = X3 | sK11(X2) = X1 | sK11(X2) = sK13(X2) | X1 = X3 | sK13(X2) = X3 | sK13(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK11(X2) = X0 | ~sP8(X2))).
+
+cnf(u1343,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK10(X0) = sK13(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK15(X0))).
+
+cnf(u293,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK16(X0) | sK9(X0) = X2 | sK9(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u181,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK13(X2) = X0 | sK9(X2) = X3 | sK9(X2) = X1 | sK9(X2) = sK13(X2) | X1 = X3 | sK13(X2) = X3 | sK13(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK9(X2) = X0 | ~sP8(X2))).
+
+cnf(u203,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK11(X2) = X0 | sK10(X2) = X3 | sK10(X2) = X1 | sK10(X2) = sK11(X2) | X1 = X3 | sK11(X2) = X3 | sK11(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK10(X2) = X0 | ~sP8(X2))).
+
+cnf(u168,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK14(X2) = X0 | sK9(X2) = X3 | sK9(X2) = X1 | sK9(X2) = sK14(X2) | X1 = X3 | sK14(X2) = X3 | sK14(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK9(X2) = X0 | ~sP8(X2))).
+
+cnf(u965,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK10(X0) = sK12(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u327,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK15(X0) | sK11(X0) = X2 | sK11(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u485,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK10(X0) | sK10(X0) = X2 | sK10(X0) = sK13(X0) | sK9(X0) = X2 | sK9(X0) = sK13(X0) | sK13(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK13(X0) = X1 | sK10(X0) = X1 | ~sP8(X0))).
+
+cnf(u164,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK14(X2) = X0 | sK13(X2) = X3 | sK13(X2) = X1 | sK13(X2) = sK14(X2) | X1 = X3 | sK14(X2) = X3 | sK14(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK13(X2) = X0 | ~sP8(X2))).
+
+cnf(u120,axiom,
+    (~p_http_oiled_man_example_net_test_r(X3,X4) | X0 = X2 | sK12(X3) = X0 | X1 = X4 | X2 = X4 | sK12(X3) = X4 | X1 = X2 | sK12(X3) = X1 | sK12(X3) = X2 | ~p_http_oiled_man_example_net_test_r(X3,X0) | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X3,X1) | ~p_http_oiled_man_example_net_test_r(X3,X2) | X0 = X4 | ~sP8(X3))).
+
+cnf(u1474,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK14(X0) | sK11(X0) = sK14(X0))).
+
+cnf(u1664,axiom,
+    (~sP8(X0) | sK12(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK12(X0) | sK10(X0) = sK12(X0))).
+
+cnf(u917,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK11(X0) = sK13(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u116,axiom,
+    (~p_http_oiled_man_example_net_test_r(X3,X4) | X0 = X2 | sK16(X3) = X0 | X1 = X4 | X2 = X4 | sK16(X3) = X4 | X1 = X2 | sK16(X3) = X1 | sK16(X3) = X2 | ~p_http_oiled_man_example_net_test_r(X3,X0) | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X3,X1) | ~p_http_oiled_man_example_net_test_r(X3,X2) | X0 = X4 | ~sP8(X3))).
+
+cnf(u279,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK16(X0) | sK11(X0) = X2 | sK11(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u356,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK15(X0) | sK9(X0) = X2 | sK9(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u590,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK9(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK13(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u265,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK12(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK16(X0) | sK12(X0) = X2 | sK12(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u589,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK10(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK13(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u655,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK9(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK13(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1382,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK15(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK15(X0))).
+
+cnf(u840,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK9(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK13(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u103,axiom,
+    (~c_http_oiled_man_example_net_test_p2(sK15(X0)) | ~sP1(X0))).
+
+cnf(u1024,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK9(X0) = sK14(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK9(X0) = X1 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u1781,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK12(X0) = sK14(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK14(X0))).
+
+cnf(u1843,axiom,
+    (~sP8(X0) | sK13(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK15(X0) | sK10(X0) = sK13(X0) | sK11(X0) = sK13(X0))).
+
+cnf(u767,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u604,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK9(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK12(X0) = sK15(X0) | sK12(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u988,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK10(X0) = sK11(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u92,axiom,
+    (sP4(i_genid821))).
+
+cnf(u2267,axiom,
+    (~c_http_oiled_man_example_net_test_p3(sK12(i_genid821)))).
+
+cnf(u1330,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK12(X0) = sK15(X0))).
+
+cnf(u1275,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK14(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK15(X0) | sK12(X0) = sK15(X0))).
+
+cnf(u86,axiom,
+    (c_http_oiled_man_example_net_test_Satisfiable(i_genid821))).
+
+cnf(u192,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK12(X2) = X0 | sK10(X2) = X3 | sK10(X2) = X1 | sK10(X2) = sK12(X2) | X1 = X3 | sK12(X2) = X3 | sK12(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK10(X2) = X0 | ~sP8(X2))).
+
+cnf(u1487,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK10(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK14(X0))).
+
+cnf(u1602,axiom,
+    (~sP8(X0) | sK13(X0) = sK16(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK13(X0) | sK10(X0) = sK13(X0))).
+
+cnf(u62,axiom,
+    (~sP8(X0) | sP7(X0))).
+
+cnf(u768,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u1108,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK11(X0) | sK11(X0) = sK14(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK14(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK11(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK14(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u1023,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK13(X0) | sK13(X0) = sK14(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK10(X0) = sK14(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK10(X0) = X1 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u732,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u304,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK10(X0) | sK10(X0) = X2 | sK10(X0) = sK16(X0) | sK9(X0) = X2 | sK9(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK10(X0) = X1 | ~sP8(X0))).
+
+cnf(u151,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK15(X2) = X0 | sK12(X2) = X3 | sK12(X2) = X1 | sK12(X2) = sK15(X2) | X1 = X3 | sK15(X2) = X3 | sK15(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK12(X2) = X0 | ~sP8(X2))).
+
+cnf(u342,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK15(X0) | sK10(X0) = X2 | sK10(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u267,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK16(X0) | sK10(X0) = X2 | sK10(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u66,axiom,
+    (p_http_oiled_man_example_net_test_r(X0,sK10(X0)) | ~sP6(X0))).
+
+cnf(u107,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK16(X0)) | ~sP0(X0))).
+
+cnf(u137,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK16(X2) = X0 | sK11(X2) = X3 | sK11(X2) = X1 | sK16(X2) = sK11(X2) | X1 = X3 | sK16(X2) = X3 | sK16(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK11(X2) = X0 | ~sP8(X2))).
+
+cnf(u328,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK15(X0) | sK10(X0) = X2 | sK10(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u461,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK13(X0) | sK10(X0) = X2 | sK10(X0) = sK13(X0) | sK13(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK13(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u96,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK10(X0)) | ~sP6(X0))).
+
+cnf(u803,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u134,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK16(X2) = X0 | sK14(X2) = X3 | sK14(X2) = X1 | sK16(X2) = sK14(X2) | X1 = X3 | sK16(X2) = X3 | sK16(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK14(X2) = X0 | ~sP8(X2))).
+
+cnf(u1857,axiom,
+    (~sP8(X0) | sK13(X0) = sK15(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK13(X0) | sK10(X0) = sK13(X0))).
+
+cnf(u1768,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK12(X0) = sK14(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK11(X0) = sK14(X0))).
+
+cnf(u90,axiom,
+    (sP2(i_genid821))).
+
+cnf(u59,axiom,
+    (~sP8(X0) | sP4(X0))).
+
+cnf(u1806,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK14(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK14(X0))).
+
+cnf(u89,axiom,
+    (sP1(i_genid821))).
+
+cnf(u280,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK16(X0) | sK10(X0) = X2 | sK10(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u1715,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK12(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK12(X0) = sK14(X0))).
+
+cnf(u61,axiom,
+    (~sP8(X0) | sP6(X0))).
+
+cnf(u694,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK10(X0) = sK14(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u83,axiom,
+    (~c_http_oiled_man_example_net_test_p4(X0) | ~c_http_oiled_man_example_net_test_p2(X0))).
+
+cnf(u55,axiom,
+    (~sP8(X0) | sP0(X0))).
+
+cnf(u85,axiom,
+    (~c_http_oiled_man_example_net_test_p4(X0) | ~c_http_oiled_man_example_net_test_p3(X0))).
+
+cnf(u718,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u72,axiom,
+    (p_http_oiled_man_example_net_test_r(X0,sK13(X0)) | ~sP3(X0))).
+
+cnf(u717,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK11(X0) = X1 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u1513,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK14(X0) | sK11(X0) = sK14(X0))).
+
+cnf(u79,axiom,
+    (~c_http_oiled_man_example_net_test_Satisfiable(X0) | sP8(X0))).
+
+cnf(u518,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK10(X0) | sK10(X0) = X2 | sK10(X0) = sK12(X0) | sK9(X0) = X2 | sK9(X0) = sK12(X0) | sK12(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK12(X0) = X1 | sK10(X0) = X1 | ~sP8(X0))).
+
+cnf(u367,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK15(X0) | sK10(X0) = X2 | sK10(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u902,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK11(X0) = X1 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u65,axiom,
+    (c_http_oiled_man_example_net_test_p2(sK10(X0)) | ~sP6(X0))).
+
+cnf(u953,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK11(X0) = sK12(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u68,axiom,
+    (p_http_oiled_man_example_net_test_r(X0,sK11(X0)) | ~sP5(X0))).
+
+cnf(u1473,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK10(X0) = sK13(X0) | sK10(X0) = sK11(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK14(X0) | sK11(X0) = sK14(X0))).
+
+cnf(u1551,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK11(X0) = sK14(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK14(X0))).
+
+cnf(u669,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK9(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK12(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1274,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK12(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK11(X0) = sK14(X0) | sK11(X0) = sK12(X0) | sK11(X0) = sK16(X0) | sK11(X0) = sK15(X0) | sK12(X0) = sK15(X0))).
+
+cnf(u854,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK9(X0) = sK12(X0) | sK12(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK12(X0) = sK14(X0) | sK12(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u80,axiom,
+    (~c_http_oiled_man_example_net_test_p4(X0) | ~c_http_oiled_man_example_net_test_p1(X0))).
+
+cnf(u341,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK15(X0) | sK11(X0) = X2 | sK11(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u1260,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK13(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK10(X0) = sK14(X0) | sK10(X0) = sK13(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK15(X0) | sK13(X0) = sK15(X0))).
+
+cnf(u1458,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK11(X0) = sK13(X0) | sK11(X0) = sK12(X0) | sK11(X0) = sK16(X0) | sK11(X0) = sK14(X0) | sK12(X0) = sK14(X0))).
+
+cnf(u1073,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK12(X0) | sK12(X0) = sK14(X0) | sK9(X0) = sK11(X0) | sK11(X0) = sK14(X0) | sK9(X0) = sK14(X0) | sK11(X0) = sK12(X0) | sK11(X0) = X1 | sK9(X0) = X1 | sK14(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u916,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK15(X0) | sK10(X0) = sK15(X0) | sK11(X0) = sK13(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u3636,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK10(i_genid821)))).
+
+cnf(u719,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK9(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK12(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u602,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK15(X0) | sK12(X0) = X1 | sK11(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u1212,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK11(X0) | sK11(X0) = sK12(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK12(X0) | sK9(X0) = sK12(X0) | sK10(X0) = sK11(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK12(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u343,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK15(X0) | sK9(X0) = X2 | sK9(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u1729,axiom,
+    (~sP8(X0) | sK14(X0) = sK15(X0) | sK11(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK11(X0) = sK15(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK15(X0) | sK9(X0) = sK14(X0) | sK11(X0) = sK14(X0))).
+
+cnf(u574,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK10(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK14(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u474,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK13(X0) | sK9(X0) = X2 | sK9(X0) = sK13(X0) | sK13(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK13(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u573,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK11(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK14(X0) = X1 | sK11(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u1396,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK12(X0) = sK15(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK10(X0) = sK15(X0))).
+
+cnf(u1178,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK11(X0) | sK11(X0) = sK13(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK13(X0) | sK9(X0) = sK13(X0) | sK10(X0) = sK11(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK13(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u1049,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK14(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK14(X0) | sK9(X0) = sK14(X0) | sK10(X0) = sK13(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u1357,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK10(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK9(X0) = sK13(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK15(X0) | sK10(X0) = sK15(X0))).
+
+cnf(u1036,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK13(X0) | sK13(X0) = sK14(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK14(X0) | sK10(X0) = sK14(X0) | sK11(X0) = sK13(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u235,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK13(X0) = sK15(X0) | sK15(X0) = X2 | sK15(X0) = sK16(X0) | sK13(X0) = X2 | sK13(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK13(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u1329,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK13(X0) = sK15(X0) | sK10(X0) = sK13(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK15(X0) | sK12(X0) = sK15(X0))).
+
+cnf(u238,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK15(X0) | sK15(X0) = X2 | sK15(X0) = sK16(X0) | sK10(X0) = X2 | sK10(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u70,axiom,
+    (p_http_oiled_man_example_net_test_r(X0,sK12(X0)) | ~sP4(X0))).
+
+cnf(u652,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK12(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK13(X0) = X1 | sK12(X0) = X1 | sK16(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u616,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK11(X0) = sK15(X0) | sK11(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u237,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK15(X0) | sK15(X0) = X2 | sK15(X0) = sK16(X0) | sK11(X0) = X2 | sK11(X0) = sK16(X0) | sK16(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u428,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK14(X0) | sK9(X0) = X2 | sK9(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u325,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK13(X0) = sK14(X0) | sK14(X0) = X2 | sK14(X0) = sK15(X0) | sK13(X0) = X2 | sK13(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK13(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u1459,axiom,
+    (~sP8(X0) | sK14(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK13(X0) = sK16(X0) | sK12(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK10(X0) = sK13(X0) | sK10(X0) = sK12(X0) | sK10(X0) = sK16(X0) | sK10(X0) = sK14(X0) | sK12(X0) = sK14(X0))).
+
+cnf(u1589,axiom,
+    (~sP8(X0) | sK13(X0) = sK16(X0) | sK11(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK11(X0) = sK16(X0) | sK12(X0) = sK13(X0) | sK9(X0) = sK12(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK16(X0) | sK9(X0) = sK13(X0) | sK11(X0) = sK13(X0))).
+
+cnf(u603,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK10(X0) = sK12(X0) | sK12(X0) = sK16(X0) | sK10(X0) = sK16(X0) | sK12(X0) = sK15(X0) | sK12(X0) = X1 | sK10(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u575,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK15(X0) | sK15(X0) = sK16(X0) | sK9(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK9(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK14(X0) = X1 | sK9(X0) = X1 | sK16(X0) = X1 | sK15(X0) = X1 | ~sP8(X0))).
+
+cnf(u402,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK13(X0) | sK13(X0) = X2 | sK13(X0) = sK14(X0) | sK10(X0) = X2 | sK10(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u929,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK13(X0) | sK13(X0) = sK15(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK10(X0) = sK13(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK13(X0) = X1 | ~sP8(X0))).
+
+cnf(u214,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK10(X2) = X0 | sK9(X2) = X3 | sK9(X2) = X1 | sK9(X2) = sK10(X2) | X1 = X3 | sK10(X2) = X3 | sK10(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK9(X2) = X0 | ~sP8(X2))).
+
+cnf(u4001,axiom,
+    (~c_http_oiled_man_example_net_test_p2(sK11(i_genid821)))).
+
+cnf(u427,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK14(X0) | sK10(X0) = X2 | sK10(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u879,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = sK14(X0) | sK14(X0) = sK15(X0) | sK9(X0) = sK10(X0) | sK10(X0) = sK15(X0) | sK9(X0) = sK15(X0) | sK10(X0) = sK14(X0) | sK10(X0) = X1 | sK9(X0) = X1 | sK15(X0) = X1 | sK14(X0) = X1 | ~sP8(X0))).
+
+cnf(u354,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK11(X0) = sK12(X0) | sK12(X0) = X2 | sK12(X0) = sK15(X0) | sK11(X0) = X2 | sK11(X0) = sK15(X0) | sK15(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK11(X0) = X1 | X1 = X2 | sK15(X0) = X1 | sK12(X0) = X1 | ~sP8(X0))).
+
+cnf(u193,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK12(X2) = X0 | sK9(X2) = X3 | sK9(X2) = X1 | sK9(X2) = sK12(X2) | X1 = X3 | sK12(X2) = X3 | sK12(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK9(X2) = X0 | ~sP8(X2))).
+
+cnf(u166,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK14(X2) = X0 | sK11(X2) = X3 | sK11(X2) = X1 | sK11(X2) = sK14(X2) | X1 = X3 | sK14(X2) = X3 | sK14(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK11(X2) = X0 | ~sP8(X2))).
+
+cnf(u165,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK14(X2) = X0 | sK12(X2) = X3 | sK12(X2) = X1 | sK12(X2) = sK14(X2) | X1 = X3 | sK14(X2) = X3 | sK14(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK12(X2) = X0 | ~sP8(X2))).
+
+cnf(u122,axiom,
+    (~p_http_oiled_man_example_net_test_r(X3,X4) | X0 = X2 | sK10(X3) = X0 | X1 = X4 | X2 = X4 | sK10(X3) = X4 | X1 = X2 | sK10(X3) = X1 | sK10(X3) = X2 | ~p_http_oiled_man_example_net_test_r(X3,X0) | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X3,X1) | ~p_http_oiled_man_example_net_test_r(X3,X2) | X0 = X4 | ~sP8(X3))).
+
+cnf(u473,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK10(X0) = sK11(X0) | sK11(X0) = X2 | sK11(X0) = sK13(X0) | sK10(X0) = X2 | sK10(X0) = sK13(X0) | sK13(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK10(X0) = X1 | X1 = X2 | sK13(X0) = X1 | sK11(X0) = X1 | ~sP8(X0))).
+
+cnf(u152,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK15(X2) = X0 | sK11(X2) = X3 | sK11(X2) = X1 | sK11(X2) = sK15(X2) | X1 = X3 | sK15(X2) = X3 | sK15(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK11(X2) = X0 | ~sP8(X2))).
+
+cnf(u121,axiom,
+    (~p_http_oiled_man_example_net_test_r(X3,X4) | X0 = X2 | sK11(X3) = X0 | X1 = X4 | X2 = X4 | sK11(X3) = X4 | X1 = X2 | sK11(X3) = X1 | sK11(X3) = X2 | ~p_http_oiled_man_example_net_test_r(X3,X0) | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X3,X1) | ~p_http_oiled_man_example_net_test_r(X3,X2) | X0 = X4 | ~sP8(X3))).
+
+cnf(u439,axiom,
+    (~p_http_oiled_man_example_net_test_r(X0,X2) | sK9(X0) = sK10(X0) | sK10(X0) = X2 | sK10(X0) = sK14(X0) | sK9(X0) = X2 | sK9(X0) = sK14(X0) | sK14(X0) = X2 | ~p_http_oiled_man_example_net_test_r(X0,X1) | sK9(X0) = X1 | X1 = X2 | sK14(X0) = X1 | sK10(X0) = X1 | ~sP8(X0))).
+
+cnf(u1258,axiom,
+    (~sP8(X0) | sK15(X0) = sK16(X0) | sK13(X0) = sK14(X0) | sK14(X0) = sK16(X0) | sK13(X0) = sK16(X0) | sK14(X0) = sK15(X0) | sK12(X0) = sK14(X0) | sK12(X0) = sK13(X0) | sK12(X0) = sK16(X0) | sK12(X0) = sK15(X0) | sK13(X0) = sK15(X0))).
+
+cnf(u118,axiom,
+    (~p_http_oiled_man_example_net_test_r(X3,X4) | X0 = X2 | sK14(X3) = X0 | X1 = X4 | X2 = X4 | sK14(X3) = X4 | X1 = X2 | sK14(X3) = X1 | sK14(X3) = X2 | ~p_http_oiled_man_example_net_test_r(X3,X0) | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X3,X1) | ~p_http_oiled_man_example_net_test_r(X3,X2) | X0 = X4 | ~sP8(X3))).
+
+cnf(u2007,axiom,
+    (~sP8(X0) | sK13(X0) = sK14(X0) | sK10(X0) = sK11(X0) | sK11(X0) = sK14(X0) | sK10(X0) = sK14(X0) | sK11(X0) = sK13(X0) | sK9(X0) = sK11(X0) | sK9(X0) = sK10(X0) | sK9(X0) = sK14(X0) | sK9(X0) = sK13(X0) | sK10(X0) = sK13(X0))).
+
+cnf(u117,axiom,
+    (~p_http_oiled_man_example_net_test_r(X3,X4) | X0 = X2 | sK15(X3) = X0 | X1 = X4 | X2 = X4 | sK15(X3) = X4 | X1 = X2 | sK15(X3) = X1 | sK15(X3) = X2 | ~p_http_oiled_man_example_net_test_r(X3,X0) | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X3,X1) | ~p_http_oiled_man_example_net_test_r(X3,X2) | X0 = X4 | ~sP8(X3))).
+
+cnf(u104,axiom,
+    (~c_http_oiled_man_example_net_test_p1(sK15(X0)) | ~sP1(X0))).
+
+cnf(u191,axiom,
+    (~p_http_oiled_man_example_net_test_r(X2,X3) | sK12(X2) = X0 | sK11(X2) = X3 | sK11(X2) = X1 | sK11(X2) = sK12(X2) | X1 = X3 | sK12(X2) = X3 | sK12(X2) = X1 | ~p_http_oiled_man_example_net_test_r(X2,X0) | X0 = X3 | X0 = X1 | ~p_http_oiled_man_example_net_test_r(X2,X1) | sK11(X2) = X0 | ~sP8(X2))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define c_http_oiled_man_example_net_test_p5(X0) := $false
+for all inputs,
+    define c_http_oiled_man_example_net_test_p(X0) := $true
+for all groundings,
+    whenever ? [X1] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_p1(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_p2(X2)) & ? [X3] : (p_http_oiled_man_example_net_test_r(X0,X3) & c_http_oiled_man_example_net_test_p3(X3)) & ? [X4] : (p_http_oiled_man_example_net_test_r(X0,X4) & c_http_oiled_man_example_net_test_p4(X4)) & ? [X5] : (p_http_oiled_man_example_net_test_r(X0,X5) & c_http_oiled_man_example_net_test_p(X5) & c_http_oiled_man_example_net_test_p1(X5)) & ? [X6] : (p_http_oiled_man_example_net_test_r(X0,X6) & c_http_oiled_man_example_net_test_p(X6) & c_http_oiled_man_example_net_test_p2(X6)) & ? [X7] : (p_http_oiled_man_example_net_test_r(X0,X7) & c_http_oiled_man_example_net_test_p(X7) & c_http_oiled_man_example_net_test_p3(X7)) & ? [X8] : (p_http_oiled_man_example_net_test_r(X0,X8) & c_http_oiled_man_example_net_test_p(X8) & c_http_oiled_man_example_net_test_p4(X8)) & ! [X9, X10, X11, X12, X13] : ((p_http_oiled_man_example_net_test_r(X0,X9) & p_http_oiled_man_example_net_test_r(X0,X10) & p_http_oiled_man_example_net_test_r(X0,X11) & p_http_oiled_man_example_net_test_r(X0,X12) & p_http_oiled_man_example_net_test_r(X0,X13)) => ((X9 = X10) | (X9 = X11) | (X9 = X12) | (X9 = X13) | (X10 = X11) | (X10 = X12) | (X10 = X13) | (X11 = X12) | (X11 = X13) | (X12 = X13))) is true, set c_http_oiled_man_example_net_test_Satisfiable(X0) to true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.441 s
+% Peak memory usage: 14 MB
+% Instructions burned: 4782 (million)
+% ------------------------------
+% ------------------------------

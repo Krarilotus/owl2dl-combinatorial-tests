@@ -1,0 +1,538 @@
+% Running in auto input_syntax mode. Trying TPTP
+% TRYING [1]
+% TRYING [2]
+% Finite Model Found!
+% SZS status Satisfiable for cons-1
+% SZS output start FiniteModel for cons-1
+tff('declare_$i1',type,'fmb_$i_1':$i).
+tff('declare_$i2',type,'fmb_$i_2':$i).
+tff('finite_domain_$i',axiom,
+      ! [X:$i] : (
+         X = 'fmb_$i_1' | X = 'fmb_$i_2'
+      ) ).
+
+tff('distinct_domain_$i',axiom,
+         'fmb_$i_1' != 'fmb_$i_2'
+).
+
+tff(declare_i_http_oiled_man_example_net_test_V16439,type,i_http_oiled_man_example_net_test_V16439:$i).
+tff(i_http_oiled_man_example_net_test_V16439_definition,axiom,i_http_oiled_man_example_net_test_V16439 = 'fmb_$i_1').
+tff(declare_i_http_oiled_man_example_net_test_V16440,type,i_http_oiled_man_example_net_test_V16440:$i).
+tff(i_http_oiled_man_example_net_test_V16440_definition,axiom,i_http_oiled_man_example_net_test_V16440 = 'fmb_$i_2').
+tff(declare_i_http_oiled_man_example_net_test_V16441,type,i_http_oiled_man_example_net_test_V16441:$i).
+tff(i_http_oiled_man_example_net_test_V16441_definition,axiom,i_http_oiled_man_example_net_test_V16441 = 'fmb_$i_1').
+tff(declare_i_http_oiled_man_example_net_test_V16442,type,i_http_oiled_man_example_net_test_V16442:$i).
+tff(i_http_oiled_man_example_net_test_V16442_definition,axiom,i_http_oiled_man_example_net_test_V16442 = 'fmb_$i_2').
+tff(declare_i_http_oiled_man_example_net_test_V16463,type,i_http_oiled_man_example_net_test_V16463:$i).
+tff(i_http_oiled_man_example_net_test_V16463_definition,axiom,i_http_oiled_man_example_net_test_V16463 = 'fmb_$i_2').
+tff(declare_i_http_oiled_man_example_net_test_V16448,type,i_http_oiled_man_example_net_test_V16448:$i).
+tff(i_http_oiled_man_example_net_test_V16448_definition,axiom,i_http_oiled_man_example_net_test_V16448 = 'fmb_$i_2').
+tff(declare_i_http_oiled_man_example_net_test_V16449,type,i_http_oiled_man_example_net_test_V16449:$i).
+tff(i_http_oiled_man_example_net_test_V16449_definition,axiom,i_http_oiled_man_example_net_test_V16449 = 'fmb_$i_1').
+tff(declare_i_http_oiled_man_example_net_test_V16453,type,i_http_oiled_man_example_net_test_V16453:$i).
+tff(i_http_oiled_man_example_net_test_V16453_definition,axiom,i_http_oiled_man_example_net_test_V16453 = 'fmb_$i_1').
+tff(declare_i_http_oiled_man_example_net_test_V16461,type,i_http_oiled_man_example_net_test_V16461:$i).
+tff(i_http_oiled_man_example_net_test_V16461_definition,axiom,i_http_oiled_man_example_net_test_V16461 = 'fmb_$i_2').
+tff(declare_i_http_oiled_man_example_net_test_V16455,type,i_http_oiled_man_example_net_test_V16455:$i).
+tff(i_http_oiled_man_example_net_test_V16455_definition,axiom,i_http_oiled_man_example_net_test_V16455 = 'fmb_$i_2').
+tff(declare_i_http_oiled_man_example_net_test_V16460,type,i_http_oiled_man_example_net_test_V16460:$i).
+tff(i_http_oiled_man_example_net_test_V16460_definition,axiom,i_http_oiled_man_example_net_test_V16460 = 'fmb_$i_1').
+tff(declare_i_http_oiled_man_example_net_test_V16457,type,i_http_oiled_man_example_net_test_V16457:$i).
+tff(i_http_oiled_man_example_net_test_V16457_definition,axiom,i_http_oiled_man_example_net_test_V16457 = 'fmb_$i_1').
+tff(declare_i_http_oiled_man_example_net_test_V16459,type,i_http_oiled_man_example_net_test_V16459:$i).
+tff(i_http_oiled_man_example_net_test_V16459_definition,axiom,i_http_oiled_man_example_net_test_V16459 = 'fmb_$i_1').
+tff(declare_i_http_oiled_man_example_net_test_V16462,type,i_http_oiled_man_example_net_test_V16462:$i).
+tff(i_http_oiled_man_example_net_test_V16462_definition,axiom,i_http_oiled_man_example_net_test_V16462 = 'fmb_$i_1').
+tff(declare_i_http_oiled_man_example_net_test_V16464,type,i_http_oiled_man_example_net_test_V16464:$i).
+tff(i_http_oiled_man_example_net_test_V16464_definition,axiom,i_http_oiled_man_example_net_test_V16464 = 'fmb_$i_2').
+tff(declare_i_http_oiled_man_example_net_test_V16465,type,i_http_oiled_man_example_net_test_V16465:$i).
+tff(i_http_oiled_man_example_net_test_V16465_definition,axiom,i_http_oiled_man_example_net_test_V16465 = 'fmb_$i_1').
+tff(declare_c_http_oiled_man_example_net_test_C10,type,c_http_oiled_man_example_net_test_C10: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C10,axiom,
+           ~c_http_oiled_man_example_net_test_C10('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C10('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C6,type,c_http_oiled_man_example_net_test_C6: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C6,axiom,
+           ~c_http_oiled_man_example_net_test_C6('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C6('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C8,type,c_http_oiled_man_example_net_test_C8: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C8,axiom,
+           ~c_http_oiled_man_example_net_test_C8('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C8('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C100,type,c_http_oiled_man_example_net_test_C100: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C100,axiom,
+           ~c_http_oiled_man_example_net_test_C100('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C100('fmb_$i_2')
+
+).
+
+tff(declare_p_http_oiled_man_example_net_test_R1,type,p_http_oiled_man_example_net_test_R1: ($i * $i) > $o).
+tff(predicate_p_http_oiled_man_example_net_test_R1,axiom,
+           p_http_oiled_man_example_net_test_R1('fmb_$i_1','fmb_$i_1')
+         & p_http_oiled_man_example_net_test_R1('fmb_$i_1','fmb_$i_2')
+         & p_http_oiled_man_example_net_test_R1('fmb_$i_2','fmb_$i_1')
+         & p_http_oiled_man_example_net_test_R1('fmb_$i_2','fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C98,type,c_http_oiled_man_example_net_test_C98: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C98,axiom,
+           c_http_oiled_man_example_net_test_C98('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C98('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C104,type,c_http_oiled_man_example_net_test_C104: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C104,axiom,
+           c_http_oiled_man_example_net_test_C104('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C104('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C102,type,c_http_oiled_man_example_net_test_C102: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C102,axiom,
+           ~c_http_oiled_man_example_net_test_C102('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C102('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C106,type,c_http_oiled_man_example_net_test_C106: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C106,axiom,
+           c_http_oiled_man_example_net_test_C106('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C106('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C108,type,c_http_oiled_man_example_net_test_C108: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C108,axiom,
+           c_http_oiled_man_example_net_test_C108('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C108('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C28,type,c_http_oiled_man_example_net_test_C28: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C28,axiom,
+           c_http_oiled_man_example_net_test_C28('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C28('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C110,type,c_http_oiled_man_example_net_test_C110: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C110,axiom,
+           ~c_http_oiled_man_example_net_test_C110('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C110('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C12,type,c_http_oiled_man_example_net_test_C12: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C12,axiom,
+           c_http_oiled_man_example_net_test_C12('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C12('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C4,type,c_http_oiled_man_example_net_test_C4: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C4,axiom,
+           c_http_oiled_man_example_net_test_C4('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C4('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C112,type,c_http_oiled_man_example_net_test_C112: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C112,axiom,
+           ~c_http_oiled_man_example_net_test_C112('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C112('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C116,type,c_http_oiled_man_example_net_test_C116: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C116,axiom,
+           ~c_http_oiled_man_example_net_test_C116('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C116('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C114,type,c_http_oiled_man_example_net_test_C114: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C114,axiom,
+           c_http_oiled_man_example_net_test_C114('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C114('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C120,type,c_http_oiled_man_example_net_test_C120: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C120,axiom,
+           ~c_http_oiled_man_example_net_test_C120('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C120('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C118,type,c_http_oiled_man_example_net_test_C118: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C118,axiom,
+           c_http_oiled_man_example_net_test_C118('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C118('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C122,type,c_http_oiled_man_example_net_test_C122: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C122,axiom,
+           c_http_oiled_man_example_net_test_C122('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C122('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C124,type,c_http_oiled_man_example_net_test_C124: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C124,axiom,
+           c_http_oiled_man_example_net_test_C124('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C124('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C126,type,c_http_oiled_man_example_net_test_C126: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C126,axiom,
+           c_http_oiled_man_example_net_test_C126('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C126('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C128,type,c_http_oiled_man_example_net_test_C128: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C128,axiom,
+           c_http_oiled_man_example_net_test_C128('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C128('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C130,type,c_http_oiled_man_example_net_test_C130: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C130,axiom,
+           c_http_oiled_man_example_net_test_C130('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C130('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C14,type,c_http_oiled_man_example_net_test_C14: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C14,axiom,
+           ~c_http_oiled_man_example_net_test_C14('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C14('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C18,type,c_http_oiled_man_example_net_test_C18: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C18,axiom,
+           ~c_http_oiled_man_example_net_test_C18('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C18('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C16,type,c_http_oiled_man_example_net_test_C16: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C16,axiom,
+           ~c_http_oiled_man_example_net_test_C16('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C16('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C20,type,c_http_oiled_man_example_net_test_C20: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C20,axiom,
+           c_http_oiled_man_example_net_test_C20('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C20('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C22,type,c_http_oiled_man_example_net_test_C22: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C22,axiom,
+           c_http_oiled_man_example_net_test_C22('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C22('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C24,type,c_http_oiled_man_example_net_test_C24: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C24,axiom,
+           c_http_oiled_man_example_net_test_C24('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C24('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C26,type,c_http_oiled_man_example_net_test_C26: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C26,axiom,
+           c_http_oiled_man_example_net_test_C26('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C26('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C30,type,c_http_oiled_man_example_net_test_C30: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C30,axiom,
+           ~c_http_oiled_man_example_net_test_C30('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C30('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C2,type,c_http_oiled_man_example_net_test_C2: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C2,axiom,
+           ~c_http_oiled_man_example_net_test_C2('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C2('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C32,type,c_http_oiled_man_example_net_test_C32: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C32,axiom,
+           ~c_http_oiled_man_example_net_test_C32('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C32('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C34,type,c_http_oiled_man_example_net_test_C34: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C34,axiom,
+           c_http_oiled_man_example_net_test_C34('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C34('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C36,type,c_http_oiled_man_example_net_test_C36: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C36,axiom,
+           ~c_http_oiled_man_example_net_test_C36('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C36('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C38,type,c_http_oiled_man_example_net_test_C38: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C38,axiom,
+           c_http_oiled_man_example_net_test_C38('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C38('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_TOP,type,c_http_oiled_man_example_net_test_TOP: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_TOP,axiom,
+           c_http_oiled_man_example_net_test_TOP('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_TOP('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C40,type,c_http_oiled_man_example_net_test_C40: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C40,axiom,
+           ~c_http_oiled_man_example_net_test_C40('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C40('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C42,type,c_http_oiled_man_example_net_test_C42: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C42,axiom,
+           c_http_oiled_man_example_net_test_C42('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C42('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C44,type,c_http_oiled_man_example_net_test_C44: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C44,axiom,
+           c_http_oiled_man_example_net_test_C44('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C44('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C46,type,c_http_oiled_man_example_net_test_C46: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C46,axiom,
+           ~c_http_oiled_man_example_net_test_C46('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C46('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C48,type,c_http_oiled_man_example_net_test_C48: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C48,axiom,
+           ~c_http_oiled_man_example_net_test_C48('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C48('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C50,type,c_http_oiled_man_example_net_test_C50: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C50,axiom,
+           c_http_oiled_man_example_net_test_C50('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C50('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C52,type,c_http_oiled_man_example_net_test_C52: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C52,axiom,
+           ~c_http_oiled_man_example_net_test_C52('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C52('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C54,type,c_http_oiled_man_example_net_test_C54: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C54,axiom,
+           ~c_http_oiled_man_example_net_test_C54('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C54('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C56,type,c_http_oiled_man_example_net_test_C56: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C56,axiom,
+           c_http_oiled_man_example_net_test_C56('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C56('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C58,type,c_http_oiled_man_example_net_test_C58: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C58,axiom,
+           ~c_http_oiled_man_example_net_test_C58('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C58('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C60,type,c_http_oiled_man_example_net_test_C60: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C60,axiom,
+           c_http_oiled_man_example_net_test_C60('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C60('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C62,type,c_http_oiled_man_example_net_test_C62: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C62,axiom,
+           c_http_oiled_man_example_net_test_C62('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C62('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C64,type,c_http_oiled_man_example_net_test_C64: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C64,axiom,
+           ~c_http_oiled_man_example_net_test_C64('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C64('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C66,type,c_http_oiled_man_example_net_test_C66: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C66,axiom,
+           ~c_http_oiled_man_example_net_test_C66('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C66('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C68,type,c_http_oiled_man_example_net_test_C68: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C68,axiom,
+           c_http_oiled_man_example_net_test_C68('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C68('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C70,type,c_http_oiled_man_example_net_test_C70: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C70,axiom,
+           ~c_http_oiled_man_example_net_test_C70('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C70('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C72,type,c_http_oiled_man_example_net_test_C72: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C72,axiom,
+           ~c_http_oiled_man_example_net_test_C72('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C72('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C74,type,c_http_oiled_man_example_net_test_C74: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C74,axiom,
+           ~c_http_oiled_man_example_net_test_C74('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C74('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C76,type,c_http_oiled_man_example_net_test_C76: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C76,axiom,
+           c_http_oiled_man_example_net_test_C76('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C76('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C78,type,c_http_oiled_man_example_net_test_C78: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C78,axiom,
+           ~c_http_oiled_man_example_net_test_C78('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C78('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C80,type,c_http_oiled_man_example_net_test_C80: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C80,axiom,
+           c_http_oiled_man_example_net_test_C80('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C80('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C82,type,c_http_oiled_man_example_net_test_C82: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C82,axiom,
+           c_http_oiled_man_example_net_test_C82('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C82('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C84,type,c_http_oiled_man_example_net_test_C84: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C84,axiom,
+           ~c_http_oiled_man_example_net_test_C84('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C84('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C86,type,c_http_oiled_man_example_net_test_C86: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C86,axiom,
+           ~c_http_oiled_man_example_net_test_C86('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C86('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C88,type,c_http_oiled_man_example_net_test_C88: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C88,axiom,
+           c_http_oiled_man_example_net_test_C88('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_C88('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C90,type,c_http_oiled_man_example_net_test_C90: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C90,axiom,
+           ~c_http_oiled_man_example_net_test_C90('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C90('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C92,type,c_http_oiled_man_example_net_test_C92: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C92,axiom,
+           ~c_http_oiled_man_example_net_test_C92('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C92('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C94,type,c_http_oiled_man_example_net_test_C94: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C94,axiom,
+           ~c_http_oiled_man_example_net_test_C94('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C94('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_C96,type,c_http_oiled_man_example_net_test_C96: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_C96,axiom,
+           ~c_http_oiled_man_example_net_test_C96('fmb_$i_1')
+         & ~c_http_oiled_man_example_net_test_C96('fmb_$i_2')
+
+).
+
+tff(declare_c_http_oiled_man_example_net_test_TEST,type,c_http_oiled_man_example_net_test_TEST: ($i) > $o).
+tff(predicate_c_http_oiled_man_example_net_test_TEST,axiom,
+           c_http_oiled_man_example_net_test_TEST('fmb_$i_1')
+         & c_http_oiled_man_example_net_test_TEST('fmb_$i_2')
+
+).
+
+% SZS output end FiniteModel for cons-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.003 s
+% Peak memory usage: 15 MB
+% Instructions burned: 20 (million)
+% ------------------------------
+% ------------------------------

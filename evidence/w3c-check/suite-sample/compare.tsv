@@ -1,0 +1,323 @@
+key	test_type	w3c	prover	evidence	outcome	sources	names
+cov-c2250-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c3098-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2171-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1058-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0602-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0105-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1401-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2308-A_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1564-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0098-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1261-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1739-Top_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2464-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0089-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1543-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2055-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0974-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1261-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0995-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0329-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2080-B_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0361-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0995-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1064-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0438-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2199-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1856-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1728-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1259-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1795-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0960-A_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0217-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0536-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2944-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1739-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1974-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0884-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0205-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0814-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2055-Top_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0098-A_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0098-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1259-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2508-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2643-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1424-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0393-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2276-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1791-B_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0827-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1866-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0813-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0382-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0365-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0974-A_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1019-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2159-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2719-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1058-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1019-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0890-B_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1188-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c2080-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0000-b_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0105-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0910-a_in_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0382-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1606-A_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c0417-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1719-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+cov-c1056-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1387-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2066-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1704-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0967-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2833-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2358-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3309-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1866-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1277-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2392-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3016-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0550-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0877-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0032-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1434-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1072-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2258-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2183-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0331-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0672-Top_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2175-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2341-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2157-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0582-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1085-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2724-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0571-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0868-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1246-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2112-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2695-Top_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0998-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1920-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1855-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2762-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0360-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1126-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2848-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3118-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3332-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3153-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2785-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2506-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2252-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0955-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3119-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2444-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1661-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3207-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0334-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2680-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3345-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2684-Top_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1219-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2813-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3159-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0697-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3294-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2082-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c0834-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1230-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3018-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c2142-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c3014-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1920-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1688-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+cov-c1413-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0932-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1779-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0656-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w2114-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1098-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w2115-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1870-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0619-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1103-A_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0547-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0481-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1547-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w2000-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1734-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0406-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1391-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1647-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1172-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1024-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1095-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1852-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0436-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0349-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0107-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1373-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0344-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0154-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1163-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0054-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0142-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0024-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1104-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0395-B_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0395-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1171-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w2285-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1485-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0899-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1829-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1341-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0620-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0970-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0451-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0485-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1644-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0517-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1168-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0023-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0745-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1492-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0024-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1111-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1990-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0396-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0130-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0667-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0186-B_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0812-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1111-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1549-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w2043-A_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0105-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1373-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1486-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1022-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1391-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1610-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0185-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0928-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1749-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0206-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0317-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1774-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0122-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0455-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0515-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0740-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0414-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0578-A_sat	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1173-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1275-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1519-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0450-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0037-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1058-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0516-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0047-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0145-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0020-A_sub_B	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0816-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0380-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1205-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0070-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0810-Top_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1702-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1052-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0120-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1676-B_sub_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w1992-a_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0145-b_in_A	PositiveEntailmentTest	entailed	entailed	proof	agree	premise=w3c-fs;conclusion=w3c-fs;anon=none	renamed
+ce-w0581-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0243-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1951-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0914-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0070-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1507-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0203-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0718-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1825-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0828-Top_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0621-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0904-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0659-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0013-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1358-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0563-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0200-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w2157-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1698-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0217-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0231-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0214-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1430-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0616-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1076-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0748-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0096-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1114-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w2145-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1010-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0131-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1798-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1525-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0179-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0773-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1361-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0226-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0857-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0785-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1990-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1658-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0641-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1564-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0646-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1004-Top_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1866-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0573-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0968-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0915-b_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1616-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1626-Top_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1175-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0153-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1886-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0759-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0648-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0506-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0692-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1477-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0659-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0150-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1520-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0178-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0758-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1897-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0466-a_in_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1663-B_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1504-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0969-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0203-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1490-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1658-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0428-Top_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0021-Top_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0097-b_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1880-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0810-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1075-B_sub_A	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0377-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w2048-A_sat	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1194-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w0828-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1067-a_in_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed
+ce-w1032-A_sub_B	NegativeEntailmentTest	not entailed	not entailed	model confirmed	agree	premise=w3c-fs;nonconclusion=w3c-fs;anon=none	renamed

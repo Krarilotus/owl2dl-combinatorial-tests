@@ -1,0 +1,5 @@
+file	prover	exit	signal	szs	saturation_block	model_block	proof_block	wall_s	maxrss_mb
+139155__consistency.p	vampire	1		None	no	no	no	1730.6	13997
+139193__consistency.p	vampire	1		None	no	no	no	3388.1	13996
+80102__consistency.p	vampire	1		None	no	no	no	1742.3	13996
+80140__consistency.p	vampire	1		None	no	no	no	3341.9	13996

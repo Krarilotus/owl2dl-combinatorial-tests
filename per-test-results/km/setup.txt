@@ -1,0 +1,205 @@
+### km-ce-s0/run.log (setting lines only)
+=== KM shard km-ce-s0 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T07:56:58Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=b9f196b16cf2a3a2b1fad5f8631982ae5109d8d52b1d8f35aaeca4527b0e2b71
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=82
+stderr_rows=4150
+=== Done km-ce-s0 ===
+2026-12-13T07:58:20Z
+
+### km-ce-s1/run.log (setting lines only)
+=== KM shard km-ce-s1 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T07:58:38Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=e747ee55f4f53e3c9acbe42d9d6955c26be1deaaf7870a95b48c8070f3797a82
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=571
+stderr_rows=4205
+=== Done km-ce-s1 ===
+2026-12-13T08:08:09Z
+
+### km-ce-s2/run.log (setting lines only)
+=== KM shard km-ce-s2 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T08:08:18Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=edf2662e8c9d5f3a4e61f187f6635253d2d4abafa1cda58b3bc1dc9cdf98b268
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=293
+stderr_rows=4188
+=== Done km-ce-s2 ===
+2026-12-13T08:13:12Z
+
+### km-ce-s3/run.log (setting lines only)
+=== KM shard km-ce-s3 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T08:16:14Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=9c9a49ca19ffbf20c5e0b39039d917484a3c523a4c32b19cb6c84c2d4a964715
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=86
+stderr_rows=4107
+=== Done km-ce-s3 ===
+2026-12-13T08:17:40Z
+
+### km-cov-s0/run.log (setting lines only)
+=== KM shard km-cov-s0 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T08:20:54Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=65db2fe6576c7eb8d1b145aa97bcd0b6e71d4dd04734d63ca3c0e25628f68ced
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=977
+stderr_rows=2814
+=== Done km-cov-s0 ===
+2026-12-13T08:37:11Z
+
+### km-cov-s1/run.log (setting lines only)
+=== KM shard km-cov-s1 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T08:37:19Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=aafc492903a083c39d8c30f0326d85dca8fe96e962f3ab896cb6164817de97ef
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=1565
+stderr_rows=2608
+=== Done km-cov-s1 ===
+2026-12-13T09:03:24Z
+
+### km-cov-s2/run.log (setting lines only)
+=== KM shard km-cov-s2 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T09:04:11Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=187a50ee7745c86d9ac34e7323012307f17707eb2404082c96f98ce330dc85c3
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=1146
+stderr_rows=2599
+=== Done km-cov-s2 ===
+2026-12-13T09:23:17Z
+
+### km-cov-s3/run.log (setting lines only)
+=== KM shard km-cov-s3 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+32
+2026-12-13T09:09:47Z
+Python 3.12.13
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=aaded3e69a6a58144f88a2f0a89f57940980ad13542cb546d26200db339cf5f5
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=1551
+stderr_rows=2621
+=== Done km-cov-s3 ===
+2026-12-13T09:35:38Z
+
+### km-cov-s4/run.log (setting lines only)
+=== KM shard km-cov-s4 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T09:23:31Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=b6b1cc00b95f7d7733c4a1dfe24870afee9e656c6ef1b1ba541ede333f126210
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=1273
+stderr_rows=2785
+=== Done km-cov-s4 ===
+2026-12-13T09:44:45Z
+
+### km-cov-s5/run.log (setting lines only)
+=== KM shard km-cov-s5 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+32
+2026-12-13T09:35:53Z
+Python 3.12.13
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=68025c7d313c0d9f16d83af3607d0f5049169ffd4aeb9a34cb69a630c89286b9
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=564
+stderr_rows=2681
+=== Done km-cov-s5 ===
+2026-12-13T09:45:17Z
+
+### km-cov-s6/run.log (setting lines only)
+=== KM shard km-cov-s6 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+32
+2026-12-13T09:45:33Z
+Python 3.12.13
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=cdd36c7ce362003e538887e571eb6e75812975082f9b04378cae611708734165
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=576
+stderr_rows=2812
+=== Done km-cov-s6 ===
+2026-12-13T09:55:09Z
+
+### km-cov-s7/run.log (setting lines only)
+=== KM shard km-cov-s7 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+16
+2026-12-13T09:47:53Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=c50bb5f5600c7a6e54d621eba541429f2a5b2d2c28a352d310386923ce3290ba
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=1890
+stderr_rows=2637
+=== Done km-cov-s7 ===
+2026-12-13T10:19:23Z
+
+### km-cov-s8/run.log (setting lines only)
+=== KM shard km-cov-s8 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+32
+2026-12-13T09:55:26Z
+Python 3.12.13
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=796b5f7c44eb7ec62b34c975c73b80e7f38c7a4c8e52c558f3713daea8c7b75a
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=669
+stderr_rows=2736
+=== Done km-cov-s8 ===
+2026-12-13T10:06:36Z
+
+### km-cov-s9/run.log (setting lines only)
+=== KM shard km-cov-s9 (--mem-mb 0, --jobs 2, --timeout 20, host reserved) ===
+32
+2026-12-13T10:06:46Z
+Python 3.12.13
+rustc 1.98.1 (48a229cea 2026-09-01)
+31c80bdbe6e6cfbcdfa4aac8f976eb2a5a02a6dacb84ee7dfe3348a65186eb52  km
+shard_sha256=d381cec8d63a56848284a537d5aa66e2fc13dccb66dab42e46bfbe5363ca240c
+run_suite.py sha256=c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531
+shard_run_seconds=972
+stderr_rows=2693
+=== Done km-cov-s9 ===
+2026-12-13T10:22:58Z
+
+### all shards/job script (the runner's call only)
+export RAYON_NUM_THREADS=1
+timeout 6600 python3 "$SUITE_IN/src/runsuite/run_suite.py" \
+    --manifest "$SHARD_OFN" \
+    --out "$OUT/results" \
+    --timeout 20 \
+    --jobs 2 \
+    --mem-mb 0 \
+    --cmd "$ADAPTER $BIN $STDERR_RAW {task} {premise} {conclusion}"

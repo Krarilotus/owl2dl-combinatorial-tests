@@ -1,0 +1,105 @@
+% Preprocessing class: FSSSSMSSSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_302_C18_F1_URBAN_RG_S04BN with 3600s (1) cores
+% G-E--_302_C18_F1_URBAN_RG_S04BN with pid 847077 completed with status 1
+% Result found by G-E--_302_C18_F1_URBAN_RG_S04BN
+% No SInE strategy applied
+% Search class: FGUSM-FFSF11-SFFFFFNN
+% partial match(1): FGUSM-FFSF21-SFFFFFNN
+% Scheduled 6 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_208_C18--C_F1_SE_CS_SP_PS_S5PRR_RG_S04AN with 1945s (1) cores
+% G-E--_208_C18--C_F1_SE_CS_SP_PS_S5PRR_RG_S04AN with pid 847078 completed with status 1
+% Result found by G-E--_208_C18--C_F1_SE_CS_SP_PS_S5PRR_RG_S04AN
+% Initializing proof state
+% Scanning for AC axioms
+%
+%cnf(i_0_2, plain, (esk1_1(X1)!=esk2_1(X1))).
+%
+%cnf(i_0_5, plain, (p_s(esk1_1(X1),i_a))).
+%
+%cnf(i_0_3, plain, (p_s(esk2_1(X1),i_a))).
+%
+%cnf(i_0_6, plain, (p_r(esk1_1(X1),X1))).
+%
+%cnf(i_0_4, plain, (p_r(esk2_1(X1),X1))).
+%
+%cnf(i_0_7, plain, (X2=X3|~p_r(X1,X3)|~p_r(X1,X2))).
+%
+%cnf(i_0_1, plain, (X1=X3|X1=X4|X3=X4|~p_s(X4,i_a)|~p_s(X3,i_a)|~p_s(X1,i_a)|~p_r(X4,X2)|~p_r(X3,X2)|~p_r(X1,X2))).
+% Presaturation interreduction done
+%
+%cnf(i_0_2, plain, (esk1_1(X1)!=esk2_1(X1))).
+%
+%cnf(i_0_6, plain, (p_r(esk1_1(X1),X1))).
+%
+%cnf(i_0_4, plain, (p_r(esk2_1(X1),X1))).
+%
+%cnf(i_0_5, plain, (p_s(esk1_1(X1),i_a))).
+%
+%cnf(i_0_3, plain, (p_s(esk2_1(X1),i_a))).
+%
+%cnf(i_0_7, plain, (X1=X2|~p_r(X3,X2)|~p_r(X3,X1))).
+%
+%cnf(i_0_8, plain, (X1=X2|~p_r(esk2_1(X2),X1))).
+%
+%cnf(i_0_9, plain, (X1=X2|~p_r(esk1_1(X2),X1))).
+%
+%cnf(i_0_1, plain, (X2=X3|X1=X3|X1=X2|~p_s(X3,i_a)|~p_s(X2,i_a)|~p_s(X1,i_a)|~p_r(X3,X4)|~p_r(X2,X4)|~p_r(X1,X4))).
+%
+%cnf(i_0_10, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X3=X1|~p_s(X1,i_a)|~p_s(X3,i_a)|~p_r(esk2_1(X2),X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+%
+%cnf(i_0_12, plain, (X3=esk2_1(X2)|X1=esk2_1(X2)|X1=X3|~p_s(X3,i_a)|~p_s(X1,i_a)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_13, plain, (esk2_1(X1)=esk2_1(X2)|X3=esk2_1(X1)|X3=esk2_1(X2)|~p_s(X3,i_a)|~p_r(esk2_1(X1),X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_14, plain, (esk1_1(X1)=esk2_1(X2)|X3=esk1_1(X1)|X3=esk2_1(X2)|~p_s(X3,i_a)|~p_r(esk1_1(X1),X2)|~p_r(X3,X2))).
+%
+%cnf(i_0_15, plain, (X2=esk2_1(X1)|X2=esk1_1(X1)|~p_s(X2,i_a)|~p_r(X2,X1))).
+%
+%cnf(i_0_16, plain, (esk2_1(X1)=esk1_1(X2)|esk2_1(X1)=esk2_1(X2)|~p_r(esk2_1(X1),X2))).
+%
+%cnf(i_0_17, plain, (esk1_1(X1)=esk1_1(X2)|esk1_1(X1)=esk2_1(X2)|~p_r(esk1_1(X1),X2))).
+%
+%cnf(i_0_11, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X3=X1|~p_s(X1,i_a)|~p_s(X3,i_a)|~p_r(esk1_1(X2),X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+%
+%cnf(i_0_18, plain, (X3=esk1_1(X2)|X1=esk1_1(X2)|X1=X3|~p_s(X3,i_a)|~p_s(X1,i_a)|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_19, plain, (esk2_1(X1)=esk1_1(X2)|X3=esk2_1(X1)|X3=esk1_1(X2)|~p_s(X3,i_a)|~p_r(esk2_1(X1),X2)|~p_r(X3,X2))).
+%%
+%cnf(i_0_20, plain, (esk1_1(X1)=esk1_1(X2)|X3=esk1_1(X1)|X3=esk1_1(X2)|~p_s(X3,i_a)|~p_r(esk1_1(X1),X2)|~p_r(X3,X2))).
+
+% No proof found!
+% SZS status Satisfiable
+% Processed positive unit clauses:
+cnf(i_0_6, plain, (p_r(esk1_1(X1),X1))).
+cnf(i_0_4, plain, (p_r(esk2_1(X1),X1))).
+cnf(i_0_5, plain, (p_s(esk1_1(X1),i_a))).
+cnf(i_0_3, plain, (p_s(esk2_1(X1),i_a))).
+
+% Processed negative unit clauses:
+cnf(i_0_2, plain, (esk1_1(X1)!=esk2_1(X1))).
+
+% Processed non-unit clauses:
+cnf(i_0_7, plain, (X1=X2|~p_r(X3,X2)|~p_r(X3,X1))).
+cnf(i_0_8, plain, (X1=X2|~p_r(esk2_1(X2),X1))).
+cnf(i_0_9, plain, (X1=X2|~p_r(esk1_1(X2),X1))).
+cnf(i_0_1, plain, (X1=X2|X3=X2|X3=X1|~p_s(X2,i_a)|~p_s(X1,i_a)|~p_s(X3,i_a)|~p_r(X2,X4)|~p_r(X1,X4)|~p_r(X3,X4))).
+cnf(i_0_10, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X1=X3|~p_s(X3,i_a)|~p_s(X1,i_a)|~p_r(esk2_1(X2),X4)|~p_r(X3,X4)|~p_r(X1,X4))).
+cnf(i_0_12, plain, (X1=esk2_1(X2)|X3=esk2_1(X2)|X3=X1|~p_s(X1,i_a)|~p_s(X3,i_a)|~p_r(X1,X2)|~p_r(X3,X2))).
+cnf(i_0_13, plain, (esk2_1(X1)=esk2_1(X2)|X3=esk2_1(X1)|X3=esk2_1(X2)|~p_s(X3,i_a)|~p_r(esk2_1(X1),X2)|~p_r(X3,X2))).
+cnf(i_0_14, plain, (esk1_1(X1)=esk2_1(X2)|X3=esk1_1(X1)|X3=esk2_1(X2)|~p_s(X3,i_a)|~p_r(esk1_1(X1),X2)|~p_r(X3,X2))).
+cnf(i_0_15, plain, (X1=esk2_1(X2)|X1=esk1_1(X2)|~p_s(X1,i_a)|~p_r(X1,X2))).
+cnf(i_0_16, plain, (esk2_1(X1)=esk1_1(X2)|esk2_1(X1)=esk2_1(X2)|~p_r(esk2_1(X1),X2))).
+cnf(i_0_17, plain, (esk1_1(X1)=esk1_1(X2)|esk1_1(X1)=esk2_1(X2)|~p_r(esk1_1(X1),X2))).
+cnf(i_0_11, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X1=X3|~p_s(X3,i_a)|~p_s(X1,i_a)|~p_r(esk1_1(X2),X4)|~p_r(X3,X4)|~p_r(X1,X4))).
+cnf(i_0_18, plain, (X1=esk1_1(X2)|X3=esk1_1(X2)|X3=X1|~p_s(X1,i_a)|~p_s(X3,i_a)|~p_r(X1,X2)|~p_r(X3,X2))).
+cnf(i_0_19, plain, (esk2_1(X1)=esk1_1(X2)|X3=esk2_1(X1)|X3=esk1_1(X2)|~p_s(X3,i_a)|~p_r(esk2_1(X1),X2)|~p_r(X3,X2))).
+cnf(i_0_20, plain, (esk1_1(X1)=esk1_1(X2)|X3=esk1_1(X1)|X3=esk1_1(X2)|~p_s(X3,i_a)|~p_r(esk1_1(X1),X2)|~p_r(X3,X2))).
+
+% Unprocessed positive unit clauses:
+
+% Unprocessed negative unit clauses:
+
+% Unprocessed non-unit clauses:
+
+

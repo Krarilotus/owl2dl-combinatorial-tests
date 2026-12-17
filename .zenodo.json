@@ -1,14 +1,21 @@
 {
   "title": "Combinatorial Conformance Tests for OWL 2 DL with Prover-Checked Answers (owl2dl-combinatorial-tests)",
   "upload_type": "dataset",
-  "description": "Small OWL 2 DL conformance tests whose expected answers depend on no DL reasoner: each scored answer is established by a first-order prover with a finite-model mode (Vampire) through the bundled translator, and all 39,898 printed finite models are re-checked directly against OWL 2 Direct Semantics. The 44,669 scored tests are released in the W3C conformance-test format with proofs, models, and a CLI runner. Data and evidence are licensed under CC BY 4.0; bundled source code under src/ is dual-licensed under MIT OR Apache-2.0.",
-  "version": "1.0.0",
+  "description": "Small OWL 2 DL conformance tests whose expected answers depend on no DL reasoner: each scored answer is established by a first-order prover with a finite-model mode (Vampire) through the bundled translator, and all 39,898 printed finite models are re-checked directly against OWL 2 Direct Semantics. The 44,669 scored tests (the quick core) are released in the W3C conformance-test format with proofs, models, and a CLI runner. Version 1.1.0 adds per-test results of seven systems (Konclude at two states) under one protocol and of a second run of the same systems (Konclude also at a third state, commit 8d2f7874) with their adapters, E prover results on the 4,771 refutations, and written derivations for 218 tests; the complete tier, all 2,761,335 enumerated ontologies with an expected answer and its evidence for every question and a scorer for any reasoner, is a separate dataset record (10.5281/zenodo.25315194). Data and evidence are licensed under CC BY 4.0; bundled source code under src/, adapters/ and tools/ is dual-licensed under MIT OR Apache-2.0.",
+  "version": "1.1.0",
   "license": "CC-BY-4.0",
   "creators": [
     {
       "name": "Mitschunas, Johannes",
       "affiliation": "Friedrich Schiller University Jena",
       "orcid": "0009-0004-3579-1399"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25315194",
+      "relation": "isSupplementedBy",
+      "scheme": "doi"
     }
   ],
   "keywords": [

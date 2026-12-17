@@ -1,0 +1,58 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for pos-1
+% SZS output start Proof for pos-1
+1. ! [X0] : (c_A(X0) <=> (? [X1] : (p_r(X0,X1) & $true) & ! [X2, X3] : ((p_r(X0,X2) & $true & p_r(X0,X3) & $true) => (X2 = X3)))) [input ax_1 "problems/TestCase-3AWebOnt-2DequivalentClass-2D004/pos-1.p"]
+2. ! [X0] : (c_B(X0) <=> (? [X1] : (p_r(X0,X1) & $true) & ! [X2, X3] : ((p_r(X0,X2) & $true & p_r(X0,X3) & $true) => (X2 = X3)))) [input ax_2 "problems/TestCase-3AWebOnt-2DequivalentClass-2D004/pos-1.p"]
+3. c_A(i_urn_w3c_check_witness1) & ~c_B(i_urn_w3c_check_witness1) [input ax_3 "problems/TestCase-3AWebOnt-2DequivalentClass-2D004/pos-1.p"]
+4. ! [X0] : (c_A(X0) <=> (? [X1] : p_r(X0,X1) & ! [X2, X3] : ((p_r(X0,X2) & p_r(X0,X3)) => (X2 = X3)))) [true_and_false_elimination 1]
+5. ! [X0] : (c_B(X0) <=> (? [X1] : p_r(X0,X1) & ! [X2, X3] : ((p_r(X0,X2) & p_r(X0,X3)) => (X2 = X3)))) [true_and_false_elimination 2]
+6. ! [X0] : ((? [X1] : p_r(X0,X1) & ! [X2, X3] : ((p_r(X0,X2) & p_r(X0,X3)) => (X2 = X3))) => c_B(X0)) [unused_predicate_definition_removal 5]
+7. ! [X0] : (c_A(X0) => (? [X1] : p_r(X0,X1) & ! [X2, X3] : ((p_r(X0,X2) & p_r(X0,X3)) => (X2 = X3)))) [unused_predicate_definition_removal 4]
+8. ! [X0] : ((? [X1] : p_r(X0,X1) & ! [X2, X3] : ((X2 = X3) | (~p_r(X0,X2) | ~p_r(X0,X3)))) | ~c_A(X0)) [ennf_transformation 7]
+9. ! [X0] : ((? [X1] : p_r(X0,X1) & ! [X2, X3] : ((X2 = X3) | ~p_r(X0,X2) | ~p_r(X0,X3))) | ~c_A(X0)) [flattening 8]
+10. ! [X0] : (c_B(X0) | (! [X1] : ~p_r(X0,X1) | ? [X2, X3] : ((X2 != X3) & (p_r(X0,X2) & p_r(X0,X3))))) [ennf_transformation 6]
+11. ! [X0] : (c_B(X0) | ! [X1] : ~p_r(X0,X1) | ? [X2, X3] : ((X2 != X3) & p_r(X0,X2) & p_r(X0,X3))) [flattening 10]
+12. ! [X0] : ((p_r(X0,sK0(X0)) & ! [X2, X3] : ((X2 = X3) | ~p_r(X0,X2) | ~p_r(X0,X3))) | ~c_A(X0)) [skolemize 9]
+13. ! [X0] : (c_B(X0) | ! [X1] : ~p_r(X0,X1) | ((sK1(X0) != sK2(X0)) & p_r(X0,sK1(X0)) & p_r(X0,sK2(X0)))) [skolemize 11]
+14. ~p_r(X0,X3) | ~p_r(X0,X2) | X2 = X3 | ~c_A(X0) [cnf_transformation 12]
+15. p_r(X0,sK0(X0)) | ~c_A(X0) [cnf_transformation 12]
+16. ~p_r(X0,X1) | c_B(X0) | p_r(X0,sK2(X0)) [cnf_transformation 13]
+17. ~p_r(X0,X1) | c_B(X0) | p_r(X0,sK1(X0)) [cnf_transformation 13]
+18. sK1(X0) != sK2(X0) | ~p_r(X0,X1) | c_B(X0) [cnf_transformation 13]
+19. ~c_B(i_urn_w3c_check_witness1) [cnf_transformation 3]
+20. c_A(i_urn_w3c_check_witness1) [cnf_transformation 3]
+21. p_r(X0,sK2(X0)) | c_B(X0) | ~c_A(X0) [resolution 16,15]
+25. c_B(X0) | p_r(X0,sK1(X0)) | c_B(X0) | ~c_A(X0) [resolution 17,21]
+26. p_r(X0,sK1(X0)) | c_B(X0) | ~c_A(X0) [duplicate_literal_removal 25]
+31. ~p_r(X0,X1) | sK0(X0) = X1 | ~c_A(X0) | ~c_A(X0) [resolution 14,15]
+32. ~p_r(X0,X1) | sK2(X0) = X1 | ~c_A(X0) | c_B(X0) | ~c_A(X0) [resolution 14,21]
+35. ~p_r(X0,X1) | sK2(X0) = X1 | ~c_A(X0) | c_B(X0) [duplicate_literal_removal 32]
+36. ~p_r(X0,X1) | sK0(X0) = X1 | ~c_A(X0) [duplicate_literal_removal 31]
+38. sK0(X0) = sK2(X0) | ~c_A(X0) | c_B(X0) | ~c_A(X0) [resolution 36,21]
+41. ~c_A(X0) | sK0(X0) = sK2(X0) | c_B(X0) [duplicate_literal_removal 38]
+43. sK0(i_urn_w3c_check_witness1) = sK2(i_urn_w3c_check_witness1) | c_B(i_urn_w3c_check_witness1) [resolution 41,20]
+44. sK0(i_urn_w3c_check_witness1) = sK2(i_urn_w3c_check_witness1) [forward_subsumption_resolution 43,19]
+47. sK1(X0) = sK2(X0) | ~c_A(X0) | c_B(X0) | c_B(X0) | ~c_A(X0) [resolution 35,26]
+48. ~c_A(X0) | sK1(X0) = sK2(X0) | c_B(X0) [duplicate_literal_removal 47]
+51. p_r(i_urn_w3c_check_witness1,sK2(i_urn_w3c_check_witness1)) | ~c_A(i_urn_w3c_check_witness1) [superposition 15,44]
+52. p_r(i_urn_w3c_check_witness1,sK2(i_urn_w3c_check_witness1)) [forward_subsumption_resolution 51,20]
+58. c_B(i_urn_w3c_check_witness1) | p_r(i_urn_w3c_check_witness1,sK1(i_urn_w3c_check_witness1)) [resolution 52,17]
+60. p_r(i_urn_w3c_check_witness1,sK1(i_urn_w3c_check_witness1)) [forward_subsumption_resolution 58,19]
+62. sK2(i_urn_w3c_check_witness1) = sK1(i_urn_w3c_check_witness1) | c_B(i_urn_w3c_check_witness1) [resolution 48,20]
+63. sK2(i_urn_w3c_check_witness1) = sK1(i_urn_w3c_check_witness1) [forward_subsumption_resolution 62,19]
+82. sK1(i_urn_w3c_check_witness1) != sK1(i_urn_w3c_check_witness1) | ~p_r(i_urn_w3c_check_witness1,X0) | c_B(i_urn_w3c_check_witness1) [superposition 18,63]
+84. ~p_r(i_urn_w3c_check_witness1,X0) | c_B(i_urn_w3c_check_witness1) [trivial_inequality_removal 82]
+85. ~p_r(i_urn_w3c_check_witness1,X0) [forward_subsumption_resolution 84,19]
+87. $false [resolution 85,60]
+% SZS output end Proof for pos-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 17 MB
+% Instructions burned: 39 (million)
+% ------------------------------
+% ------------------------------

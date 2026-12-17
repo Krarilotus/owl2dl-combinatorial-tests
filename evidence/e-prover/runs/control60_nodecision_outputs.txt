@@ -1,0 +1,69 @@
+=== NO_DECISION: ce-w1151-a_in_B (evidence/counterexample/w1151/a_in_B.p, fmt=fof, szs=GaveUp, rc=9, ms=59553) ===
+% Preprocessing class: FSMSSMSSSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 60 seconds (60 total)
+% Starting G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN with 60s (1) cores
+% G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN with pid 3496594 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c0159-consistent (evidence/coverage/c0159/consistent.p, fmt=tff, szs=GaveUp, rc=9, ms=59770) ===
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 60 seconds (60 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 60s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 3496713 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c0606-B_sub_A (evidence/coverage/c0606/B_sub_A.p, fmt=tff, szs=GaveUp, rc=9, ms=60141) ===
+% Preprocessing class: FSLSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 60 seconds (60 total)
+% Starting C07_19_nc_SOS_SAT001_MinMin_p005000_rr with 60s (1) cores
+% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 3496829 completed with status 8
+% Schedule exhausted
+% SZS status GaveUp
+
+
+=== NO_DECISION: cov-c0665-consistent (evidence/coverage/c0665/consistent.p, fmt=tff, szs=GaveUp, rc=9, ms=59213) ===
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 60 seconds (60 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 60s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 3497815 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+
+=== NO_DECISION: cov-c1144-a_in_A (evidence/coverage/c1144/a_in_A.p, fmt=tff, szs=GaveUp, rc=9, ms=60380) ===
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 60 seconds (60 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 60s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 3498306 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c1552-b_in_A (evidence/coverage/c1552/b_in_A.p, fmt=tff, szs=GaveUp, rc=9, ms=59484) ===
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 60 seconds (60 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 60s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 3498381 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+

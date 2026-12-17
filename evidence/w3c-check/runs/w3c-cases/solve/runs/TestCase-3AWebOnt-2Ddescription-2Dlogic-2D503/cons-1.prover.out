@@ -1,0 +1,235 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for cons-1
+% SZS output start Saturation.
+cnf(u214,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(i_genid2658))).
+
+cnf(u217,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(i_genid2658))).
+
+cnf(u221,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(i_genid2658))).
+
+cnf(u227,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus9(i_genid2658))).
+
+cnf(u234,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(i_genid2658))).
+
+cnf(u238,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus4(i_genid2658))).
+
+cnf(u256,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(i_genid2658))).
+
+cnf(u259,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus4(i_genid2658))).
+
+cnf(u264,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus5(i_genid2658))).
+
+cnf(u273,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(i_genid2658))).
+
+cnf(u277,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus6(i_genid2658))).
+
+cnf(u293,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(i_genid2658))).
+
+cnf(u300,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus1(i_genid2658))).
+
+cnf(u304,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(i_genid2658))).
+
+cnf(u319,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(i_genid2658))).
+
+cnf(u340,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(i_genid2658))).
+
+cnf(u350,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(i_genid2658))).
+
+cnf(u181,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus4(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus5(X0))).
+
+cnf(u209,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(i_genid2658))).
+
+cnf(u155,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u169,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0))).
+
+cnf(u171,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0))).
+
+cnf(u203,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus4(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus4(X0))).
+
+cnf(u198,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0))).
+
+cnf(u163,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0))).
+
+cnf(u183,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus6(X0))).
+
+cnf(u173,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0))).
+
+cnf(u207,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0))).
+
+cnf(u201,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0))).
+
+cnf(u159,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u174,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus1(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0))).
+
+cnf(u195,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus4(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus1(X0))).
+
+cnf(u205,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus6(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0))).
+
+cnf(u192,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus1(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0))).
+
+cnf(u197,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0))).
+
+cnf(u184,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0))).
+
+cnf(u157,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus4(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u166,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0))).
+
+cnf(u186,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0))).
+
+cnf(u178,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus5(X0))).
+
+cnf(u188,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus4(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0))).
+
+cnf(u160,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u185,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0))).
+
+cnf(u180,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus5(X0))).
+
+cnf(u190,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0))).
+
+cnf(u182,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus1(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus6(X0))).
+
+cnf(u176,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0))).
+
+cnf(u168,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0))).
+
+cnf(u170,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus4(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0))).
+
+cnf(u162,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u172,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0))).
+
+cnf(u208,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus9(X0))).
+
+cnf(u164,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus4(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0))).
+
+cnf(u308,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(i_genid2658))).
+
+cnf(u200,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus1(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u175,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0))).
+
+cnf(u202,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus3(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0))).
+
+cnf(u194,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0))).
+
+cnf(u193,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus4(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0))).
+
+cnf(u204,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus5(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(X0))).
+
+cnf(u206,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0))).
+
+cnf(u196,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus2(X0))).
+
+cnf(u199,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus4(X0))).
+
+cnf(u156,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u158,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u161,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus1(X0))).
+
+cnf(u191,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus8(X0))).
+
+cnf(u165,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0))).
+
+cnf(u167,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus9(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus1(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus2(X0))).
+
+cnf(u187,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0))).
+
+cnf(u177,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus8(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus4(X0))).
+
+cnf(u179,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus1(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus5(X0))).
+
+cnf(u189,axiom,
+    (~c_http_www_w3_org_2002_03owlt_description_logic_consistent503_Test(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus5(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_plus6(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent503_minus7(X0))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.005 s
+% Peak memory usage: 16 MB
+% Instructions burned: 46 (million)
+% ------------------------------
+% ------------------------------

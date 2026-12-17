@@ -1,0 +1,151 @@
+=== NO_DECISION: ce-w1151-a_in_B (evidence/counterexample/w1151/a_in_B.p, fmt=fof, szs=GaveUp, rc=9, ms=200866) ===
+% Preprocessing class: FSMSSMSSSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN with 300s (1) cores
+% G-E--_208_C18_F1_SE_CS_SOS_SP_PS_S5PRR_RG_S04AN with pid 3522234 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c0159-consistent (evidence/coverage/c0159/consistent.p, fmt=tff, szs=GaveUp, rc=9, ms=262975) ===
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 300s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 3522235 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c0606-B_sub_A (evidence/coverage/c0606/B_sub_A.p, fmt=tff, szs=GaveUp, rc=9, ms=61874) ===
+% Preprocessing class: FSLSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting C07_19_nc_SOS_SAT001_MinMin_p005000_rr with 300s (1) cores
+% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 3522238 completed with status 2
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c0665-consistent (evidence/coverage/c0665/consistent.p, fmt=tff, szs=GaveUp, rc=9, ms=292528) ===
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 300s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 3522237 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c1144-a_in_A (evidence/coverage/c1144/a_in_A.p, fmt=tff, szs=GaveUp, rc=9, ms=97613) ===
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 300s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 3522239 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c1552-b_in_A (evidence/coverage/c1552/b_in_A.p, fmt=tff, szs=GaveUp, rc=9, ms=300165) ===
+% Preprocessing class: FSMSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with 300s (1) cores
+% G-E--_207_C18_F1_SE_CS_SP_PI_PS_S2SI with pid 3522241 completed with status 9
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+

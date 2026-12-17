@@ -1,0 +1,15 @@
+$ /work/unpacked/Konclude-v0.7.0-1138-Linux-x64-GCC-Static-Qt5.12.10/Binaries/Konclude classification -w 1 -i /work/c/ce-w0421-Top_sub_A.ofn -o /out/seven-release/cli/ce-w0421-Top_sub_A-a1.xml
+{info} 01:37:48:649 >> Starting Konclude ... 
+{info} 01:37:48:649 >> Konclude - Uni Ulm Parallel Reasoner
+{info} 01:37:48:649 >> Reasoner for the SROIQV(D) Description Logic, 64-bit, Version v0.7.0-1138 - 500e11d9 (Jun 19 2021)
+
+{info} 01:37:48:651 >> Starting classification for '/work/c/ce-w0421-Top_sub_A.ofn'.
+{info} 01:37:48:651 >> Initializing reasoner. Creating calculation context.
+{info} 01:37:48:652 >> Reasoner initialized with 1 processing unit(s).
+{info} 01:37:48:655 >> Preprocessing ontology 'http://konclude.com/test/kb'.
+{info} 01:37:48:657 >> Finished preprocessing in 2 ms for ontology 'http://konclude.com/test/kb'.
+{info} 01:37:48:657 >> Precomputing ontology 'http://konclude.com/test/kb', expressiveness 'SOIQ(D)'.
+{info} 01:37:48:660 >> Finished precomputing in 2 ms for ontology 'http://konclude.com/test/kb'.
+{info} 01:37:48:660 >> Classifying ontology 'http://konclude.com/test/kb', expressiveness 'SOIQ(D)'.
+timeout: the monitored command dumped core
+rc=139

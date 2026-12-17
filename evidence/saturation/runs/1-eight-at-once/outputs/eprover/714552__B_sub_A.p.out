@@ -1,0 +1,67 @@
+% Preprocessing class: FSSSSMSSSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_302_C18_F1_URBAN_RG_S04BN with 3600s (1) cores
+% G-E--_302_C18_F1_URBAN_RG_S04BN with pid 847434 completed with status 1
+% Result found by G-E--_302_C18_F1_URBAN_RG_S04BN
+% No SInE strategy applied
+% Search class: FHUSS-FFSF11-SFFFFFNN
+% partial match(1): FHUSS-FFSF21-SFFFFFNN
+% Scheduled 6 strats onto 1 cores with 3600 seconds (3600 total)
+% Starting G-E--_107_B00_00_F1_PI_AE_Q4_CS_SP_PS_S071I with 1945s (1) cores
+% G-E--_107_B00_00_F1_PI_AE_Q4_CS_SP_PS_S071I with pid 847435 completed with status 1
+% Result found by G-E--_107_B00_00_F1_PI_AE_Q4_CS_SP_PS_S071I
+% Initializing proof state
+% Scanning for AC axioms
+%
+%cnf(i_0_6, plain, (c_B(esk2_0))).
+%
+%cnf(i_0_5, plain, (~c_A(esk2_0))).
+%
+%cnf(i_0_2, plain, (c_A(esk1_1(X1)))).
+%
+%cnf(i_0_3, plain, (p_r(X1,esk1_1(X1)))).
+%
+%cnf(i_0_4, plain, (X1=X3|~p_r(X3,X2)|~p_r(X1,X2))).
+%
+%cnf(i_0_1, plain, (X2=X3|~c_A(X3)|~c_A(X2)|~p_r(X1,X3)|~p_r(X1,X2))).
+% Presaturation interreduction done
+%
+%cnf(i_0_6, plain, (c_B(esk2_0))).
+%
+%cnf(i_0_5, plain, (~c_A(esk2_0))).
+%
+%cnf(i_0_2, plain, (c_A(esk1_1(X1)))).
+%
+%cnf(i_0_3, plain, (p_r(X1,esk1_1(X1)))).
+%
+%cnf(i_0_4, plain, (X1=X2|~p_r(X2,X3)|~p_r(X1,X3))).
+%
+%cnf(i_0_1, plain, (X1=X2|~c_A(X2)|~c_A(X1)|~p_r(X3,X2)|~p_r(X3,X1))).
+%
+%cnf(i_0_7, plain, (X1=X2|~p_r(X1,esk1_1(X2)))).
+%
+%cnf(i_0_8, plain, (X1=esk1_1(X2)|~c_A(X1)|~p_r(X2,X1))).
+
+% No proof found!
+% SZS status Satisfiable
+% Processed positive unit clauses:
+cnf(i_0_6, plain, (c_B(esk2_0))).
+cnf(i_0_2, plain, (c_A(esk1_1(X1)))).
+cnf(i_0_3, plain, (p_r(X1,esk1_1(X1)))).
+
+% Processed negative unit clauses:
+cnf(i_0_5, plain, (~c_A(esk2_0))).
+
+% Processed non-unit clauses:
+cnf(i_0_4, plain, (X1=X2|~p_r(X2,X3)|~p_r(X1,X3))).
+cnf(i_0_1, plain, (X1=X2|~c_A(X2)|~c_A(X1)|~p_r(X3,X2)|~p_r(X3,X1))).
+cnf(i_0_7, plain, (X1=X2|~p_r(X1,esk1_1(X2)))).
+cnf(i_0_8, plain, (X1=esk1_1(X2)|~c_A(X1)|~p_r(X2,X1))).
+
+% Unprocessed positive unit clauses:
+
+% Unprocessed negative unit clauses:
+
+% Unprocessed non-unit clauses:
+
+

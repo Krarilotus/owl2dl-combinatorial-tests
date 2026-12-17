@@ -1,0 +1,16 @@
+Batch: proved300
+Total problems: 5
+Timeout per problem: 300 s, memory cap: 1536 MB (prlimit --as=2048 MB), workers: 6
+Wall time: 57.57 s, Sum of elapsed_ms: 173143 ms (173.14 s), Max elapsed_ms: 57570 ms
+
+Counts by status_class:
+  unsatisfiable: 0
+  satisfiable:   0
+  no_decision:   5
+  disagreements: 0
+
+Counts by (fmt, status_class):
+  tff	no_decision	5
+
+Counts by (status_class, szs_status, rc):
+  no_decision	GaveUp	rc=9	5

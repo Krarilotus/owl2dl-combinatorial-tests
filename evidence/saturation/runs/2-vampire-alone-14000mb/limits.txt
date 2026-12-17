@@ -1,0 +1,1 @@
+machine_mb=48175 per_process_mb=14000 workers=1 deadline_s=3600

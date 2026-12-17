@@ -1,0 +1,239 @@
+### jfact-0/jfact-0.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/jfact-0/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-0/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/jfact-0/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-0/coverage
+
+### jfact-0/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### jfact-0/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### jfact-0/cgroup-memory-max.txt
+19327352832
+
+### jfact-0/nproc.txt
+16
+
+### jfact-0/source-sha256.txt
+c0c087a8a709d90e0031e1f68fd180448b4544771b8f7c4088faf9127a79406b  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### jfact-0/jfact-0.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 2645 tests on 404 ontologies
+/suite/manifests/gold-coverage.ofn: kept 4658 tests on 558 ontologies
+
+### jfact-0/container.txt
+2026-12-13T04:56:46Z apt-python3 exit 0
+2026-12-13T04:56:47Z sha256sum-check exit 0
+2026-12-13T04:57:06Z mvn-package exit 0
+2026-12-13T05:18:12Z arm jfact-0/counterexample exit 0 seconds 1266
+2026-12-13T05:29:03Z arm jfact-0/coverage exit 0 seconds 650
+2026-12-13T05:29:03Z DONE
+
+### jfact-0/wall-times.tsv
+jfact-0/counterexample	0	1266
+jfact-0/coverage	0	650
+
+### jfact-1/jfact-1.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/jfact-1/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-1/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/jfact-1/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-1/coverage
+
+### jfact-1/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### jfact-1/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### jfact-1/cgroup-memory-max.txt
+19327352832
+
+### jfact-1/nproc.txt
+32
+
+### jfact-1/source-sha256.txt
+0dbe05cf7193f859ce91b6f15b23dfdb930d51249c3e2568a77059eb4036f897  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### jfact-1/jfact-1.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 2715 tests on 403 ontologies
+/suite/manifests/gold-coverage.ofn: kept 4664 tests on 559 ontologies
+
+### jfact-1/container.txt
+2026-12-13T05:12:36Z apt-python3 exit 0
+2026-12-13T05:12:37Z sha256sum-check exit 0
+2026-12-13T05:12:57Z mvn-package exit 0
+2026-12-13T05:34:21Z arm jfact-1/counterexample exit 0 seconds 1284
+2026-12-13T05:46:41Z arm jfact-1/coverage exit 0 seconds 740
+2026-12-13T05:46:41Z DONE
+
+### jfact-1/wall-times.tsv
+jfact-1/counterexample	0	1284
+jfact-1/coverage	0	740
+
+### jfact-2/jfact-2.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/jfact-2/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-2/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/jfact-2/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-2/coverage
+
+### jfact-2/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### jfact-2/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### jfact-2/cgroup-memory-max.txt
+19327352832
+
+### jfact-2/nproc.txt
+16
+
+### jfact-2/source-sha256.txt
+713633a5529290315df49160663381c902ca7bec65a533f5a9d14cb450ca0e27  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### jfact-2/jfact-2.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 2824 tests on 412 ontologies
+/suite/manifests/gold-coverage.ofn: kept 4668 tests on 559 ontologies
+
+### jfact-2/container.txt
+2026-12-13T05:40:35Z apt-python3 exit 0
+2026-12-13T05:40:36Z sha256sum-check exit 0
+2026-12-13T05:40:56Z mvn-package exit 0
+2026-12-13T06:01:33Z arm jfact-2/counterexample exit 0 seconds 1237
+2026-12-13T06:13:26Z arm jfact-2/coverage exit 0 seconds 712
+2026-12-13T06:13:26Z DONE
+
+### jfact-2/wall-times.tsv
+jfact-2/counterexample	0	1237
+jfact-2/coverage	0	712
+
+### jfact-3/jfact-3.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/jfact-3/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-3/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/jfact-3/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-3/coverage
+
+### jfact-3/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### jfact-3/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### jfact-3/cgroup-memory-max.txt
+19327352832
+
+### jfact-3/nproc.txt
+32
+
+### jfact-3/source-sha256.txt
+100052780c2d6110b6e517186ac9fd52aee4ffeb5a8f16e9151aaed7e9d55476  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### jfact-3/jfact-3.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 2833 tests on 421 ontologies
+/suite/manifests/gold-coverage.ofn: kept 4659 tests on 559 ontologies
+
+### jfact-3/container.txt
+2026-12-13T05:47:08Z apt-python3 exit 0
+2026-12-13T05:47:09Z sha256sum-check exit 0
+2026-12-13T05:47:28Z mvn-package exit 0
+2026-12-13T06:08:58Z arm jfact-3/counterexample exit 0 seconds 1290
+2026-12-13T06:20:32Z arm jfact-3/coverage exit 0 seconds 694
+2026-12-13T06:20:32Z DONE
+
+### jfact-3/wall-times.tsv
+jfact-3/counterexample	0	1290
+jfact-3/coverage	0	694
+
+### jfact-4/jfact-4.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/jfact-4/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-4/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/jfact-4/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-4/coverage
+
+### jfact-4/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### jfact-4/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### jfact-4/cgroup-memory-max.txt
+19327352832
+
+### jfact-4/nproc.txt
+16
+
+### jfact-4/source-sha256.txt
+852e64171891d8a09df688f174f56fbd4647081d162e1b0ad7f32adebcb9eba8  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### jfact-4/jfact-4.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 2833 tests on 421 ontologies
+/suite/manifests/gold-coverage.ofn: kept 4659 tests on 559 ontologies
+
+### jfact-4/container.txt
+2026-12-13T06:17:14Z apt-python3 exit 0
+2026-12-13T06:17:15Z sha256sum-check exit 0
+2026-12-13T06:17:34Z mvn-package exit 0
+2026-12-13T06:38:39Z arm jfact-4/counterexample exit 0 seconds 1265
+2026-12-13T06:49:01Z arm jfact-4/coverage exit 0 seconds 621
+2026-12-13T06:49:01Z DONE
+
+### jfact-4/wall-times.tsv
+jfact-4/counterexample	0	1265
+jfact-4/coverage	0	621
+
+### jfact-5/jfact-5.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/jfact-5/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-5/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/jfact-5/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar jfact {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/jfact-5/coverage
+
+### jfact-5/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### jfact-5/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### jfact-5/cgroup-memory-max.txt
+19327352832
+
+### jfact-5/nproc.txt
+16
+
+### jfact-5/source-sha256.txt
+0f1b5223271e8acbb807fcd336dc7696b57fc43598f1a6c7e21efde1ed73c25a  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### jfact-5/jfact-5.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 2864 tests on 423 ontologies
+/suite/manifests/gold-coverage.ofn: kept 4647 tests on 557 ontologies
+
+### jfact-5/container.txt
+2026-12-13T07:21:23Z apt-python3 exit 0
+2026-12-13T07:21:24Z sha256sum-check exit 0
+2026-12-13T07:21:43Z mvn-package exit 0
+2026-12-13T07:43:14Z arm jfact-5/counterexample exit 0 seconds 1290
+2026-12-13T07:54:02Z arm jfact-5/coverage exit 0 seconds 647
+2026-12-13T07:54:02Z DONE
+
+### jfact-5/wall-times.tsv
+jfact-5/counterexample	0	1290
+jfact-5/coverage	0	647

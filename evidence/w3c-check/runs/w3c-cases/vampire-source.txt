@@ -1,0 +1,1 @@
+vampire: fetched https://github.com/vprover/vampire/releases/download/v5.1.2/vampire-Linux-X64.zip

@@ -1,0 +1,40 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for incons-1
+% SZS output start Proof for incons-1
+1. ! [X0] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) <=> (? [X1] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3, X4] : ((p_http_oiled_man_example_net_test_r(X0,X3) & $true & p_http_oiled_man_example_net_test_r(X0,X4) & $true) => (X3 = X4)))) [input ax_1 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D106/incons-1.p"]
+2. ! [X0] : (c_http_oiled_man_example_net_test_c(X0) => ~c_http_oiled_man_example_net_test_d(X0)) [input ax_2 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D106/incons-1.p"]
+3. c_http_oiled_man_example_net_test_Unsatisfiable(i_genid1306) [input ax_3 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D106/incons-1.p"]
+4. ! [X0] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) <=> (? [X1] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3, X4] : ((p_http_oiled_man_example_net_test_r(X0,X3) & p_http_oiled_man_example_net_test_r(X0,X4)) => (X3 = X4)))) [true_and_false_elimination 1]
+5. ! [X0] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) => (? [X1] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3, X4] : ((p_http_oiled_man_example_net_test_r(X0,X3) & p_http_oiled_man_example_net_test_r(X0,X4)) => (X3 = X4)))) [unused_predicate_definition_removal 4]
+6. ! [X0] : ((? [X1] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3, X4] : ((X3 = X4) | (~p_http_oiled_man_example_net_test_r(X0,X3) | ~p_http_oiled_man_example_net_test_r(X0,X4)))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [ennf_transformation 5]
+7. ! [X0] : ((? [X1] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3, X4] : ((X3 = X4) | ~p_http_oiled_man_example_net_test_r(X0,X3) | ~p_http_oiled_man_example_net_test_r(X0,X4))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [flattening 6]
+8. ! [X0] : (~c_http_oiled_man_example_net_test_d(X0) | ~c_http_oiled_man_example_net_test_c(X0)) [ennf_transformation 2]
+9. ! [X0] : (((p_http_oiled_man_example_net_test_r(X0,sK0(X0)) & c_http_oiled_man_example_net_test_c(sK0(X0))) & (p_http_oiled_man_example_net_test_r(X0,sK1(X0)) & c_http_oiled_man_example_net_test_d(sK1(X0))) & ! [X3, X4] : ((X3 = X4) | ~p_http_oiled_man_example_net_test_r(X0,X3) | ~p_http_oiled_man_example_net_test_r(X0,X4))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [skolemize 7]
+10. ~p_http_oiled_man_example_net_test_r(X0,X4) | ~p_http_oiled_man_example_net_test_r(X0,X3) | X3 = X4 | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 9]
+11. c_http_oiled_man_example_net_test_d(sK1(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 9]
+12. p_http_oiled_man_example_net_test_r(X0,sK1(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 9]
+13. c_http_oiled_man_example_net_test_c(sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 9]
+14. p_http_oiled_man_example_net_test_r(X0,sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 9]
+15. ~c_http_oiled_man_example_net_test_d(X0) | ~c_http_oiled_man_example_net_test_c(X0) [cnf_transformation 8]
+16. c_http_oiled_man_example_net_test_Unsatisfiable(i_genid1306) [cnf_transformation 3]
+17. ~c_http_oiled_man_example_net_test_c(sK1(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [resolution 11,15]
+19. ~p_http_oiled_man_example_net_test_r(X0,X1) | sK0(X0) = X1 | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [resolution 10,14]
+20. ~p_http_oiled_man_example_net_test_r(X0,X1) | sK0(X0) = X1 | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [duplicate_literal_removal 19]
+22. sK0(X0) = sK1(X0) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [resolution 20,12]
+25. ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) | sK0(X0) = sK1(X0) [duplicate_literal_removal 22]
+30. sK0(i_genid1306) = sK1(i_genid1306) [resolution 25,16]
+32. ~c_http_oiled_man_example_net_test_c(sK0(i_genid1306)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(i_genid1306) [superposition 17,30]
+35. ~c_http_oiled_man_example_net_test_Unsatisfiable(i_genid1306) [forward_subsumption_resolution 32,13]
+36. $false [forward_subsumption_resolution 35,16]
+% SZS output end Proof for incons-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 15 MB
+% Instructions burned: 38 (million)
+% ------------------------------
+% ------------------------------

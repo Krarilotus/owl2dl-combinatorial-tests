@@ -1,0 +1,120 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for neg-1
+% SZS output start Saturation.
+cnf(u46,axiom,
+    (sK0(X0) = sK1(sK0(X0)) | sK0(X0) = sK0(sK0(X0)))).
+
+cnf(u22,axiom,
+    (p_r(sK0(sK1(X0)),sK1(X0)))).
+
+cnf(u29,axiom,
+    (~p_r(X2,X1) | sK0(X1) = X2 | ~p_r(X0,X1) | sK0(X1) = X0 | X0 = X2 | ~p_r(X1,X3))).
+
+cnf(u104,axiom,
+    (~p_r(X1,X0) | sK0(X0) = X1 | sK1(X0) = X1 | sK0(X0) = X0)).
+
+cnf(u170,axiom,
+    (~p_r(X2,sK0(sK1(X0))) | sK0(sK0(sK1(X0))) = X2 | ~p_r(X1,sK0(sK1(X0))) | X1 = X2 | sK0(sK0(sK1(X0))) = X1 | sK0(sK1(X0)) = sK0(sK0(sK1(X0))))).
+
+cnf(u15,axiom,
+    (p_r(X0,X0))).
+
+cnf(u10,axiom,
+    (sK0(X1) != sK1(X1) | ~p_r(X1,X0))).
+
+cnf(u63,axiom,
+    (~p_r(sK1(X0),X2) | sK1(sK1(X0)) = X1 | sK0(sK1(X0)) = X1 | ~p_r(X1,sK1(X0)))).
+
+cnf(u121,axiom,
+    (~p_r(X2,sK1(X0)) | sK0(sK1(X0)) = X1 | ~p_r(X1,sK1(X0)) | X1 = X2 | sK0(sK1(X0)) = X2)).
+
+cnf(u34,axiom,
+    (~p_r(sK1(X0),X2) | ~p_r(X1,sK1(X0)) | sK1(X0) = X1 | sK0(sK1(X0)) = X1 | sK1(X0) = sK0(sK1(X0)))).
+
+cnf(u108,axiom,
+    (~p_r(X0,sK1(X1)) | sK1(X1) = X0 | sK0(sK1(X1)) = X0 | sK1(X1) = sK0(sK1(X1)))).
+
+cnf(u28,axiom,
+    (~p_r(X2,X1) | sK1(X1) = X2 | ~p_r(X0,X1) | sK1(X1) = X0 | X0 = X2 | ~p_r(X1,X3))).
+
+cnf(u27,axiom,
+    (~p_r(X2,X1) | X1 = X2 | ~p_r(X0,X1) | X0 = X1 | X0 = X2 | ~p_r(X1,X3))).
+
+cnf(u14,axiom,
+    (~p_r(X1,X0) | p_r(sK0(X1),X1))).
+
+cnf(u150,axiom,
+    (~p_r(X1,sK0(X0)) | sK0(X0) = X1 | sK0(sK0(X0)) = X1 | sK0(X0) = sK0(sK0(X0)))).
+
+cnf(u152,axiom,
+    (~p_r(X1,X0) | X0 = X1 | sK0(X0) = X1 | sK0(X0) = X0)).
+
+cnf(u45,axiom,
+    (sK1(X0) = sK1(sK1(X0)) | sK1(X0) = sK0(sK1(X0)))).
+
+cnf(u21,axiom,
+    (p_r(sK0(X0),X0))).
+
+cnf(u149,axiom,
+    (~p_r(X1,sK0(sK1(X0))) | sK0(sK1(X0)) = X1 | sK0(sK0(sK1(X0))) = X1 | sK0(sK1(X0)) = sK0(sK0(sK1(X0))))).
+
+cnf(u106,axiom,
+    (~p_r(X1,sK0(X0)) | sK0(sK0(X0)) = X1 | sK1(sK0(X0)) = X1 | sK0(X0) = sK0(sK0(X0)))).
+
+cnf(u33,axiom,
+    (~p_r(X1,X0) | sK0(X0) = X0 | X0 = X1 | sK0(X0) = X1 | ~p_r(X0,X2))).
+
+cnf(u44,axiom,
+    (sK1(X0) = X0 | sK0(X0) = X0)).
+
+cnf(u43,axiom,
+    (~p_r(X0,X1) | sK0(X0) = X0 | sK1(X0) = X0)).
+
+cnf(u19,axiom,
+    (p_r(sK1(X0),X0))).
+
+cnf(u30,axiom,
+    (~p_r(sK1(X1),X3) | sK0(sK1(X1)) = X2 | ~p_r(X0,sK1(X1)) | ~p_r(X2,sK1(X1)) | X0 = X2 | sK0(sK1(X1)) = X0)).
+
+cnf(u64,axiom,
+    (~p_r(X1,X0) | sK1(X0) = X1 | sK0(X0) = X1 | ~p_r(X0,X2))).
+
+cnf(u169,axiom,
+    (~p_r(X2,sK0(X0)) | sK0(sK0(X0)) = X2 | ~p_r(X1,sK0(X0)) | X1 = X2 | sK0(sK0(X0)) = X1 | sK0(X0) = sK0(sK0(X0)))).
+
+cnf(u32,axiom,
+    (~p_r(X1,X0) | sK1(X0) = X0 | X0 = X1 | sK1(X0) = X1 | ~p_r(X0,X2))).
+
+cnf(u96,axiom,
+    (~p_r(X1,sK1(X0)) | sK0(sK1(X0)) = X1 | sK1(sK1(X0)) = X1)).
+
+cnf(u47,axiom,
+    (sK0(sK1(X0)) = sK1(sK0(sK1(X0))) | sK0(sK1(X0)) = sK0(sK0(sK1(X0))))).
+
+cnf(u42,axiom,
+    (~p_r(sK1(X0),X1) | sK1(X0) = sK0(sK1(X0)) | sK1(X0) = sK1(sK1(X0)))).
+
+cnf(u18,axiom,
+    (~p_r(X6,X1) | X4 = X6 | X5 = X6 | ~p_r(X4,X1) | ~p_r(X5,X1) | X4 = X5 | ~p_r(X1,X0))).
+
+cnf(u167,axiom,
+    (~p_r(X2,X0) | sK0(X0) = X2 | ~p_r(X1,X0) | X1 = X2 | sK0(X0) = X1 | sK0(X0) = X0)).
+
+cnf(u12,axiom,
+    (~p_r(X1,X0) | p_r(sK1(X1),X1))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define c_B(X0) := $true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.005 s
+% Peak memory usage: 15 MB
+% Instructions burned: 45 (million)
+% ------------------------------
+% ------------------------------

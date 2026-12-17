@@ -1,0 +1,54 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for incons-1
+% SZS output start Proof for incons-1
+36. ! [X0 : obj] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) <=> (? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2 : obj] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3 : obj, X4 : obj] : ((p_http_oiled_man_example_net_test_r(X0,X3) & $true & p_http_oiled_man_example_net_test_r(X0,X4) & $true) => (X3 = X4)))) [input ax_1 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D646/incons-1.p"]
+37. ! [X0 : obj] : (c_http_oiled_man_example_net_test_c(X0) => c_http_oiled_man_example_net_test_d_comp(X0)) [input ax_2 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D646/incons-1.p"]
+38. ! [X0 : obj] : (c_http_oiled_man_example_net_test_d(X0) <=> ! [X1 : dat] : ~ (dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1) & $true)) [input ax_3 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D646/incons-1.p"]
+39. ! [X0 : obj] : (c_http_oiled_man_example_net_test_d_comp(X0) <=> ? [X1 : dat] : (dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1) & $true)) [input ax_4 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D646/incons-1.p"]
+40. c_http_oiled_man_example_net_test_Unsatisfiable(i_genid3460) [input ax_5 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D646/incons-1.p"]
+41. ! [X0 : obj] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) <=> (? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2 : obj] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3 : obj, X4 : obj] : ((p_http_oiled_man_example_net_test_r(X0,X3) & p_http_oiled_man_example_net_test_r(X0,X4)) => (X3 = X4)))) [true_and_false_elimination 36]
+42. ! [X0 : obj] : (c_http_oiled_man_example_net_test_d(X0) <=> ! [X1 : dat] : ~ dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1)) [true_and_false_elimination 38]
+43. ! [X0 : obj] : (c_http_oiled_man_example_net_test_d(X0) <=> ! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1)) [flattening 42]
+44. ! [X0 : obj] : (c_http_oiled_man_example_net_test_d_comp(X0) <=> ? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1)) [true_and_false_elimination 39]
+46. ! [X0 : obj] : (c_http_oiled_man_example_net_test_d_comp(X0) => ? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1)) [unused_predicate_definition_removal 44]
+47. ! [X0 : obj] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) => (? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2 : obj] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3 : obj, X4 : obj] : ((p_http_oiled_man_example_net_test_r(X0,X3) & p_http_oiled_man_example_net_test_r(X0,X4)) => (X3 = X4)))) [unused_predicate_definition_removal 41]
+48. ! [X0 : obj] : (c_http_oiled_man_example_net_test_d(X0) => ! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1)) [unused_predicate_definition_removal 43]
+52. ! [X0 : obj] : ((? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2 : obj] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3 : obj, X4 : obj] : ((X3 = X4) | (~p_http_oiled_man_example_net_test_r(X0,X3) | ~p_http_oiled_man_example_net_test_r(X0,X4)))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [ennf_transformation 47]
+53. ! [X0 : obj] : ((? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_c(X1)) & ? [X2 : obj] : (p_http_oiled_man_example_net_test_r(X0,X2) & c_http_oiled_man_example_net_test_d(X2)) & ! [X3 : obj, X4 : obj] : ((X3 = X4) | ~p_http_oiled_man_example_net_test_r(X0,X3) | ~p_http_oiled_man_example_net_test_r(X0,X4))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [flattening 52]
+54. ! [X0 : obj] : (c_http_oiled_man_example_net_test_d_comp(X0) | ~c_http_oiled_man_example_net_test_c(X0)) [ennf_transformation 37]
+55. ! [X0 : obj] : (! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1) | ~c_http_oiled_man_example_net_test_d(X0)) [ennf_transformation 48]
+56. ! [X0 : obj] : (? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1) | ~c_http_oiled_man_example_net_test_d_comp(X0)) [ennf_transformation 46]
+57. ! [X0 : obj] : (((p_http_oiled_man_example_net_test_r(X0,sK0(X0)) & c_http_oiled_man_example_net_test_c(sK0(X0))) & (p_http_oiled_man_example_net_test_r(X0,sK1(X0)) & c_http_oiled_man_example_net_test_d(sK1(X0))) & ! [X3 : obj, X4 : obj] : ((X3 = X4) | ~p_http_oiled_man_example_net_test_r(X0,X3) | ~p_http_oiled_man_example_net_test_r(X0,X4))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [skolemize 53]
+58. ! [X0 : obj] : (dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,sK2(X0)) | ~c_http_oiled_man_example_net_test_d_comp(X0)) [skolemize 56]
+98. ~p_http_oiled_man_example_net_test_r(X0,X4) | ~p_http_oiled_man_example_net_test_r(X0,X3) | X3 = X4 | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 57]
+99. c_http_oiled_man_example_net_test_d(sK1(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 57]
+100. p_http_oiled_man_example_net_test_r(X0,sK1(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 57]
+101. c_http_oiled_man_example_net_test_c(sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 57]
+102. p_http_oiled_man_example_net_test_r(X0,sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 57]
+103. ~c_http_oiled_man_example_net_test_c(X0) | c_http_oiled_man_example_net_test_d_comp(X0) [cnf_transformation 54]
+104. ~dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,X1) | ~c_http_oiled_man_example_net_test_d(X0) [cnf_transformation 55]
+105. dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent646_P_1(X0,sK2(X0)) | ~c_http_oiled_man_example_net_test_d_comp(X0) [cnf_transformation 58]
+106. c_http_oiled_man_example_net_test_Unsatisfiable(i_genid3460) [cnf_transformation 40]
+122. c_http_oiled_man_example_net_test_d_comp(sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [resolution 101,103]
+123. ~c_http_oiled_man_example_net_test_d(X0) | ~c_http_oiled_man_example_net_test_d_comp(X0) [resolution 105,104]
+125. ~p_http_oiled_man_example_net_test_r(X0,X1) | sK0(X0) = X1 | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [resolution 98,102]
+126. ~p_http_oiled_man_example_net_test_r(X0,X1) | sK0(X0) = X1 | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [duplicate_literal_removal 125]
+128. ~c_http_oiled_man_example_net_test_d_comp(sK1(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [resolution 123,99]
+129. sK0(X0) = sK1(X0) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [resolution 126,100]
+132. ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) | sK0(X0) = sK1(X0) [duplicate_literal_removal 129]
+137. sK0(i_genid3460) = sK1(i_genid3460) [resolution 132,106]
+138. ~c_http_oiled_man_example_net_test_d_comp(sK0(i_genid3460)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(i_genid3460) [superposition 128,137]
+142. ~c_http_oiled_man_example_net_test_Unsatisfiable(i_genid3460) [forward_subsumption_resolution 138,122]
+143. $false [forward_subsumption_resolution 142,106]
+% SZS output end Proof for incons-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.005 s
+% Peak memory usage: 16 MB
+% Instructions burned: 41 (million)
+% ------------------------------
+% ------------------------------

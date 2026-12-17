@@ -1,0 +1,79 @@
+### openllet-0/openllet-0.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/openllet-0/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar openllet {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/openllet-0/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/openllet-0/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar openllet {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/openllet-0/coverage
+
+### openllet-0/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### openllet-0/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### openllet-0/cgroup-memory-max.txt
+19327352832
+
+### openllet-0/nproc.txt
+32
+
+### openllet-0/source-sha256.txt
+07c769a8d780f1f5cfeb8166fdcdab97abbfa1cbe4bad5dd672c2eb7323cfe56  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### openllet-0/openllet-0.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 8287 tests on 1232 ontologies
+/suite/manifests/gold-coverage.ofn: kept 13981 tests on 1676 ontologies
+
+### openllet-0/container.txt
+2026-12-13T06:21:32Z apt-python3 exit 0
+2026-12-13T06:21:33Z sha256sum-check exit 0
+2026-12-13T06:21:53Z mvn-package exit 0
+2026-12-13T06:42:16Z arm openllet-0/counterexample exit 0 seconds 1222
+2026-12-13T07:14:10Z arm openllet-0/coverage exit 0 seconds 1914
+2026-12-13T07:14:10Z DONE
+
+### openllet-0/wall-times.tsv
+openllet-0/counterexample	0	1222
+openllet-0/coverage	0	1914
+
+### openllet-1/openllet-1.cmd.txt
+python3 src/runsuite/run_suite.py --manifest /work/openllet-1/gold-counterexample.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar openllet {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/openllet-1/counterexample
+python3 src/runsuite/run_suite.py --manifest /work/openllet-1/gold-coverage.ofn --cmd "sh /kit/check.sh /work/runner/target/dl-runner.jar openllet {premise} {conclusion}" --timeout 20 --mem-mb 0 --jobs 8 --out /out/openllet-1/coverage
+
+### openllet-1/java.txt
+openjdk version "21.0.7" 2025-04-15 LTS
+OpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)
+
+### openllet-1/image.txt
+docker.io/library/maven:3.9.9-eclipse-temurin-21
+maven@sha256:3a4ab3276a087bf276f79cae96b1af04f53731bec53fb2e651aca79e4b10211e
+
+### openllet-1/cgroup-memory-max.txt
+19327352832
+
+### openllet-1/nproc.txt
+32
+
+### openllet-1/source-sha256.txt
+ad5bfd159ca8ff0a50eb8129f5660cdf75f4ee3930c81b910ee0b9ed5604b1d4  /work/runner/target/dl-runner.jar
+c19af05c55fc7fe5e594943a051f118107c703312c9c951d43dd892ed696b531  /suite/src/runsuite/run_suite.py
+e8b124707d8d53d9ef55cd22781dabfb9c85b462cb492e015d359f1fdb2eb765  /kit/check.sh
+
+### openllet-1/openllet-1.subset.txt
+/suite/manifests/gold-counterexample.ofn: kept 8427 tests on 1252 ontologies
+/suite/manifests/gold-coverage.ofn: kept 13974 tests on 1675 ontologies
+
+### openllet-1/container.txt
+2026-12-13T07:14:47Z apt-python3 exit 0
+2026-12-13T07:14:48Z sha256sum-check exit 0
+2026-12-13T07:15:07Z mvn-package exit 0
+2026-12-13T07:35:45Z arm openllet-1/counterexample exit 0 seconds 1237
+2026-12-13T08:07:30Z arm openllet-1/coverage exit 0 seconds 1904
+2026-12-13T08:07:30Z DONE
+
+### openllet-1/wall-times.tsv
+openllet-1/counterexample	0	1237
+openllet-1/coverage	0	1904

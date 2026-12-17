@@ -1,0 +1,64 @@
+=== NO_DECISION: cov-c1024-consistent (evidence/coverage/c1024/consistent.p, fmt=tff, szs=GaveUp, rc=9, ms=57570) ===
+% Preprocessing class: FSLSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting C07_19_nc_SOS_SAT001_MinMin_p005000_rr with 300s (1) cores
+% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 3519991 completed with status 2
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c2854-B_sub_A (evidence/coverage/c2854/B_sub_A.p, fmt=tff, szs=GaveUp, rc=9, ms=28827) ===
+% Preprocessing class: FSLSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting C07_19_nc_SOS_SAT001_MinMin_p005000_rr with 300s (1) cores
+% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 3519990 completed with status 2
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c2854-Top_sub_A (evidence/coverage/c2854/Top_sub_A.p, fmt=tff, szs=GaveUp, rc=9, ms=29166) ===
+% Preprocessing class: FSLSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting C07_19_nc_SOS_SAT001_MinMin_p005000_rr with 300s (1) cores
+% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 3519992 completed with status 2
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c2854-a_in_A (evidence/coverage/c2854/a_in_A.p, fmt=tff, szs=GaveUp, rc=9, ms=28393) ===
+% Preprocessing class: FSLSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting C07_19_nc_SOS_SAT001_MinMin_p005000_rr with 300s (1) cores
+% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 3519993 completed with status 2
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+
+
+=== NO_DECISION: cov-c2854-b_in_A (evidence/coverage/c2854/b_in_A.p, fmt=tff, szs=GaveUp, rc=9, ms=29187) ===
+% Preprocessing class: FSLSSMSMSSSNFFN.
+% Scheduled 1 strats onto 1 cores with 300 seconds (300 total)
+% Starting C07_19_nc_SOS_SAT001_MinMin_p005000_rr with 300s (1) cores
+% C07_19_nc_SOS_SAT001_MinMin_p005000_rr with pid 3519994 completed with status 2
+% Schedule exhausted
+% SZS status GaveUp
+
+--- STDERR ---
+eprover: Warning: Had to reduce limit RLIMIT_AS
+eprover: Out of Memory
+

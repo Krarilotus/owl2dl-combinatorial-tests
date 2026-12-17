@@ -1,0 +1,413 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for cons-1
+% SZS output start Saturation.
+tcf(u280,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(sK0(i_genid3118)))).
+
+tcf(u285,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(i_genid3118))).
+
+tcf(u290,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(i_genid3118))).
+
+tcf(u295,axiom,
+    (c_http_oiled_man_example_net_test_p5_comp(i_genid3118))).
+
+tcf(u300,axiom,
+    (c_http_oiled_man_example_net_test_p4_comp(i_genid3118))).
+
+tcf(u305,axiom,
+    (c_http_oiled_man_example_net_test_p3_comp(i_genid3118))).
+
+tcf(u310,axiom,
+    (c_http_oiled_man_example_net_test_p2_comp(i_genid3118))).
+
+tcf(u315,axiom,
+    (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(i_genid3118))).
+
+tcf(u320,axiom,
+    (p_http_oiled_man_example_net_test_r(sK0(i_genid3118),i_genid3118))).
+
+tcf(u325,axiom,
+    (c_http_oiled_man_example_net_test_p1(i_genid3118))).
+
+tcf(u181,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_6(X0,X1) | c_http_oiled_man_example_net_test_p3(X0))).
+
+tcf(u209,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p5_comp(X0) | ~c_http_oiled_man_example_net_test_p4_comp(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(X0))).
+
+tcf(u191,axiom,
+    ![X0 : obj,X2 : obj,X3 : obj] : (~p_http_oiled_man_example_net_test_r(X0,X3) | ~p_http_oiled_man_example_net_test_r(X0,X2) | X2 = X3 | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u219,axiom,
+    (dt_integer(d_neg_2))).
+
+tcf(u148,axiom,
+    (dt_string(d_str_3))).
+
+tcf(u205,axiom,
+    ![X0 : obj,X2 : obj] : (~p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_2(X0,X2) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(X0))).
+
+tcf(u171,axiom,
+    (d_oth_1 != d_oth_3)).
+
+tcf(u215,axiom,
+    (dt_integer(d_pos_3))).
+
+tcf(u189,axiom,
+    ![X0 : obj] : (p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_4(X0,sK5(X0)) | ~c_http_oiled_man_example_net_test_p5_comp(X0))).
+
+tcf(u217,axiom,
+    (dt_integer(lit_int_0))).
+
+tcf(u138,axiom,
+    (dt_int_le0(lit_int_0))).
+
+tcf(u227,axiom,
+    (~dt_integer(d_str_3))).
+
+tcf(u156,axiom,
+    (lit_int_0 != d_neg_2)).
+
+tcf(u245,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p3_comp(X0) | c_http_oiled_man_example_net_test_p5_comp(X0))).
+
+tcf(u166,axiom,
+    (d_pos_3 != d_pos_4)).
+
+tcf(u194,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(X0) | c_http_oiled_man_example_net_test_p5_comp(X0))).
+
+tcf(u168,axiom,
+    (d_str_1 != d_str_3)).
+
+tcf(u212,axiom,
+    (c_http_oiled_man_example_net_test_Satisfiable(i_genid3118))).
+
+tcf(u178,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p2(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(X0))).
+
+tcf(u235,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p2(X0) | c_http_oiled_man_example_net_test_p2_comp(X0))).
+
+tcf(u192,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p1(sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u253,axiom,
+    ![X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u174,axiom,
+    ![X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(sK0(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u202,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(X0) | c_http_oiled_man_example_net_test_p4_comp(X0))).
+
+tcf(u135,axiom,
+    ![X0 : dat] : (~dt_int_le0(X0) | dt_integer(X0))).
+
+tcf(u176,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p1(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(X0))).
+
+tcf(u220,axiom,
+    (dt_integer(d_neg_3))).
+
+tcf(u137,axiom,
+    ![X0 : dat] : (~dt_string(X0) | ~dt_integer(X0))).
+
+tcf(u186,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p4(X0) | c_http_oiled_man_example_net_test_p5_comp(X0))).
+
+tcf(u230,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p3_comp(sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u147,axiom,
+    (dt_string(d_str_2))).
+
+tcf(u232,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p5_comp(sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u165,axiom,
+    (d_pos_2 != d_pos_4)).
+
+tcf(u193,axiom,
+    ![X0 : obj] : (p_http_oiled_man_example_net_test_r(X0,sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u175,axiom,
+    ![X0 : obj] : (p_http_oiled_man_example_net_test_invR(X0,sK0(X0)) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u203,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(X0) | c_http_oiled_man_example_net_test_p3_comp(X0))).
+
+tcf(u177,axiom,
+    ![X0 : obj,X1 : dat] : (~dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_5(X0,X1) | c_http_oiled_man_example_net_test_p2(X0))).
+
+tcf(u263,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_r(sK0(X0),X1) | ~c_http_oiled_man_example_net_test_Satisfiable(X0) | X0 = X1)).
+
+tcf(u238,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p3(X0) | c_http_oiled_man_example_net_test_p3_comp(X0))).
+
+tcf(u155,axiom,
+    (lit_int_0 != d_neg_1)).
+
+tcf(u199,axiom,
+    ![X0 : obj] : (dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_1(X0,sK7(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(X0))).
+
+tcf(u240,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p4(X0) | c_http_oiled_man_example_net_test_p4_comp(X0))).
+
+tcf(u173,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_invR(X0,X1) | p_http_oiled_man_example_net_test_r(X1,X0))).
+
+tcf(u201,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(X0) | c_http_oiled_man_example_net_test_p5_comp(X0))).
+
+tcf(u258,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_oiled_man_example_net_test_r(X0,X1) | sK6(X0) = X1 | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u183,axiom,
+    ![X0 : obj,X2 : obj] : (~p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_6(X0,X2) | ~c_http_oiled_man_example_net_test_p3_comp(X0))).
+
+tcf(u211,axiom,
+    ![X0 : obj] : (dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_3(X0,sK9(X0)) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(X0))).
+
+tcf(u140,axiom,
+    (dt_int_le0(d_neg_2))).
+
+tcf(u185,axiom,
+    ![X0 : obj] : (dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_7(X0,sK3(X0)) | c_http_oiled_man_example_net_test_p4(X0))).
+
+tcf(u229,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p2_comp(sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u150,axiom,
+    (~dt_integer(d_oth_1))).
+
+tcf(u239,axiom,
+    ![X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(X0) | c_http_oiled_man_example_net_test_p3_comp(X0))).
+
+tcf(u152,axiom,
+    (~dt_integer(d_oth_2))).
+
+tcf(u196,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(X0) | c_http_oiled_man_example_net_test_p3_comp(X0))).
+
+tcf(u241,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p4_comp(X0) | c_http_oiled_man_example_net_test_p5_comp(X0))).
+
+tcf(u162,axiom,
+    (lit_int_1 != d_pos_3)).
+
+tcf(u180,axiom,
+    ![X0 : obj] : (dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_5(X0,sK1(X0)) | c_http_oiled_man_example_net_test_p2_comp(X0))).
+
+tcf(u158,axiom,
+    (d_neg_1 != d_neg_2)).
+
+tcf(u160,axiom,
+    (d_neg_2 != d_neg_3)).
+
+tcf(u204,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p5_comp(X0) | ~c_http_oiled_man_example_net_test_p3_comp(X0) | ~c_http_oiled_man_example_net_test_p4_comp(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(X0))).
+
+tcf(u170,axiom,
+    (d_oth_1 != d_oth_2)).
+
+tcf(u214,axiom,
+    (dt_integer(d_pos_2))).
+
+tcf(u188,axiom,
+    ![X0 : obj,X1 : dat] : (~dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_7(X0,X1) | c_http_oiled_man_example_net_test_p4_comp(X0))).
+
+tcf(u216,axiom,
+    (dt_integer(d_pos_4))).
+
+tcf(u149,axiom,
+    (~dt_string(d_oth_1))).
+
+tcf(u226,axiom,
+    (~dt_integer(d_str_2))).
+
+tcf(u159,axiom,
+    (d_neg_1 != d_neg_3)).
+
+tcf(u244,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p3_comp(X0) | c_http_oiled_man_example_net_test_p4_comp(X0))).
+
+tcf(u161,axiom,
+    (lit_int_1 != d_pos_2)).
+
+tcf(u222,axiom,
+    (~dt_int_le0(d_pos_2))).
+
+tcf(u139,axiom,
+    (dt_int_le0(d_neg_1))).
+
+tcf(u224,axiom,
+    (~dt_int_le0(d_pos_4))).
+
+tcf(u157,axiom,
+    (lit_int_0 != d_neg_3)).
+
+tcf(u167,axiom,
+    (d_str_1 != d_str_2)).
+
+tcf(u195,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(X0) | c_http_oiled_man_example_net_test_p4_comp(X0))).
+
+tcf(u169,axiom,
+    (d_str_2 != d_str_3)).
+
+tcf(u213,axiom,
+    (dt_integer(lit_int_1))).
+
+tcf(u134,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | dt_integer(X0))).
+
+tcf(u179,axiom,
+    ![X0 : obj,X2 : dat] : (~dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_5(X0,X2) | ~c_http_oiled_man_example_net_test_p2_comp(X0))).
+
+tcf(u223,axiom,
+    (~dt_int_le0(d_pos_3))).
+
+tcf(u136,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | ~dt_int_le0(X0))).
+
+tcf(u225,axiom,
+    (~dt_integer(d_str_1))).
+
+tcf(u146,axiom,
+    (dt_string(d_str_1))).
+
+tcf(u164,axiom,
+    (d_pos_2 != d_pos_3)).
+
+tcf(u267,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_Satisfiable(X0) | sK6(sK0(X0)) = X0)).
+
+tcf(u268,axiom,
+    (i_genid3118 = sK6(sK0(i_genid3118)))).
+
+tcf(u221,axiom,
+    (~dt_int_le0(lit_int_1))).
+
+tcf(u142,axiom,
+    (dt_int_ge1(lit_int_1))).
+
+tcf(u187,axiom,
+    ![X0 : obj] : (dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_7(X0,sK4(X0)) | ~c_http_oiled_man_example_net_test_p4_comp(X0))).
+
+tcf(u231,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p4_comp(sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u144,axiom,
+    (dt_int_ge1(d_pos_3))).
+
+tcf(u233,axiom,
+    ![X0 : obj] : (p_http_oiled_man_example_net_test_r(sK0(X0),X0) | ~c_http_oiled_man_example_net_test_Satisfiable(X0))).
+
+tcf(u154,axiom,
+    (~dt_integer(d_oth_3))).
+
+tcf(u198,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p5_comp(X0) | ~c_http_oiled_man_example_net_test_p2_comp(X0) | ~c_http_oiled_man_example_net_test_p3_comp(X0) | ~c_http_oiled_man_example_net_test_p4_comp(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(X0))).
+
+tcf(u172,axiom,
+    (d_oth_2 != d_oth_3)).
+
+tcf(u200,axiom,
+    ![X0 : obj,X1 : dat] : (~dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_1(X0,X1) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(X0))).
+
+tcf(u182,axiom,
+    ![X0 : obj] : (~c_http_oiled_man_example_net_test_p3(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(X0))).
+
+tcf(u210,axiom,
+    ![X0 : obj,X2 : dat] : (~dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_3(X0,X2) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(X0))).
+
+tcf(u143,axiom,
+    (dt_int_ge1(d_pos_2))).
+
+tcf(u184,axiom,
+    ![X0 : obj] : (p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_6(X0,sK2(X0)) | c_http_oiled_man_example_net_test_p3_comp(X0))).
+
+tcf(u228,axiom,
+    ![X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u145,axiom,
+    (dt_int_ge1(d_pos_4))).
+
+tcf(u349,axiom,
+    ![X0 : obj] : (~p_http_oiled_man_example_net_test_r(sK0(i_genid3118),X0) | i_genid3118 = X0)).
+
+tcf(u206,axiom,
+    ![X0 : obj] : (p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_2(X0,sK8(X0)) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(X0))).
+
+tcf(u251,axiom,
+    ![X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(sK6(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0))).
+
+tcf(u208,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(X0) | c_http_oiled_man_example_net_test_p4_comp(X0))).
+
+tcf(u141,axiom,
+    (dt_int_le0(d_neg_3))).
+
+tcf(u190,axiom,
+    ![X0 : obj,X1 : obj] : (~p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_4(X0,X1) | c_http_oiled_man_example_net_test_p5_comp(X0))).
+
+tcf(u218,axiom,
+    (dt_integer(d_neg_1))).
+
+tcf(u151,axiom,
+    (~dt_string(d_oth_2))).
+
+tcf(u236,axiom,
+    ![X0 : obj] : (c_http_oiled_man_example_net_test_p2_comp(X0) | c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2(X0))).
+
+tcf(u153,axiom,
+    (~dt_string(d_oth_3))).
+
+tcf(u197,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1(X0) | c_http_oiled_man_example_net_test_p2_comp(X0))).
+
+tcf(u163,axiom,
+    (lit_int_1 != d_pos_4)).
+
+tcf(u207,axiom,
+    ![X0 : obj] : (~c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3(X0) | c_http_oiled_man_example_net_test_p5_comp(X0))).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all groundings,
+    whenever ? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_oiled_man_example_net_test_p1(X1)) & ! [X2 : obj, X3 : obj] : ((p_http_oiled_man_example_net_test_r(X0,X2) & p_http_oiled_man_example_net_test_r(X0,X3)) => (X2 = X3)) is true, set c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X0) to true
+for all groundings,
+    whenever p_http_oiled_man_example_net_test_r(X1,X0) is true, set p_http_oiled_man_example_net_test_invR(X0,X1) to true
+for all groundings,
+    whenever ? [X1 : obj] : (p_http_oiled_man_example_net_test_invR(X0,X1) & c_http_www_w3_org_2002_03owlt_description_logic_consistent606_A_14(X1)) is true, set c_http_oiled_man_example_net_test_Satisfiable(X0) to true
+for all groundings,
+    whenever ? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_5(X0,X1) is false, set ~c_http_oiled_man_example_net_test_p2(X0) to true
+for all groundings,
+    whenever ? [X1 : obj] : p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_6(X0,X1) is false, set ~c_http_oiled_man_example_net_test_p3(X0) to true
+for all groundings,
+    whenever ! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_7(X0,X1) is false, set ~c_http_oiled_man_example_net_test_p4(X0) to true
+for all inputs,
+    define c_http_oiled_man_example_net_test_p5(X0) := ! [X1 : obj] : ~p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_4(X0,X1)
+for all inputs,
+    define c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_1_comp(X0) := ! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_1(X0,X1)
+for all inputs,
+    define c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_2_comp(X0) := ? [X1 : obj] : p_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_2(X0,X1)
+for all inputs,
+    define c_http_www_w3_org_2002_03owlt_description_logic_consistent606_C_3_comp(X0) := ? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_consistent606_P_3(X0,X1)
+for all groundings,
+    whenever dt_int_le0(X0) | dt_int_ge1(X0) is false, set ~dt_integer(X0) to true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.005 s
+% Peak memory usage: 16 MB
+% Instructions burned: 46 (million)
+% ------------------------------
+% ------------------------------

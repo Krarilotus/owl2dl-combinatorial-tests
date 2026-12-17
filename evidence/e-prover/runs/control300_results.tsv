@@ -1,0 +1,7 @@
+test_id	tier	ontologyId	question	test_type	evidenceStatus	p_relpath	fmt	status_class	szs_status	reason	rc	elapsed_ms	detail
+ce-w1151-a_in_B	counterexample	w1151	a_in_B	NegativeEntailmentTest	model-found	evidence/counterexample/w1151/a_in_B.p	fof	no_decision	GaveUp	GaveUp	9	200866	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c0159-consistent	coverage	c0159	consistent	ConsistencyTest	model-found	evidence/coverage/c0159/consistent.p	tff	no_decision	GaveUp	GaveUp	9	262975	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c0606-B_sub_A	coverage	c0606	B_sub_A	NegativeEntailmentTest	model-found	evidence/coverage/c0606/B_sub_A.p	tff	no_decision	GaveUp	GaveUp	9	61874	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c0665-consistent	coverage	c0665	consistent	ConsistencyTest	model-found	evidence/coverage/c0665/consistent.p	tff	no_decision	GaveUp	GaveUp	9	292528	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c1144-a_in_A	coverage	c1144	a_in_A	NegativeEntailmentTest	model-found	evidence/coverage/c1144/a_in_A.p	tff	no_decision	GaveUp	GaveUp	9	97613	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c1552-b_in_A	coverage	c1552	b_in_A	NegativeEntailmentTest	model-found	evidence/coverage/c1552/b_in_A.p	tff	no_decision	GaveUp	GaveUp	9	300165	eprover: Warning: Had to reduce limit RLIMIT_AS

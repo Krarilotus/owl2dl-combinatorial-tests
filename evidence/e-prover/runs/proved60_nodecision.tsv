@@ -1,0 +1,6 @@
+test_id	tier	ontologyId	question	test_type	evidenceStatus	p_relpath	fmt	status_class	szs_status	reason	rc	elapsed_ms	detail
+cov-c1024-consistent	coverage	c1024	consistent	InconsistencyTest	proved	evidence/coverage/c1024/consistent.p	tff	no_decision	GaveUp	GaveUp	9	57697	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c2854-B_sub_A	coverage	c2854	B_sub_A	PositiveEntailmentTest	proved	evidence/coverage/c2854/B_sub_A.p	tff	no_decision	GaveUp	GaveUp	9	29212	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c2854-Top_sub_A	coverage	c2854	Top_sub_A	PositiveEntailmentTest	proved	evidence/coverage/c2854/Top_sub_A.p	tff	no_decision	GaveUp	GaveUp	9	29514	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c2854-a_in_A	coverage	c2854	a_in_A	PositiveEntailmentTest	proved	evidence/coverage/c2854/a_in_A.p	tff	no_decision	GaveUp	GaveUp	9	29205	eprover: Warning: Had to reduce limit RLIMIT_AS
+cov-c2854-b_in_A	coverage	c2854	b_in_A	PositiveEntailmentTest	proved	evidence/coverage/c2854/b_in_A.p	tff	no_decision	GaveUp	GaveUp	9	28827	eprover: Warning: Had to reduce limit RLIMIT_AS

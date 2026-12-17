@@ -1,0 +1,77 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Detected minimum model sizes of [1]
+% Detected maximum model sizes of [20]
+% TRYING [1]
+% TRYING [2]
+% Finite Model Found!
+% SZS status Satisfiable for cons-1
+% SZS output start FiniteModel for cons-1
+tff('declare_$i1',type,'fmb_$i_1':$i).
+tff('declare_$i2',type,'fmb_$i_2':$i).
+tff('finite_domain_$i',axiom,
+      ! [X:$i] : (
+         X = 'fmb_$i_1' | X = 'fmb_$i_2'
+      ) ).
+
+tff('distinct_domain_$i',axiom,
+         'fmb_$i_1' != 'fmb_$i_2'
+).
+
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_F,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_F:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_F_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_F = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_T,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_T:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_T_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_T = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus1,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus1:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus1_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus1 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus1,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus1:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus1_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus1 = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus2,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus2:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus2_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus2 = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus2,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus2:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus2_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus2 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus3,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus3:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus3_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus3 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus3,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus3:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus3_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus3 = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus4,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus4:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus4_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus4 = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus4,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus4:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus4_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus4 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus5,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus5:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus5_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus5 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus5,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus5:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus5_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus5 = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus6,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus6:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus6_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus6 = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus6,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus6:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus6_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus6 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus7,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus7:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus7_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus7 = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus7,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus7:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus7_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus7 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus8,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus8:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus8_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus8 = 'fmb_$i_1').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus8,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus8:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus8_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus8 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus9,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus9:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus9_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_minus9 = 'fmb_$i_2').
+tff(declare_i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus9,type,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus9:$i).
+tff(i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus9_definition,axiom,i_http_www_w3_org_2002_03owlt_description_logic_consistent501_plus9 = 'fmb_$i_1').
+tff(declare_c_http_www_w3_org_2002_03owlt_description_logic_consistent501_TorF,type,c_http_www_w3_org_2002_03owlt_description_logic_consistent501_TorF: ($i) > $o).
+tff(predicate_c_http_www_w3_org_2002_03owlt_description_logic_consistent501_TorF,axiom,
+           c_http_www_w3_org_2002_03owlt_description_logic_consistent501_TorF('fmb_$i_1')
+         & c_http_www_w3_org_2002_03owlt_description_logic_consistent501_TorF('fmb_$i_2')
+
+).
+
+% SZS output end FiniteModel for cons-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.002 s
+% Peak memory usage: 16 MB
+% Instructions burned: 17 (million)
+% ------------------------------
+% ------------------------------

@@ -1,0 +1,7 @@
+# NRESE at commit 1f323e0e3ee6e61e464da6d53ce45fe162de5526 (tag v1.5.0), toolchain from its rust-toolchain.toml:
+cargo build --release --locked -p nrese-dl --example scope_check
+target/release/examples/scope_check --scope 4,4,4 --from 0 --to 920000 --out ours-v150-a.tsv
+target/release/examples/scope_check --scope 4,4,4 --from 920000 --to 1840000 --out ours-v150-b.tsv
+target/release/examples/scope_check --scope 4,4,4 --from 1840000 --out ours-v150-c.tsv
+sha256sum ours-v150-*.tsv > ours-v150.sha256
+# answers.tsv.gz = ours-v150-a.tsv, -b.tsv and -c.tsv joined in this order, gzip-compressed

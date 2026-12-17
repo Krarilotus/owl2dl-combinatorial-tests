@@ -44,8 +44,8 @@ import org.semanticweb.owlapi.reasoner.SimpleConfiguration;
  * inconsistent ontology, else {@code c} and ten bits ({@code 0}, {@code 1}) for, in order: A
  * satisfiable, B satisfiable, A ⊑ B, B ⊑ A, ⊤ ⊑ A, ⊤ ⊑ B, a : A, a : B, b : A, b : B (the
  * order of {@code smallscope::scope::QUESTIONS}); or {@code t} (timeout), {@code u}
- * (unsupported), {@code p} (parse error), {@code e} (error), each with what happened after a
- * space. After a timeout the JVM exits with status 3, since the reasoner may still be running;
+ * (unsupported: the reasoner or the OWL API threw its own exception saying so), {@code p} (parse
+ * error), {@code e} (any other exception), each with what happened after a space. After a timeout the JVM exits with status 3, since the reasoner may still be running;
  * the driver starts a fresh one. With {@code -Dsmallscope.twice=true} each reasoner answers the ten
  * questions a second time and a different second code is appended ({@code CODE then CODE}): a
  * reasoner whose answer depends on what it was asked before (the written verdicts).
@@ -153,13 +153,24 @@ public final class Scope {
         if (what.length() > 200) {
             what = what.substring(0, 200);
         }
-        if (name.contains("Unsupported") || String.valueOf(e.getMessage()).toLowerCase().contains("unsupported")) {
+        // v1.1.0: only the reasoner's or the OWL API's own exception type counts as "unsupported"
+        // (such as the OWL API's UnsupportedEntailmentTypeException). v1.0.0 also counted the JDK's
+        // generic java.lang.UnsupportedOperationException and any message containing "unsupported",
+        // which any code can throw or print; those are now errors.
+        if (isUnsupported(e)) {
             return "u " + what;
         }
         if (name.contains("OWLOntologyCreation") || name.contains("Parser")) {
             return "p " + what;
         }
         return "e " + what;
+    }
+
+    /** True when the exception's own type says the input is unsupported, and the type is not the JDK's. */
+    public static boolean isUnsupported(Throwable e) {
+        String name = e.getClass().getName();
+        String simple = e.getClass().getSimpleName();
+        return !name.startsWith("java.") && (simple.contains("Unsupported") || simple.contains("AxiomNotInProfile"));
     }
 
     private static OWLReasonerFactory factory(String name) {

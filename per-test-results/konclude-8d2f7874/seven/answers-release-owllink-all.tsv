@@ -1,0 +1,277 @@
+ontology	route	question	owllink_answer	expected	compare
+ce-w0421	OWLlink -w 1 a1	all	no response file		no answer
+ce-w0421	OWLlink -w 1 a2	all	no response file		no answer
+ce-w0421	OWLlink -w 1 a3	all	no response file		no answer
+ce-w0421	OWLlink default	all	no response file		no answer
+ce-w0480	OWLlink -w 1 a1	consistent	consistent	consistent	same
+ce-w0480	OWLlink -w 1 a1	A_sat	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a1	A_sub_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a1	B_sat	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a1	B_sub_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a1	Top_sub_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a1	Top_sub_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a1	a_in_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a1	a_in_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a1	b_in_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a1	b_in_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a2	consistent	consistent	consistent	same
+ce-w0480	OWLlink -w 1 a2	A_sat	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a2	A_sub_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a2	B_sat	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a2	B_sub_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a2	Top_sub_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a2	Top_sub_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a2	a_in_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a2	a_in_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a2	b_in_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a2	b_in_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a3	consistent	consistent	consistent	same
+ce-w0480	OWLlink -w 1 a3	A_sat	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a3	A_sub_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a3	B_sat	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a3	B_sub_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a3	Top_sub_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a3	Top_sub_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a3	a_in_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a3	a_in_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink -w 1 a3	b_in_A	entailed	entailed	same
+ce-w0480	OWLlink -w 1 a3	b_in_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink default	consistent	consistent	consistent	same
+ce-w0480	OWLlink default	A_sat	not_entailed	not_entailed	same
+ce-w0480	OWLlink default	A_sub_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink default	B_sat	not_entailed	not_entailed	same
+ce-w0480	OWLlink default	B_sub_A	entailed	entailed	same
+ce-w0480	OWLlink default	Top_sub_A	entailed	entailed	same
+ce-w0480	OWLlink default	Top_sub_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink default	a_in_A	entailed	entailed	same
+ce-w0480	OWLlink default	a_in_B	not_entailed	not_entailed	same
+ce-w0480	OWLlink default	b_in_A	entailed	entailed	same
+ce-w0480	OWLlink default	b_in_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a1	consistent	consistent	consistent	same
+ce-w0481	OWLlink -w 1 a1	A_sat	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a1	A_sub_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a1	B_sat	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a1	B_sub_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a1	Top_sub_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a1	Top_sub_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a1	a_in_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a1	a_in_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a1	b_in_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a1	b_in_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a2	consistent	consistent	consistent	same
+ce-w0481	OWLlink -w 1 a2	A_sat	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a2	A_sub_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a2	B_sat	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a2	B_sub_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a2	Top_sub_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a2	Top_sub_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a2	a_in_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a2	a_in_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a2	b_in_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a2	b_in_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a3	consistent	consistent	consistent	same
+ce-w0481	OWLlink -w 1 a3	A_sat	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a3	A_sub_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a3	B_sat	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a3	B_sub_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a3	Top_sub_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a3	Top_sub_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a3	a_in_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a3	a_in_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink -w 1 a3	b_in_A	entailed	entailed	same
+ce-w0481	OWLlink -w 1 a3	b_in_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink default	consistent	consistent	consistent	same
+ce-w0481	OWLlink default	A_sat	not_entailed	not_entailed	same
+ce-w0481	OWLlink default	A_sub_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink default	B_sat	not_entailed	not_entailed	same
+ce-w0481	OWLlink default	B_sub_A	entailed	entailed	same
+ce-w0481	OWLlink default	Top_sub_A	entailed	entailed	same
+ce-w0481	OWLlink default	Top_sub_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink default	a_in_A	entailed	entailed	same
+ce-w0481	OWLlink default	a_in_B	not_entailed	not_entailed	same
+ce-w0481	OWLlink default	b_in_A	entailed	entailed	same
+ce-w0481	OWLlink default	b_in_B	not_entailed	not_entailed	same
+ce-w1175	OWLlink -w 1 a1	all	no response file		no answer
+ce-w1175	OWLlink -w 1 a2	all	no response file		no answer
+ce-w1175	OWLlink -w 1 a3	all	no response file		no answer
+ce-w1175	OWLlink default	all	no response file		no answer
+ce-w1237	OWLlink -w 1 a1	consistent	consistent	consistent	same
+ce-w1237	OWLlink -w 1 a1	A_sat	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a1	A_sub_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a1	B_sat	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a1	B_sub_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a1	Top_sub_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a1	Top_sub_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a1	a_in_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a1	a_in_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a1	b_in_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a1	b_in_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a2	consistent	consistent	consistent	same
+ce-w1237	OWLlink -w 1 a2	A_sat	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a2	A_sub_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a2	B_sat	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a2	B_sub_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a2	Top_sub_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a2	Top_sub_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a2	a_in_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a2	a_in_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a2	b_in_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a2	b_in_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a3	consistent	consistent	consistent	same
+ce-w1237	OWLlink -w 1 a3	A_sat	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a3	A_sub_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a3	B_sat	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a3	B_sub_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a3	Top_sub_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a3	Top_sub_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a3	a_in_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a3	a_in_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink -w 1 a3	b_in_A	entailed	entailed	same
+ce-w1237	OWLlink -w 1 a3	b_in_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink default	consistent	consistent	consistent	same
+ce-w1237	OWLlink default	A_sat	not_entailed	not_entailed	same
+ce-w1237	OWLlink default	A_sub_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink default	B_sat	not_entailed	not_entailed	same
+ce-w1237	OWLlink default	B_sub_A	entailed	entailed	same
+ce-w1237	OWLlink default	Top_sub_A	entailed	entailed	same
+ce-w1237	OWLlink default	Top_sub_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink default	a_in_A	entailed	entailed	same
+ce-w1237	OWLlink default	a_in_B	not_entailed	not_entailed	same
+ce-w1237	OWLlink default	b_in_A	entailed	entailed	same
+ce-w1237	OWLlink default	b_in_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a1	consistent	consistent	consistent	same
+ce-w1238	OWLlink -w 1 a1	A_sat	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a1	A_sub_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a1	B_sat	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a1	B_sub_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a1	Top_sub_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a1	Top_sub_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a1	a_in_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a1	a_in_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a1	b_in_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a1	b_in_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a2	consistent	consistent	consistent	same
+ce-w1238	OWLlink -w 1 a2	A_sat	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a2	A_sub_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a2	B_sat	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a2	B_sub_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a2	Top_sub_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a2	Top_sub_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a2	a_in_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a2	a_in_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a2	b_in_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a2	b_in_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a3	consistent	consistent	consistent	same
+ce-w1238	OWLlink -w 1 a3	A_sat	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a3	A_sub_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a3	B_sat	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a3	B_sub_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a3	Top_sub_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a3	Top_sub_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a3	a_in_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a3	a_in_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink -w 1 a3	b_in_A	entailed	entailed	same
+ce-w1238	OWLlink -w 1 a3	b_in_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink default	consistent	consistent	consistent	same
+ce-w1238	OWLlink default	A_sat	not_entailed	not_entailed	same
+ce-w1238	OWLlink default	A_sub_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink default	B_sat	not_entailed	not_entailed	same
+ce-w1238	OWLlink default	B_sub_A	entailed	entailed	same
+ce-w1238	OWLlink default	Top_sub_A	entailed	entailed	same
+ce-w1238	OWLlink default	Top_sub_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink default	a_in_A	entailed	entailed	same
+ce-w1238	OWLlink default	a_in_B	not_entailed	not_entailed	same
+ce-w1238	OWLlink default	b_in_A	entailed	entailed	same
+ce-w1238	OWLlink default	b_in_B	not_entailed	not_entailed	same
+cov-c3210	OWLlink -w 1 a1	all	no response file		no answer
+cov-c3210	OWLlink -w 1 a2	all	no response file		no answer
+cov-c3210	OWLlink -w 1 a3	all	no response file		no answer
+cov-c3210	OWLlink default	all	no response file		no answer
+ce-w0034	OWLlink -w 1 a1	consistent	consistent	consistent	same
+ce-w0034	OWLlink -w 1 a1	A_sat	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a1	A_sub_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a1	B_sat	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a1	B_sub_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a1	Top_sub_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a1	Top_sub_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a1	a_in_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a1	a_in_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a1	b_in_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a1	b_in_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a2	consistent	consistent	consistent	same
+ce-w0034	OWLlink -w 1 a2	A_sat	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a2	A_sub_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a2	B_sat	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a2	B_sub_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a2	Top_sub_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a2	Top_sub_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a2	a_in_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a2	a_in_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a2	b_in_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a2	b_in_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a3	consistent	consistent	consistent	same
+ce-w0034	OWLlink -w 1 a3	A_sat	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a3	A_sub_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a3	B_sat	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a3	B_sub_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a3	Top_sub_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a3	Top_sub_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a3	a_in_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a3	a_in_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink -w 1 a3	b_in_A	entailed	entailed	same
+ce-w0034	OWLlink -w 1 a3	b_in_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink default	consistent	consistent	consistent	same
+ce-w0034	OWLlink default	A_sat	not_entailed	not_entailed	same
+ce-w0034	OWLlink default	A_sub_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink default	B_sat	entailed	entailed	same
+ce-w0034	OWLlink default	B_sub_A	entailed	entailed	same
+ce-w0034	OWLlink default	Top_sub_A	entailed	entailed	same
+ce-w0034	OWLlink default	Top_sub_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink default	a_in_A	entailed	entailed	same
+ce-w0034	OWLlink default	a_in_B	not_entailed	not_entailed	same
+ce-w0034	OWLlink default	b_in_A	entailed	entailed	same
+ce-w0034	OWLlink default	b_in_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a1	consistent	consistent	consistent	same
+ce-w0037	OWLlink -w 1 a1	A_sat	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a1	A_sub_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a1	B_sat	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a1	B_sub_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a1	Top_sub_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a1	Top_sub_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a1	a_in_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a1	a_in_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a1	b_in_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a1	b_in_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a2	consistent	consistent	consistent	same
+ce-w0037	OWLlink -w 1 a2	A_sat	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a2	A_sub_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a2	B_sat	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a2	B_sub_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a2	Top_sub_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a2	Top_sub_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a2	a_in_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a2	a_in_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a2	b_in_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a2	b_in_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a3	consistent	consistent	consistent	same
+ce-w0037	OWLlink -w 1 a3	A_sat	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a3	A_sub_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a3	B_sat	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a3	B_sub_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a3	Top_sub_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a3	Top_sub_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a3	a_in_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a3	a_in_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink -w 1 a3	b_in_A	entailed	entailed	same
+ce-w0037	OWLlink -w 1 a3	b_in_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink default	consistent	consistent	consistent	same
+ce-w0037	OWLlink default	A_sat	not_entailed	not_entailed	same
+ce-w0037	OWLlink default	A_sub_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink default	B_sat	not_entailed	not_entailed	same
+ce-w0037	OWLlink default	B_sub_A	entailed	entailed	same
+ce-w0037	OWLlink default	Top_sub_A	entailed	entailed	same
+ce-w0037	OWLlink default	Top_sub_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink default	a_in_A	entailed	entailed	same
+ce-w0037	OWLlink default	a_in_B	not_entailed	not_entailed	same
+ce-w0037	OWLlink default	b_in_A	entailed	entailed	same
+ce-w0037	OWLlink default	b_in_B	not_entailed	not_entailed	same

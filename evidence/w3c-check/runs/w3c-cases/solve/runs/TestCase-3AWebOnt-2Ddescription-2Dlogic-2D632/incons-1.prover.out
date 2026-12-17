@@ -1,0 +1,65 @@
+% Running in auto input_syntax mode. Trying TPTP
+% Refutation found. Thanks to Tanya!
+% SZS status Unsatisfiable for incons-1
+% SZS output start Proof for incons-1
+38. ! [X0 : obj, X1 : obj] : (p_http_oiled_man_example_net_test_invR(X0,X1) <=> p_http_oiled_man_example_net_test_r(X1,X0)) [input ax_3 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632/incons-1.p"]
+39. ! [X0 : obj, X1 : obj, X2 : obj] : ((p_http_oiled_man_example_net_test_r(X0,X1) & p_http_oiled_man_example_net_test_r(X1,X2)) => p_http_oiled_man_example_net_test_r(X0,X2)) [input ax_4 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632/incons-1.p"]
+40. ! [X0 : obj] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) <=> (c_http_oiled_man_example_net_test_p1(X0) & ? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X1)))) [input ax_5 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632/incons-1.p"]
+41. ! [X0 : obj] : (c_http_oiled_man_example_net_test_p1(X0) <=> ! [X1 : dat] : ~ (dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1) & $true)) [input ax_6 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632/incons-1.p"]
+42. ! [X0 : obj] : (c_http_oiled_man_example_net_test_p1_comp(X0) <=> ? [X1 : dat] : (dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1) & $true)) [input ax_7 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632/incons-1.p"]
+43. ! [X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(X0) <=> (c_http_oiled_man_example_net_test_p1(X0) & ! [X1 : obj] : (p_http_oiled_man_example_net_test_invR(X0,X1) => c_http_oiled_man_example_net_test_p1_comp(X1)))) [input ax_8 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632/incons-1.p"]
+44. ! [X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X0) <=> ? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(X1))) [input ax_9 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632/incons-1.p"]
+45. c_http_oiled_man_example_net_test_Unsatisfiable(i_genid3395) [input ax_10 "problems/TestCase-3AWebOnt-2Ddescription-2Dlogic-2D632/incons-1.p"]
+46. ! [X0 : obj] : (c_http_oiled_man_example_net_test_p1(X0) <=> ! [X1 : dat] : ~ dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1)) [true_and_false_elimination 41]
+47. ! [X0 : obj] : (c_http_oiled_man_example_net_test_p1(X0) <=> ! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1)) [flattening 46]
+48. ! [X0 : obj] : (c_http_oiled_man_example_net_test_p1_comp(X0) <=> ? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1)) [true_and_false_elimination 42]
+51. ! [X0 : obj] : (c_http_oiled_man_example_net_test_Unsatisfiable(X0) => (c_http_oiled_man_example_net_test_p1(X0) & ? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X1)))) [unused_predicate_definition_removal 40]
+52. ! [X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X0) => ? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(X1))) [unused_predicate_definition_removal 44]
+53. ! [X0 : obj] : (c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(X0) => (c_http_oiled_man_example_net_test_p1(X0) & ! [X1 : obj] : (p_http_oiled_man_example_net_test_invR(X0,X1) => c_http_oiled_man_example_net_test_p1_comp(X1)))) [unused_predicate_definition_removal 43]
+54. ! [X0 : obj] : (c_http_oiled_man_example_net_test_p1(X0) => ! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1)) [unused_predicate_definition_removal 47]
+55. ! [X0 : obj] : (c_http_oiled_man_example_net_test_p1_comp(X0) => ? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1)) [unused_predicate_definition_removal 48]
+56. ! [X0 : obj, X1 : obj] : (p_http_oiled_man_example_net_test_r(X1,X0) => p_http_oiled_man_example_net_test_invR(X0,X1)) [unused_predicate_definition_removal 38]
+62. ! [X0 : obj, X1 : obj] : (p_http_oiled_man_example_net_test_invR(X0,X1) | ~p_http_oiled_man_example_net_test_r(X1,X0)) [ennf_transformation 56]
+63. ! [X0 : obj, X1 : obj, X2 : obj] : (p_http_oiled_man_example_net_test_r(X0,X2) | (~p_http_oiled_man_example_net_test_r(X0,X1) | ~p_http_oiled_man_example_net_test_r(X1,X2))) [ennf_transformation 39]
+64. ! [X0 : obj, X1 : obj, X2 : obj] : (p_http_oiled_man_example_net_test_r(X0,X2) | ~p_http_oiled_man_example_net_test_r(X0,X1) | ~p_http_oiled_man_example_net_test_r(X1,X2)) [flattening 63]
+65. ! [X0 : obj] : ((c_http_oiled_man_example_net_test_p1(X0) & ? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X1))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [ennf_transformation 51]
+66. ! [X0 : obj] : (! [X1 : dat] : ~dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1) | ~c_http_oiled_man_example_net_test_p1(X0)) [ennf_transformation 54]
+67. ! [X0 : obj] : (? [X1 : dat] : dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1) | ~c_http_oiled_man_example_net_test_p1_comp(X0)) [ennf_transformation 55]
+68. ! [X0 : obj] : ((c_http_oiled_man_example_net_test_p1(X0) & ! [X1 : obj] : (c_http_oiled_man_example_net_test_p1_comp(X1) | ~p_http_oiled_man_example_net_test_invR(X0,X1))) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(X0)) [ennf_transformation 53]
+69. ! [X0 : obj] : (? [X1 : obj] : (p_http_oiled_man_example_net_test_r(X0,X1) & c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(X1)) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X0)) [ennf_transformation 52]
+70. ! [X0 : obj] : ((c_http_oiled_man_example_net_test_p1(X0) & (p_http_oiled_man_example_net_test_r(X0,sK0(X0)) & c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(sK0(X0)))) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0)) [skolemize 65]
+71. ! [X0 : obj] : (dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,sK1(X0)) | ~c_http_oiled_man_example_net_test_p1_comp(X0)) [skolemize 67]
+72. ! [X0 : obj] : ((p_http_oiled_man_example_net_test_r(X0,sK2(X0)) & c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(sK2(X0))) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X0)) [skolemize 69]
+112. ~p_http_oiled_man_example_net_test_r(X1,X0) | p_http_oiled_man_example_net_test_invR(X0,X1) [cnf_transformation 62]
+113. ~p_http_oiled_man_example_net_test_r(X1,X2) | ~p_http_oiled_man_example_net_test_r(X0,X1) | p_http_oiled_man_example_net_test_r(X0,X2) [cnf_transformation 64]
+114. c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 70]
+115. p_http_oiled_man_example_net_test_r(X0,sK0(X0)) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [cnf_transformation 70]
+116. ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) | c_http_oiled_man_example_net_test_p1(X0) [cnf_transformation 70]
+117. ~dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,X1) | ~c_http_oiled_man_example_net_test_p1(X0) [cnf_transformation 66]
+118. dp_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_P_1(X0,sK1(X0)) | ~c_http_oiled_man_example_net_test_p1_comp(X0) [cnf_transformation 71]
+119. ~p_http_oiled_man_example_net_test_invR(X0,X1) | c_http_oiled_man_example_net_test_p1_comp(X1) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(X0) [cnf_transformation 68]
+121. c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(sK2(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X0) [cnf_transformation 72]
+122. p_http_oiled_man_example_net_test_r(X0,sK2(X0)) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X0) [cnf_transformation 72]
+123. c_http_oiled_man_example_net_test_Unsatisfiable(i_genid3395) [cnf_transformation 45]
+139. c_http_oiled_man_example_net_test_p1(i_genid3395) [resolution 116,123]
+142. ~c_http_oiled_man_example_net_test_p1(X0) | ~c_http_oiled_man_example_net_test_p1_comp(X0) [resolution 118,117]
+145. p_http_oiled_man_example_net_test_r(X0,sK2(X1)) | ~p_http_oiled_man_example_net_test_r(X0,X1) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X1) [resolution 113,122]
+146. ~c_http_oiled_man_example_net_test_p1_comp(i_genid3395) [resolution 142,139]
+155. p_http_oiled_man_example_net_test_invR(sK2(X1),X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X1) | ~p_http_oiled_man_example_net_test_r(X0,X1) [resolution 145,112]
+157. ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X0) | ~p_http_oiled_man_example_net_test_r(X1,X0) | c_http_oiled_man_example_net_test_p1_comp(X1) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_A_2(sK2(X0)) [resolution 155,119]
+158. ~p_http_oiled_man_example_net_test_r(X1,X0) | ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(X0) | c_http_oiled_man_example_net_test_p1_comp(X1) [forward_subsumption_resolution 157,121]
+159. ~c_http_www_w3_org_2002_03owlt_description_logic_inconsistent632_V_3(sK0(X0)) | c_http_oiled_man_example_net_test_p1_comp(X0) | ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) [resolution 158,115]
+164. ~c_http_oiled_man_example_net_test_Unsatisfiable(X0) | c_http_oiled_man_example_net_test_p1_comp(X0) [forward_subsumption_resolution 159,114]
+169. c_http_oiled_man_example_net_test_p1_comp(i_genid3395) [resolution 164,123]
+170. $false [forward_subsumption_resolution 169,146]
+% SZS output end Proof for incons-1
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Refutation
+% Time elapsed: 0.004 s
+% Peak memory usage: 16 MB
+% Instructions burned: 42 (million)
+% ------------------------------
+% ------------------------------

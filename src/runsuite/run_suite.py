@@ -4,10 +4,13 @@
 Supports:
   - `--reasoner hermit|openllet|jfact` via the OWL API runner jar (`smallscope.RunManifest`)
   - `--cmd '<template>'` for any external command-line reasoner with `{premise}` and
-    `{conclusion}` placeholders (plus optional `{task}`).
+    `{conclusion}` placeholders (plus optional `{task}` and `{timeout}`, the seconds of --timeout).
+  - `--ontologies ID,...` or `--limit-ontologies N` to run whole ontologies' tests only (a slice).
 
-Enforces default resource caps: 20 s per ontology/test, 1.5 GB JVM heap (`--heap 1536m`),
-2 GB virtual address space (`--mem-mb 2048` via `prlimit` on Linux) for external CLI commands.
+Default limits: 600 s per ontology/test (`--timeout`); no memory limit of the runner's own: Java's default heap
+unless `--heap` is given, and no address-space cap for external CLI commands unless `--mem-mb` is given (via
+`prlimit` on Linux). `--jobs N` runs N tests (or JVMs) at once. v1.0.0's defaults were 20 s, `--heap 1536m` and
+`--mem-mb 2048`.
 """
 
 from __future__ import annotations
@@ -78,6 +81,12 @@ CLASS_ASSERT_RE = re.compile(
 DATA_ASSERT_RE = re.compile(
     r'^\s*DataPropertyAssertion\((test|suite):(\w+)\s+:([^\s]+)\s+"((?:\\.|[^"\\])*)"\^\^xsd:string\)\s*$'
 )
+# The test individual a manifest line is about (one axiom per line, as every manifest of the suite is written).
+SUBJECT_RE = re.compile(
+    r"^\s*(?:Declaration\(NamedIndividual\(|ClassAssertion\((?:test|suite):\w+\s+"
+    r"|(?:Data|Object)PropertyAssertion\((?:test|suite):\w+\s+):([^\s)]+)"
+)
+ONTOLOGY_ID_RE = re.compile(r'^\s*DataPropertyAssertion\(suite:ontologyId\s+:([^\s]+)\s+"([^"]*)"')
 
 
 @dataclass
@@ -204,12 +213,82 @@ def resolve_manifests(manifest_arg: pathlib.Path, include_observations: bool) ->
     return [manifest_arg]
 
 
+def slice_manifests(
+    manifests: list[pathlib.Path], out_dir: pathlib.Path, ids: list[str] | None, limit: int | None
+) -> list[pathlib.Path]:
+    """Write each manifest again with only the tests of the chosen ontologies, all of each ontology's tests:
+    those named in `ids`, or the first `limit` ontologies in the order they appear (across the manifests)."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    found: set[str] = set()
+    left = limit
+    out: list[pathlib.Path] = []
+    for m in manifests:
+        ont_of: dict[str, str] = {}
+        order: list[str] = []
+        with m.open("r", encoding="utf-8") as f:
+            for line in f:
+                hit = ONTOLOGY_ID_RE.match(line)
+                if hit:
+                    ont_of[hit.group(1)] = hit.group(2)
+                    if hit.group(2) not in order:
+                        order.append(hit.group(2))
+        if ids is not None:
+            keep = set(ids) & set(order)
+        else:
+            keep = set(order[:left])
+            left -= len(keep)
+        found |= keep
+        if not keep:
+            continue
+        sliced = out_dir / f"{m.stem}.slice.ofn"
+        with m.open("r", encoding="utf-8") as f, sliced.open("w", encoding="utf-8", newline="\n") as g:
+            for line in f:
+                subj = SUBJECT_RE.match(line)
+                if subj and subj.group(1) in ont_of and ont_of[subj.group(1)] not in keep:
+                    continue
+                g.write(line)
+        out.append(sliced)
+    if ids is not None and set(ids) - found:
+        sys.exit(f"--ontologies: not in the manifest(s): {', '.join(sorted(set(ids) - found))}")
+    if not out:
+        sys.exit("the slice selects no test")
+    return out
+
+
+def owlapi_java_argv(
+    heap: str | None,
+    jar_path: pathlib.Path,
+    jvm_opts: list[str],
+    manifest_path: pathlib.Path,
+    part_file: pathlib.Path,
+    reasoner: str,
+    timeout: int,
+    j: int,
+    jobs: int,
+) -> list[str]:
+    """The java command of one RunManifest worker; -Xmx only when a heap is given (else Java's own default)."""
+    return [
+        "java",
+        *([f"-Xmx{heap}"] if heap else []),
+        *jvm_opts,
+        "-cp",
+        str(jar_path),
+        "smallscope.RunManifest",
+        str(manifest_path),
+        str(part_file),
+        reasoner,
+        str(timeout),
+        str(j),
+        str(jobs),
+    ]
+
+
 def run_owlapi_manifest(
     manifest_path: pathlib.Path,
     jar_path: pathlib.Path,
     reasoner: str,
     timeout: int,
-    heap: str,
+    heap: str | None,
     jobs: int,
     work_dir: pathlib.Path,
     jvm_opts: list[str] | None = None,
@@ -238,20 +317,7 @@ def run_owlapi_manifest(
                 restarts[j] += 1
                 if restarts[j] > max_restarts:
                     sys.exit(f"smallscope.RunManifest shard {j} exceeded {max_restarts} timeout restarts")
-            cmd = [
-                "java",
-                f"-Xmx{heap}",
-                *(jvm_opts or []),
-                "-cp",
-                str(jar_path),
-                "smallscope.RunManifest",
-                str(manifest_path),
-                str(part_files[j]),
-                reasoner,
-                str(timeout),
-                str(j),
-                str(jobs),
-            ]
+            cmd = owlapi_java_argv(heap, jar_path, jvm_opts or [], manifest_path, part_files[j], reasoner, timeout, j, jobs)
             procs[j] = subprocess.Popen(cmd)
         if all(p.poll() is not None and p.returncode == 0 for p in procs.values()):
             break
@@ -320,6 +386,7 @@ def run_single_cmd_test(
             tok.replace("{premise}", str(premise_file))
             .replace("{conclusion}", str(conclusion_file))
             .replace("{task}", task)
+            .replace("{timeout}", str(timeout))
             for tok in tokens
         ]
         if use_prlimit and mem_mb > 0:
@@ -442,11 +509,17 @@ def write_reports(rows: list[list[str]], out_dir: pathlib.Path, runner_label: st
             by_class[lbl][verdict] += 1
 
     verdicts = ["pass", "fail", "unsupported", "error", "timeout", "observation"]
+    scored = collections.Counter(r[8] for r in rows if r[5] != "Observation")
+    compared = scored["pass"] + scored["fail"]
     md: list[str] = [
         f"# Suite Run Summary ({runner_label})",
         "",
         f"Total entries executed: **{len(rows)}** "
-        f"(scored: {len(rows) - overall['observation']}, unscored observations: {overall['observation']}).",
+        f"(scored: {sum(scored.values())}, unscored observations: {len(rows) - sum(scored.values())}).",
+        "",
+        f"Answers compared with the expected answer: **{compared}** (pass {scored['pass']}, fail {scored['fail']}); "
+        f"scored tests without an answer: unsupported {scored['unsupported']}, error {scored['error']}, "
+        f"timeout {scored['timeout']}.",
         "",
         "## Overall",
         "",
@@ -487,9 +560,20 @@ def write_reports(rows: list[list[str]], out_dir: pathlib.Path, runner_label: st
             f"{c['error']} | {c['timeout']} | {c['observation']} |"
         )
 
-    md.extend(["", f"## Failures ({len(failures)})", ""])
+    md.extend([
+        "",
+        f"## Failures ({len(failures)})",
+        "",
+        "*`failures.tsv` lists the answers that differ from the expected answer (verdict `fail`); tests that ended "
+        "`unsupported`, `error` or `timeout` are in `results.tsv`. This table shows at most 50.*",
+        "",
+    ])
     if not failures:
-        md.append("No scored failures.")
+        md.append(
+            "No answer differs from the expected answer."
+            if compared
+            else "No answer was compared: every scored test ended unsupported, error or timeout."
+        )
     else:
         md.extend([
             "| Ontology | Class | Question | Expected | Got | Evidence |",
@@ -591,8 +675,7 @@ def check_reproduction(
     return matched, len(expected_codes), mismatched
 
 
-def main() -> None:
-    repo_root = pathlib.Path(__file__).resolve().parents[2]
+def build_parser(repo_root: pathlib.Path) -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description="Run an OWL 2 DL reasoner on the W3C conformance test suite.")
     p.add_argument(
         "--manifest",
@@ -617,15 +700,26 @@ def main() -> None:
         help="External command template with {premise} and {conclusion} (and optional {task}).",
     )
     p.add_argument("--out", type=pathlib.Path, required=True, help="Output directory for results.")
-    p.add_argument("--timeout", type=int, default=20, help="Per-ontology / per-test timeout in seconds (default: 20).")
-    p.add_argument("--heap", type=str, default="1536m", help="JVM heap cap for --reasoner (default: 1536m).")
+    p.add_argument("--timeout", type=int, default=600, help="Per-ontology / per-test timeout in seconds (default: 600).")
+    p.add_argument(
+        "--heap",
+        type=str,
+        default=None,
+        help="JVM heap cap (-Xmx) for --reasoner, e.g. 8g (default: none, Java's own default heap).",
+    )
     p.add_argument(
         "--mem-mb",
         type=int,
-        default=2048,
-        help="Virtual memory cap in MB via prlimit on Linux for --cmd (default: 2048; 0 disables).",
+        default=0,
+        help="Virtual memory cap in MB via prlimit on Linux for --cmd (default: 0, no cap).",
     )
-    p.add_argument("--jobs", type=int, default=4, help="Parallel worker JVMs or threads (default: 4).")
+    p.add_argument(
+        "--jobs",
+        type=int,
+        default=4,
+        help="Tests (or JVMs in --reasoner mode) run at once, each in its own process (default: 4). For heavy tests "
+        "use fewer, or give each JVM about the machine's memory divided by N with --heap.",
+    )
     p.add_argument(
         "--jar",
         type=pathlib.Path,
@@ -646,6 +740,24 @@ def main() -> None:
         help="Exit with status 1 if any scored test fails, errors, or times out (for CI).",
     )
     p.add_argument(
+        "--require-answers",
+        action="store_true",
+        help="Exit with status 1 if no scored test got an answer that could be compared (all unsupported, error or timeout).",
+    )
+    slice_opt = p.add_mutually_exclusive_group()
+    slice_opt.add_argument(
+        "--ontologies",
+        type=str,
+        default=None,
+        help="Run only the tests of these ontologies (comma-separated ontology ids, e.g. w0048,c0001).",
+    )
+    slice_opt.add_argument(
+        "--limit-ontologies",
+        type=int,
+        default=None,
+        help="Run only the tests of the first N ontologies, in manifest order.",
+    )
+    p.add_argument(
         "--reproduce",
         type=pathlib.Path,
         default=None,
@@ -657,10 +769,17 @@ def main() -> None:
         default=None,
         help=argparse.SUPPRESS,
     )
-    args = p.parse_args()
+    return p
+
+
+def main() -> None:
+    args = build_parser(pathlib.Path(__file__).resolve().parents[2]).parse_args()
 
     manifests = resolve_manifests(args.manifest, args.observations)
     args.out.mkdir(parents=True, exist_ok=True)
+    if args.ontologies is not None or args.limit_ontologies is not None:
+        ids = [x.strip() for x in args.ontologies.split(",") if x.strip()] if args.ontologies is not None else None
+        manifests = slice_manifests(manifests, args.out, ids, args.limit_ontologies)
     all_rows: list[list[str]] = []
 
     if args.reasoner:
@@ -693,6 +812,12 @@ def main() -> None:
             if not r[5].startswith("Observation") and r[6] != "-" and r[8] in ("fail", "error", "timeout")
         )
         if bad > 0:
+            sys.exit(1)
+
+    if args.require_answers:
+        compared = sum(1 for r in all_rows if r[5] != "Observation" and r[8] in ("pass", "fail"))
+        if compared == 0:
+            print("--require-answers: no scored test got an answer that could be compared", file=sys.stderr)
             sys.exit(1)
 
 

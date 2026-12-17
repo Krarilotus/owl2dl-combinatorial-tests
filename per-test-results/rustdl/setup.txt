@@ -1,0 +1,22 @@
+### row/run.log (setting lines only)
+=== rustdl full suite run (--mem-mb 0, host reserved) ===
+16
+2026-12-13T07:55:58Z
+Python 3.14.4
+rustc 1.98.1 (48a229cea 2026-09-01)
+9eb07f5bfe1797ebb9dac29a9a7010d199e2cf05947ec9322b6100ae83bc6e93  rustdl
+suite_run_seconds=50
+=== Done ===
+2026-12-13T07:56:48Z
+
+### row/job script (the runner's call only)
+export RAYON_NUM_THREADS=1
+(
+    cd "$SUITE_DIR"
+    timeout 3000 python3 src/runsuite/run_suite.py \
+        --manifest . \
+        --out "$OUT/results" \
+        --timeout 20 \
+        --jobs 4 \
+        --mem-mb 0 \
+        --cmd "$ADAPTER $BIN $STDERR_RAW {task} {premise} {conclusion}"

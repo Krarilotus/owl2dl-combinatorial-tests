@@ -1,0 +1,4 @@
+set control: 2000 ontologies, 2000 in the OWL 2 DL profile, 0 not, 0 parse errors
+ontologies with each violation type:
+ontologies by their set of violation types:
+OWL API: 5.1.20.2022-02-19T16:38:31Z

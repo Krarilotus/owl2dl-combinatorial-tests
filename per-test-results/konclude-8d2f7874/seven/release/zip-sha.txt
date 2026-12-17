@@ -1,0 +1,2 @@
+Konclude-v0.7.0-1138-Linux-x64-GCC-Static-Qt5.12.10.zip: OK
+libpcre3_8.39-13ubuntu0.22.04.1_amd64.deb: OK

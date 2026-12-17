@@ -35,10 +35,12 @@ import org.semanticweb.owlapi.reasoner.SimpleConfiguration;
  * {@code manifests/gold-coverage.ofn}).
  *
  * <pre>
- * java -Xmx1536m -cp dl-runner.jar smallscope.RunManifest MANIFEST.ofn OUT.tsv REASONER TIMEOUT_SECONDS [PART PARTS]
+ * java [-Xmx$HEAP] -cp dl-runner.jar smallscope.RunManifest MANIFEST.ofn OUT.tsv REASONER TIMEOUT_SECONDS [PART PARTS]
  * </pre>
  *
- * Tests sharing an ontology are evaluated under one per-ontology timeout cap (default 20 s).
+ * run-suite starts it with its {@code --timeout} (default 600 s) and, if given, its {@code --heap} (by default none:
+ * Java's own default heap); v1.0.0's defaults were 20 s and 1536m.
+ * Tests sharing an ontology are evaluated under one per-ontology timeout cap, TIMEOUT_SECONDS.
  * Resumable: test IDs already written in {@code OUT.tsv} are skipped. After a timeout the JVM
  * exits with status 3 so the outer driver starts a fresh JVM.
  */
@@ -277,8 +279,9 @@ public final class RunManifest {
         if (msg.length() > 200) {
             msg = msg.substring(0, 200);
         }
-        String lower = String.valueOf(e.getMessage()).toLowerCase();
-        if (name.contains("Unsupported") || name.contains("AxiomNotInProfile") || lower.contains("unsupported")) {
+        // v1.1.0: the same rule as Scope.isUnsupported: only the reasoner's or the OWL API's own exception
+        // type counts; the JDK's java.lang.UnsupportedOperationException and message text are errors.
+        if (Scope.isUnsupported(e)) {
             return new String[]{"unsupported", msg};
         }
         return new String[]{"error", msg};

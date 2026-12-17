@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RequestMessage xmlns="http://www.owllink.org/owllink#" xmlns:owl="http://www.w3.org/2002/07/owl#">
+  <CreateKB kb="http://konclude.test/kb/ce-w0480-Top_sub_A"/>
+  <LoadOntologies kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><OntologyIRI IRI="file:ce-w0480-Top_sub_A.ofn"/></LoadOntologies>
+  <IsKBSatisfiable kb="http://konclude.test/kb/ce-w0480-Top_sub_A"/>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:SubClassOf><owl:Class IRI="http://example.org/scope#A"/><owl:Class IRI="http://www.w3.org/2002/07/owl#Nothing"/></owl:SubClassOf></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:SubClassOf><owl:Class IRI="http://example.org/scope#A"/><owl:Class IRI="http://example.org/scope#B"/></owl:SubClassOf></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:SubClassOf><owl:Class IRI="http://example.org/scope#B"/><owl:Class IRI="http://www.w3.org/2002/07/owl#Nothing"/></owl:SubClassOf></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:SubClassOf><owl:Class IRI="http://example.org/scope#B"/><owl:Class IRI="http://example.org/scope#A"/></owl:SubClassOf></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:SubClassOf><owl:Class IRI="http://www.w3.org/2002/07/owl#Thing"/><owl:Class IRI="http://example.org/scope#A"/></owl:SubClassOf></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:SubClassOf><owl:Class IRI="http://www.w3.org/2002/07/owl#Thing"/><owl:Class IRI="http://example.org/scope#B"/></owl:SubClassOf></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:ClassAssertion><owl:Class IRI="http://example.org/scope#A"/><owl:NamedIndividual IRI="http://example.org/scope#a"/></owl:ClassAssertion></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:ClassAssertion><owl:Class IRI="http://example.org/scope#B"/><owl:NamedIndividual IRI="http://example.org/scope#a"/></owl:ClassAssertion></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:ClassAssertion><owl:Class IRI="http://example.org/scope#A"/><owl:NamedIndividual IRI="http://example.org/scope#b"/></owl:ClassAssertion></IsEntailed>
+  <IsEntailed kb="http://konclude.test/kb/ce-w0480-Top_sub_A"><owl:ClassAssertion><owl:Class IRI="http://example.org/scope#B"/><owl:NamedIndividual IRI="http://example.org/scope#b"/></owl:ClassAssertion></IsEntailed>
+  <ReleaseKB kb="http://konclude.test/kb/ce-w0480-Top_sub_A"/>
+</RequestMessage>

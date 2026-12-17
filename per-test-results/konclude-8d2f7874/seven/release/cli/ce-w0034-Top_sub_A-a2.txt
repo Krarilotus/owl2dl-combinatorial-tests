@@ -1,0 +1,17 @@
+$ /work/unpacked/Konclude-v0.7.0-1138-Linux-x64-GCC-Static-Qt5.12.10/Binaries/Konclude classification -w 1 -i /work/c/ce-w0034-Top_sub_A.ofn -o /out/seven-release/cli/ce-w0034-Top_sub_A-a2.xml
+{info} 01:38:03:400 >> Starting Konclude ... 
+{info} 01:38:03:400 >> Konclude - Uni Ulm Parallel Reasoner
+{info} 01:38:03:400 >> Reasoner for the SROIQV(D) Description Logic, 64-bit, Version v0.7.0-1138 - 500e11d9 (Jun 19 2021)
+
+{info} 01:38:03:401 >> Starting classification for '/work/c/ce-w0034-Top_sub_A.ofn'.
+{info} 01:38:03:402 >> Initializing reasoner. Creating calculation context.
+{info} 01:38:03:403 >> Reasoner initialized with 1 processing unit(s).
+{info} 01:38:03:406 >> Preprocessing ontology 'http://konclude.com/test/kb'.
+{info} 01:38:03:408 >> Finished preprocessing in 2 ms for ontology 'http://konclude.com/test/kb'.
+{info} 01:38:03:409 >> Precomputing ontology 'http://konclude.com/test/kb', expressiveness 'SOI'.
+{info} 01:38:03:411 >> Finished precomputing in 2 ms for ontology 'http://konclude.com/test/kb'.
+{info} 01:38:03:411 >> Classifying ontology 'http://konclude.com/test/kb', expressiveness 'SOI'.
+{info} 01:38:03:412 >> Finished class classification in 0 ms for ontology 'http://konclude.com/test/kb'.
+{info} 01:38:03:412 >> Query 'UnnamedClassifyQuery' processed in '0' ms.
+{info} 01:38:03:414 >> Query 'UnnamedWriteClassHierarchyQuery' processed in '0' ms.
+rc=0

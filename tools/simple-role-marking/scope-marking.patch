@@ -1,0 +1,25 @@
+--- a/src/scope.rs
++++ b/src/scope.rs
+@@ -1050,10 +1050,21 @@
+     }
+ }
+ 
++/// `within_dl` with the base marking of composite slots given: the released one is
++/// `0b1111_0000` (U, U⁻, ⊥, ⊥⁻); SS §11.1's list as written is `0b0101_0000` (U, ⊥).
++/// Added by `tools/simple-role-marking/scope-marking.patch`; not part of the released source.
++pub fn within_dl_marking(t: &Tables, axioms: &[u32], base: u8) -> bool {
++    datatypes_ok(t, axioms) && simple_roles_marked(t, axioms, base) && regular(t, axioms)
++}
++
+ fn simple_roles_ok(t: &Tables, axioms: &[u32]) -> bool {
++    simple_roles_marked(t, axioms, (1u8 << 4) | (1 << 5) | (1 << 6) | (1 << 7))
++}
++
++fn simple_roles_marked(t: &Tables, axioms: &[u32], base: u8) -> bool {
+     // Composite (§11.1): U, ⊥, the superproperty of a chain or a transitive property,
+     // and its inverse.
+-    let mut composite = (1u8 << 4) | (1 << 5) | (1 << 6) | (1 << 7);
++    let mut composite = base;
+     for &a in axioms {
+         let slot = match &t.axioms[a as usize] {
+             Ax::SubObjectPropertyOf(chain, sup) if chain.len() > 1 => sup.slot(),

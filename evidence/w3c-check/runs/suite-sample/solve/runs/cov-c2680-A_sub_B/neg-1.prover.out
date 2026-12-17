@@ -1,0 +1,188 @@
+% Running in auto input_syntax mode. Trying TPTP
+% SZS status Satisfiable for neg-1
+% SZS output start Saturation.
+tcf(u100,axiom,
+    (dt_integer(d_neg_3))).
+
+tcf(u82,axiom,
+    (lit_int_1 != d_pos_3)).
+
+tcf(u103,axiom,
+    (~dt_int_le0(d_pos_3))).
+
+tcf(u92,axiom,
+    (d_oth_2 != d_oth_3)).
+
+tcf(u98,axiom,
+    (dt_integer(d_neg_1))).
+
+tcf(u94,axiom,
+    (dt_integer(d_pos_2))).
+
+tcf(u55,axiom,
+    ![X0 : dat] : (~dt_int_le0(X0) | dt_integer(X0))).
+
+tcf(u86,axiom,
+    (d_pos_3 != d_pos_4)).
+
+tcf(u102,axiom,
+    (~dt_int_le0(d_pos_2))).
+
+tcf(u80,axiom,
+    (d_neg_2 != d_neg_3)).
+
+tcf(u72,axiom,
+    (~dt_integer(d_oth_2))).
+
+tcf(u74,axiom,
+    (~dt_integer(d_oth_3))).
+
+tcf(u84,axiom,
+    (d_pos_2 != d_pos_3)).
+
+tcf(u66,axiom,
+    (dt_string(d_str_1))).
+
+tcf(u76,axiom,
+    (lit_int_0 != d_neg_2)).
+
+tcf(u78,axiom,
+    (d_neg_1 != d_neg_2)).
+
+tcf(u68,axiom,
+    (dt_string(d_str_3))).
+
+tcf(u70,axiom,
+    (~dt_integer(d_oth_1))).
+
+tcf(u97,axiom,
+    (dt_integer(lit_int_0))).
+
+tcf(u64,axiom,
+    (dt_int_ge1(d_pos_3))).
+
+tcf(u105,axiom,
+    (~dt_integer(d_str_1))).
+
+tcf(u107,axiom,
+    (~dt_integer(d_str_3))).
+
+tcf(u63,axiom,
+    (dt_int_ge1(d_pos_2))).
+
+tcf(u57,axiom,
+    ![X0 : dat] : (~dt_string(X0) | ~dt_integer(X0))).
+
+tcf(u59,axiom,
+    (dt_int_le0(d_neg_1))).
+
+tcf(u96,axiom,
+    (dt_integer(d_pos_4))).
+
+tcf(u101,axiom,
+    (~dt_int_le0(lit_int_1))).
+
+tcf(u61,axiom,
+    (dt_int_le0(d_neg_3))).
+
+tcf(u95,axiom,
+    (dt_integer(d_pos_3))).
+
+tcf(u89,axiom,
+    (d_str_2 != d_str_3)).
+
+tcf(u54,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | dt_integer(X0))).
+
+tcf(u81,axiom,
+    (lit_int_1 != d_pos_2)).
+
+tcf(u83,axiom,
+    (lit_int_1 != d_pos_4)).
+
+tcf(u93,axiom,
+    (dt_integer(lit_int_1))).
+
+tcf(u99,axiom,
+    (dt_integer(d_neg_2))).
+
+tcf(u85,axiom,
+    (d_pos_2 != d_pos_4)).
+
+tcf(u87,axiom,
+    (d_str_1 != d_str_2)).
+
+tcf(u79,axiom,
+    (d_neg_1 != d_neg_3)).
+
+tcf(u73,axiom,
+    (~dt_string(d_oth_3))).
+
+tcf(u75,axiom,
+    (lit_int_0 != d_neg_1)).
+
+tcf(u65,axiom,
+    (dt_int_ge1(d_pos_4))).
+
+tcf(u67,axiom,
+    (dt_string(d_str_2))).
+
+tcf(u104,axiom,
+    (~dt_int_le0(d_pos_4))).
+
+tcf(u77,axiom,
+    (lit_int_0 != d_neg_3)).
+
+tcf(u106,axiom,
+    (~dt_integer(d_str_2))).
+
+tcf(u69,axiom,
+    (~dt_string(d_oth_1))).
+
+tcf(u91,axiom,
+    (d_oth_1 != d_oth_3)).
+
+tcf(u56,axiom,
+    ![X0 : dat] : (~dt_int_ge1(X0) | ~dt_int_le0(X0))).
+
+tcf(u71,axiom,
+    (~dt_string(d_oth_2))).
+
+tcf(u58,axiom,
+    (dt_int_le0(lit_int_0))).
+
+tcf(u60,axiom,
+    (dt_int_le0(d_neg_2))).
+
+tcf(u62,axiom,
+    (dt_int_ge1(lit_int_1))).
+
+tcf(u88,axiom,
+    (d_str_1 != d_str_3)).
+
+tcf(u90,axiom,
+    (d_oth_1 != d_oth_2)).
+
+% SZS output end Saturation.
+% SZS output start Definitions and Model Updates.
+for all inputs,
+    define c_A(X0) := $true
+for all inputs,
+    define c_B(X0) := $false
+for all inputs,
+    define p_s(X0,X1) := $false
+for all inputs,
+    define p_r(X0,X1) := $false
+for all groundings,
+    whenever dt_int_le0(X0) | dt_int_ge1(X0) is false, set ~dt_integer(X0) to true
+% SZS output end Definitions and Model Updates.
+% ------------------------------
+% Version: Vampire 5.1.2 (Release build, commit ace333a on 2026-11-23 18:19:57 +0000)
+% Linked with Z3 4.14.0.0 3c47fd96cf5645d0c42b2c819d9e9a84380aa721 NOTFOUND
+% CaDiCaL version: 2.1.3
+% Termination reason: Satisfiable
+% Time elapsed: 0.007 s
+% Peak memory usage: 15 MB
+% Instructions burned: 40 (million)
+% ------------------------------
+% ------------------------------
