@@ -4,10 +4,10 @@ type: dataset
 title: "Combinatorial Conformance Tests for OWL 2 DL with Prover-Checked Answers (owl2dl-combinatorial-tests)"
 version: "1.1.0"
 date-released: "2026-12-17"
-doi: "V110-DOI-AFTER-ZENODO"
+doi: "10.5281/zenodo.25330667"
 identifiers:
   - type: doi
-    value: "V110-DOI-AFTER-ZENODO"
+    value: "10.5281/zenodo.25330667"
     description: "Archival Zenodo DOI for release v1.1.0"
   - type: doi
     value: "10.5281/zenodo.25087634"

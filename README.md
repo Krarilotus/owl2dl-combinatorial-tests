@@ -571,7 +571,7 @@ The files under `evidence/<tier>/` are outputs of running Vampire 5.1.2 on the a
 
 Citation metadata is provided in `CITATION.cff`.
 
-- **Version `v1.1.0` archival DOI:** [`V110-DOI-AFTER-ZENODO`](https://doi.org/V110-DOI-AFTER-ZENODO)
+- **Version `v1.1.0` archival DOI:** [`10.5281/zenodo.25330667`](https://doi.org/10.5281/zenodo.25330667)
 - **Version `v1.0.0` archival DOI:** [`10.5281/zenodo.25087634`](https://doi.org/10.5281/zenodo.25087634)
 - **The complete tier (dataset record):** [`10.5281/zenodo.25315194`](https://doi.org/10.5281/zenodo.25315194)
 - **Concept DOI (all versions):** [`10.5281/zenodo.25087633`](https://doi.org/10.5281/zenodo.25087633)
